@@ -1,0 +1,32 @@
+{% if inline %}
+<aside class="cta-inline" aria-label="NutriKado">
+  <img src="/assets/img/kado-cocinando.webp" width="306" height="520" alt="" loading="lazy">
+  <div>
+    <p class="cta-title">{{ cta.titulo }}</p>
+    <p>{{ cta.texto }}</p>
+    <a class="btn btn--sm" data-store="auto" data-cta="articulo" href="/#descargar">{{ cta.boton }}</a>
+  </div>
+</aside>
+{% else %}
+<section class="final" aria-labelledby="final-titulo">
+  <div class="wrap">
+    <div class="final__box">
+      <div>
+        <h2 id="final-titulo">{{ cta.titulo }}</h2>
+        <p>{{ cta.texto }}</p>
+        <div class="stores">
+          <a class="btn" data-store="ios" data-cta="final" href="{{ c.app_store_url }}">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+            <span><small>Descargar en</small>App Store</span>
+          </a>
+          <a class="btn btn--light" data-store="android" data-cta="final" href="{{ c.google_play_url }}">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+            <span><small>Descargar en</small>Google Play</span>
+          </a>
+        </div>
+      </div>
+      <img src="/assets/img/kado-zapatillas.webp" alt="" width="434" height="520" loading="lazy">
+    </div>
+  </div>
+</section>
+{% endif %}

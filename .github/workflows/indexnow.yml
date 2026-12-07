@@ -1,0 +1,55 @@
+# Tras cada push a main que cambie recetas, guías o herramientas, espera a que Firebase
+# publique y avisa a los buscadores (Bing y otros) con IndexNow.
+name: IndexNow
+
+on:
+  workflow_run:
+    workflows: ["Publicar en Firebase"]
+    types: [completed]
+  workflow_dispatch:
+
+jobs:
+  indexnow:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+          fetch-depth: 2
+
+      - name: Avisar a IndexNow
+        env:
+          KEY: 6b38459e8d81b98e03a8adc0910982ad
+          SITE: https://nutrikado.com
+          EVENTO: ${{ github.event_name }}
+        run: |
+          set -o pipefail
+          PAT='public/recetas/*/index.html public/guias/*/index.html public/herramientas/*/index.html'
+          if [ "$EVENTO" = "workflow_dispatch" ] || ! git rev-parse -q --verify HEAD~1 >/dev/null; then
+            FILES=$(git ls-files $PAT)
+          else
+            FILES=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- $PAT)
+          fi
+          [ -z "$FILES" ] && { echo "Sin páginas nuevas o cambiadas"; exit 0; }
+          URLS=$(echo "$FILES" | sed -e 's#^public/#'"$SITE"'/#' -e 's#index\.html$##')
+          echo "Páginas:"; echo "$URLS"
+          FIRST=$(echo "$URLS" | head -1)
+          for i in $(seq 1 10); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "$FIRST")
+            [ "$code" = "200" ] && break
+            sleep 30
+          done
+          echo "Estado de $FIRST: $code"
+          if [ "$code" != "200" ]; then
+            echo "::error::La página $FIRST no carga (HTTP $code)"; FAIL=1
+          else
+            TITLE=$(curl -s "$FIRST" | python3 -c 'import sys,re,html;m=re.search(r"<title>(.*?)</title>",sys.stdin.read(),re.S);print(html.unescape(m.group(1)).strip() if m else "")')
+            echo "Título publicado: $TITLE"
+            [ -z "$TITLE" ] && { echo "::error::La página $FIRST no tiene título"; FAIL=1; }
+          fi
+          LIST=$(echo "$URLS" | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
+          BODY="{\"host\":\"nutrikado.com\",\"key\":\"$KEY\",\"keyLocation\":\"$SITE/$KEY.txt\",\"urlList\":$LIST}"
+          curl -s -o /dev/null -w 'IndexNow: HTTP %{http_code}\n' -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" -d "$BODY"
+          [ "${FAIL:-0}" = "1" ] && exit 1 || exit 0

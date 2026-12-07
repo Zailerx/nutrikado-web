@@ -1,0 +1,7 @@
+{% if g.fuentes %}
+<section class="sources" aria-labelledby="fuentes">
+  <h2 id="fuentes">Fuentes</h2>
+  <ul>{% for f in g.fuentes %}<li><a href="{{ f.url }}" rel="noopener">{{ f.texto }}</a></li>{% endfor %}</ul>
+</section>
+{% endif %}
+<p class="aviso-salud">Información general, no consejo médico. Si tienes una enfermedad, tomas medicación, estás embarazada o has tenido un trastorno de la conducta alimentaria, consulta con un profesional. <a href="/health-disclaimer.html">Aviso de salud</a> · <a href="/sobre-nosotros/">Cómo elaboramos el contenido</a></p>

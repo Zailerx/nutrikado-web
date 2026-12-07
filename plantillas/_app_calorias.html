@@ -1,0 +1,24 @@
+<form class="tool" data-tool="calorias" novalidate>
+  <fieldset class="seg-field"><legend>Sexo</legend>
+    <div class="seg"><label><input type="radio" name="sexo" value="m" checked> Mujer</label><label><input type="radio" name="sexo" value="h"> Hombre</label></div>
+  </fieldset>
+  <div class="tool-row">
+    <label class="field">Edad <input type="number" name="edad" inputmode="numeric" min="18" max="90" value="35"></label>
+    <label class="field">Peso (kg) <input type="number" name="peso" inputmode="decimal" min="35" max="250" step="0.1" value="70"></label>
+    <label class="field">Altura (cm) <input type="number" name="altura" inputmode="numeric" min="130" max="220" value="165"></label>
+  </div>
+  <label class="field field-grow">Actividad
+    <select name="actividad">
+      <option value="1.2">Sedentaria: trabajo sentado y casi sin ejercicio</option>
+      <option value="1.375" selected>Ligera: caminas a diario o entrenas 1-3 días</option>
+      <option value="1.55">Moderada: entrenas 3-5 días por semana</option>
+      <option value="1.725">Alta: entrenas 6-7 días o trabajo físico</option>
+      <option value="1.9">Muy alta: trabajo físico duro y entrenas</option>
+    </select>
+  </label>
+  <fieldset class="seg-field"><legend>Objetivo</legend>
+    <div class="seg"><label><input type="radio" name="objetivo" value="perder" checked> Perder grasa</label><label><input type="radio" name="objetivo" value="mantener"> Mantener</label><label><input type="radio" name="objetivo" value="ganar"> Ganar músculo</label></div>
+  </fieldset>
+  <div class="tool-out" data-role="resultado" aria-live="polite"></div>
+  <p class="tool-note">Fórmula de Mifflin-St Jeor por factor de actividad. Es una estimación para adultos sanos: no sirve en embarazo o lactancia, con enfermedades que afecten al peso ni con antecedentes de trastornos de la conducta alimentaria.</p>
+</form>

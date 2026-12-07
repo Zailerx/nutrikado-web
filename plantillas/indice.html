@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}{% if seccion.path == 'guias/' %}Guías de alimentación saludable, menús y trucos · NutriKado{% else %}Herramientas de nutrición gratis: calculadoras y equivalencias · NutriKado{% endif %}{% endblock %}
+{% block description %}{% if seccion.path == 'guias/' %}Guías prácticas para comer mejor sin complicarte: menús semanales, listas de la compra, cambios de ingredientes y hábitos que se mantienen.{% else %}Calculadora de calorías y buscador de equivalencias de alimentos, gratis y sin registro, con la base de alimentos de NutriKado.{% endif %}{% endblock %}
+{% block schema %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{% for it in items %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site }}/{{ it.path }}"}{% if not loop.last %},{% endif %}{% endfor %}]}
+</script>
+{% endblock %}
+{% block main %}
+<section class="wrap section-sm">
+  <nav class="crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><span>{{ seccion.nombre }}</span></nav>
+  <div class="page-head">
+    <div>
+      {% if seccion.path == 'guias/' %}
+      <h1>Guías para comer mejor sin complicarte</h1>
+      <p class="lead">Menús, listas de la compra, cambios de ingredientes y hábitos. Todo práctico, con cantidades reales y sin dietas milagro.</p>
+      {% else %}
+      <h1>Herramientas de nutrición gratis</h1>
+      <p class="lead">Calcula lo que necesitas y cambia un alimento por otro sin salirte de tu plan. Funcionan aquí mismo, sin registrarte.</p>
+      {% endif %}
+    </div>
+    <img src="/assets/img/{{ 'kado-pizarra' if seccion.path == 'guias/' else 'kado-idea' }}.webp" alt="" width="200" height="280">
+  </div>
+  {% if items %}<div class="cards">{% for item in items %}{% include "_tarjeta.html" %}{% endfor %}</div>{% else %}<p>Muy pronto.</p>{% endif %}
+</section>
+{% with cta=ctas.general, inline=false %}{% include "_cta.html" %}{% endwith %}
+{% endblock %}

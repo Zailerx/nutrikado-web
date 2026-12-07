@@ -1,0 +1,8 @@
+<a class="card" href="/{{ item.path }}">
+  <span class="card-art"><img src="{% if item.foto %}/assets/fotos/{{ item.foto }}{% else %}/assets/img/{{ item.imagen }}.webp{% endif %}" alt="" loading="lazy"></span>
+  <span class="card-body">
+    <span class="card-cat">{{ item.categoria }}{% if item.receta %} · {{ num(item.receta.racion.kcal) }} kcal{% if item.tiempo %} · {{ item.tiempo }} min{% endif %}{% endif %}</span>
+    <span class="card-title">{{ item.titulo }}</span>
+    <span class="card-desc">{{ item.descripcion }}</span>
+  </span>
+</a>

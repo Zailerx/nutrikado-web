@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Recetas saludables fáciles con calorías y cantidades · NutriKado{% endblock %}
+{% block description %}Recetas saludables y fáciles para desayuno, comida, cena y snacks, con calorías y macros por ración y cambios de ingredientes equivalentes.{% endblock %}
+{% block schema %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","itemListElement":[{% for it in items %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site }}/{{ it.path }}"}{% if not loop.last %},{% endif %}{% endfor %}]}
+</script>
+{% endblock %}
+{% block main %}
+<section class="wrap section-sm">
+  <nav class="crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><span>Recetas</span></nav>
+  <div class="page-head">
+    <div>
+      <h1>Recetas saludables y fáciles</h1>
+      <p class="lead">Con ingredientes de siempre, las calorías y macros de cada ración y qué cambiar si te falta algo.</p>
+    </div>
+    <img src="/assets/img/kado-cocinando.webp" alt="" width="200" height="280">
+  </div>
+  {% for cat in categorias %}
+    {% set lista = items|selectattr('categoria', 'equalto', cat)|list %}
+    {% if lista %}
+    <h2 class="cat-title" id="{{ cat|lower }}">{{ cat }}</h2>
+    <div class="cards">{% for item in lista %}{% include "_tarjeta.html" %}{% endfor %}</div>
+    {% endif %}
+  {% endfor %}
+  {% if not items %}<p>Muy pronto.</p>{% endif %}
+</section>
+{% with cta=ctas.recetas, inline=false %}{% include "_cta.html" %}{% endwith %}
+{% endblock %}

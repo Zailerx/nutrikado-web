@@ -1,0 +1,6 @@
+{% macro byline(g, extra='') -%}
+<p class="byline">
+  <a href="/sobre-nosotros/">{{ c.autor }}</a> · Actualizado el <time datetime="{{ g.actualizado }}">{{ fecha_larga(g.actualizado) }}</time>{% if extra %} · {{ extra }}{% endif %}
+  {%- if g.revisado %}<br><span class="revisado">✓ Revisado por {{ c.revisor }} el <time datetime="{{ g.revisado }}">{{ fecha_larga(g.revisado) }}</time></span>{% endif %}
+</p>
+{%- endmacro %}

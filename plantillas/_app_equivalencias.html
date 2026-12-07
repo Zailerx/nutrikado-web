@@ -1,0 +1,20 @@
+<div class="tool" data-tool="equivalencias">
+  <script type="application/json" data-role="datos">{{ alimentos|safe }}</script>
+  <datalist id="lista-alimentos"></datalist>
+  <div class="tool-row">
+    <label class="field">Tengo
+      <span class="field-g"><input type="number" inputmode="decimal" min="1" max="2000" step="1" value="100" data-role="gramos" aria-label="Gramos"> g de</span>
+    </label>
+    <label class="field field-grow">Alimento
+      <input type="search" list="lista-alimentos" data-role="origen" placeholder="Escribe: arroz, pollo, pan…" autocomplete="off" value="Arroz blanco (en crudo)">
+    </label>
+  </div>
+  <div class="tool-row">
+    <label class="field field-grow">Lo quiero cambiar por
+      <input type="search" list="lista-alimentos" data-role="destino" placeholder="Escribe: patata, quinoa… (opcional)" autocomplete="off" value="Patata">
+    </label>
+  </div>
+  <div class="tool-out" data-role="resultado" aria-live="polite"></div>
+  <div class="tool-out" data-role="sugerencias"></div>
+  <p class="tool-note">Equivalencia por calorías, con la base de alimentos de NutriKado ({{ alimentos.count('"n"') }} alimentos genéricos, por cada 100 g en el estado indicado: crudo, cocido o escurrido). Los macros pueden cambiar: los verás debajo.</p>
+</div>

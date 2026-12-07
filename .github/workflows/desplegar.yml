@@ -1,0 +1,46 @@
+# Publica public/ en Firebase Hosting (nutrikado.com) en cada push a main.
+# Secreto necesario (Settings → Secrets and variables → Actions):
+#   FIREBASE_SERVICE_ACCOUNT  contenido completo del .json de la cuenta de servicio github-nutrikado
+name: Publicar en Firebase
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "public/**"
+      - "firebase.json"
+  workflow_dispatch:
+
+concurrency:
+  group: desplegar
+  cancel-in-progress: false
+
+jobs:
+  desplegar:
+    runs-on: ubuntu-latest
+    env:
+      HAY_CLAVE: ${{ secrets.FIREBASE_SERVICE_ACCOUNT != '' }}
+    steps:
+      - name: Comprobar el secreto
+        if: env.HAY_CLAVE != 'true'
+        run: echo "::warning::Falta el secreto FIREBASE_SERVICE_ACCOUNT. No se publica nada."
+
+      - uses: actions/checkout@v4
+        if: env.HAY_CLAVE == 'true'
+
+      - name: Comprobar que la web está completa
+        if: env.HAY_CLAVE == 'true'
+        run: |
+          set -e
+          for f in public/index.html public/404.html public/site.js public/styles.css public/privacy.html public/terms.html public/health-disclaimer.html public/delete-account.html public/sitemap.xml; do
+            test -s "$f" || { echo "::error::Falta $f"; exit 1; }
+          done
+          if grep -rl '{{' public --include=*.html; then echo "::error::Hay {{ sin sustituir"; exit 1; fi
+
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        if: env.HAY_CLAVE == 'true'
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          projectId: nutriapp-635d5
+          channelId: live

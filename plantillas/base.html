@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% block title %}{% endblock %}</title>
+<meta name="description" content="{% block description %}{% endblock %}">
+<link rel="canonical" href="{{ canonical }}">
+<meta name="theme-color" content="#1E5631">
+<meta name="apple-itunes-app" content="app-id={{ c.app_store_id }}">
+<meta property="og:site_name" content="NutriKado">
+<meta property="og:locale" content="es_ES">
+<meta property="og:type" content="{% block ogtype %}website{% endblock %}">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ self.description() }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{% block ogimage %}{{ site }}/assets/img/share.jpg{% endblock %}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="preload" href="/assets/fonts/fredoka-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css?v={{ v_css }}">
+<link rel="stylesheet" href="/assets/contenido.css?v={{ v_ccss }}">
+{% block schema %}{% endblock %}
+</head>
+<body class="contenido">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="NutriKado, inicio">
+      <img src="/assets/img/icon-180.png" alt="" width="40" height="40">
+      NutriKado
+    </a>
+    <nav aria-label="Secciones">
+      <a href="/recetas/"{% if path.startswith('recetas') %} aria-current="page"{% endif %}>Recetas</a>
+      <a href="/herramientas/"{% if path.startswith('herramientas') %} aria-current="page"{% endif %}>Herramientas</a>
+      <a href="/guias/"{% if path.startswith('guias') %} aria-current="page"{% endif %}>Guías</a>
+    </nav>
+    <a class="btn btn--sm" data-store="auto" data-cta="cabecera" href="/#descargar">Descargar</a>
+  </div>
+</header>
+
+<main id="contenido">
+{% block main %}{% endblock %}
+</main>
+
+{% include "_pie.html" %}
+<script src="/site.js?v={{ v_js }}" defer></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

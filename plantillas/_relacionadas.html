@@ -1,0 +1,6 @@
+{% if g.rel %}
+<section class="wrap section-sm related" aria-labelledby="sigue">
+  <h2 id="sigue">Sigue leyendo</h2>
+  <div class="cards">{% for item in g.rel %}{% include "_tarjeta.html" %}{% endfor %}</div>
+</section>
+{% endif %}

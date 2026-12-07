@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.firebase/
+# Claves de Google: nunca en este repositorio (van en los secretos de GitHub)
+*.json.key
+*service-account*.json
+github-nutrikado*.json
+nutriapp-635d5-*.json

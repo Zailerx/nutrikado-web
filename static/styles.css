@@ -1,0 +1,204 @@
+/* NutriKado web — mismos colores y tipografías que la app */
+@font-face{font-family:Fredoka;font-weight:600;font-display:swap;src:url(./assets/fonts/fredoka-600.woff2) format("woff2")}
+@font-face{font-family:Fredoka;font-weight:700;font-display:swap;src:url(./assets/fonts/fredoka-700.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:400;font-display:swap;src:url(./assets/fonts/nunito-400.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(./assets/fonts/nunito-600.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:700;font-display:swap;src:url(./assets/fonts/nunito-700.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(./assets/fonts/nunito-800.woff2) format("woff2")}
+
+:root{
+  --skin:#1E5631;      /* piel del aguacate */
+  --skin-2:#2B6E3E;
+  --leaf:#43B649;
+  --leaf-lip:#2C8A33;
+  --pulp:#CFE96C;      /* pulpa */
+  --pulp-soft:#EDF6CB;
+  --pulp-light:#F4F9A8;
+  --pit:#9A5527;       /* hueso */
+  --sun:#FFC23D;
+  --bg:#F1F6E9;
+  --surface:#FFFFFF;
+  --ink:#163021;
+  --ink-2:#4E6455;
+  --line:#DCE6D2;
+  --display:"Fredoka","Nunito",system-ui,sans-serif;
+  --body:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1120px;
+}
+
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:8px}
+.wrap{width:min(var(--wrap),100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--skin);color:#fff;padding:10px 16px;border-radius:12px;z-index:100}
+.skip:focus{left:12px}
+
+/* ---------- Cabecera ---------- */
+.top{position:sticky;top:0;z-index:20;background:rgba(241,246,233,.88);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+.top.is-scrolled{border-bottom-color:var(--line)}
+.top .wrap{display:flex;align-items:center;gap:24px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 1.45rem/1 var(--display);color:var(--skin);letter-spacing:-.01em}
+.brand img{width:40px;height:40px;border-radius:12px}
+.top nav{margin-left:auto;display:flex;gap:26px}
+.top nav a{text-decoration:none;font-weight:700;color:var(--ink-2);font-size:1rem}
+.top nav a:hover{color:var(--skin)}
+
+/* ---------- Botones ---------- */
+.btn{--b:var(--skin);--lip:#123a20;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 24px;border-radius:18px;border:0;background:var(--b);color:#fff;text-decoration:none;font:700 1.08rem/1.1 var(--display);letter-spacing:.01em;box-shadow:0 5px 0 var(--lip);transition:transform .08s,box-shadow .08s;cursor:pointer}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--lip)}
+.btn svg{width:22px;height:22px;flex:none}
+.btn small{display:block;font:600 .74rem/1.1 var(--body);opacity:.85;letter-spacing:0}
+.btn span{display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+.btn--leaf{--b:var(--leaf);--lip:var(--leaf-lip)}
+.btn--light{--b:#fff;--lip:#c9d8bd;color:var(--skin)}
+.btn--sm{min-height:44px;padding:0 18px;border-radius:14px;font-size:1rem;box-shadow:0 4px 0 var(--lip)}
+.stores{display:flex;flex-wrap:wrap;gap:14px}
+.stores[data-device="ios"] [data-store="android"],
+.stores[data-device="android"] [data-store="ios"]{display:none}
+.store-note{margin-top:14px;font-size:.95rem;color:var(--ink-2)}
+
+/* ---------- Portada: medio aguacate ---------- */
+.hero{padding:clamp(28px,5vw,64px) 0 clamp(56px,8vw,96px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(24px,5vw,72px)}
+.hero h1{font:700 clamp(2.7rem,6.4vw,5.2rem)/.98 var(--display);letter-spacing:-.025em;color:var(--skin);max-width:11ch}
+.hero .lede{margin:22px 0 32px;font-size:clamp(1.08rem,1.6vw,1.28rem);color:var(--ink-2);max-width:34ch}
+.hero .facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;padding:0;list-style:none;font-weight:700;font-size:.98rem;color:var(--skin-2)}
+.hero .facts li{display:flex;align-items:center;gap:8px}
+.hero .facts li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--leaf);box-shadow:0 0 0 4px var(--pulp-soft)}
+
+.avocado{position:relative;justify-self:center;width:min(100%,500px);aspect-ratio:1}
+.avocado::after{content:"";position:absolute;left:22%;right:22%;bottom:3%;height:7%;border-radius:50%;background:rgba(30,86,49,.16);filter:blur(6px)}
+.avocado__kado{position:relative;z-index:1;width:100%;filter:drop-shadow(0 14px 14px rgba(22,48,33,.18))}
+
+@media (prefers-reduced-motion:no-preference){
+  .avocado__kado{animation:pop .7s cubic-bezier(.2,.9,.25,1.2) both}
+    @keyframes pop{from{transform:translateY(18%) scale(.85);opacity:0}to{transform:none;opacity:1}}
+  @keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+}
+
+/* ---------- Secciones ---------- */
+.section{padding:clamp(64px,9vw,112px) 0}
+.section h2,.final h2{font:700 clamp(2rem,4.2vw,3.1rem)/1.05 var(--display);letter-spacing:-.02em;color:var(--skin);max-width:20ch}
+.section .intro{margin-top:14px;color:var(--ink-2);max-width:52ch;font-size:1.12rem}
+
+/* Cómo funciona: es una secuencia real, por eso va numerada */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,3vw,40px);margin:48px 0 0;padding:0;list-style:none;counter-reset:step}
+.steps li{position:relative;padding-top:74px;counter-increment:step}
+.steps li::before{content:counter(step);position:absolute;top:0;left:0;width:56px;height:56px;display:grid;place-items:center;border-radius:50%;background:var(--pit);color:#fff;font:700 1.6rem/1 var(--display);box-shadow:inset -5px -6px 0 rgba(0,0,0,.18)}
+.steps li:not(:last-child)::after{content:"";position:absolute;top:27px;left:72px;right:-12px;border-top:3px dotted #c4d6b4}
+.steps h3{font:700 1.4rem/1.2 var(--display);color:var(--ink)}
+.steps p{margin-top:8px;color:var(--ink-2);max-width:30ch}
+
+/* Qué incluye: filas grandes */
+.features{background:var(--surface);border-radius:48px;margin-inline:clamp(0px,1.5vw,20px)}
+.feature{display:grid;grid-template-columns:minmax(220px,.8fr) 1.2fr;align-items:center;gap:clamp(24px,5vw,72px);margin-top:clamp(48px,7vw,88px)}
+.feature:nth-of-type(even){grid-template-columns:1.2fr minmax(220px,.8fr)}
+.feature:nth-of-type(even) .feature__art{order:2}
+.feature__art{position:relative;display:grid;place-items:center;aspect-ratio:1;max-width:340px;width:100%;justify-self:center}
+.feature__art::before{content:"";position:absolute;inset:8% 4% 2%;border-radius:50% 50% 50% 50% / 58% 58% 42% 42%;background:var(--pulp-soft)}
+.feature__art img{position:relative;height:88%;width:auto}
+.feature h3{font:700 clamp(1.6rem,3vw,2.2rem)/1.1 var(--display);color:var(--skin)}
+.feature p{margin-top:12px;color:var(--ink-2);max-width:44ch}
+.feature ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.feature li{position:relative;padding-left:30px;font-weight:600}
+.feature li::before{content:"";position:absolute;left:0;top:.42em;width:16px;height:16px;border-radius:50%;background:var(--leaf);box-shadow:inset -3px -3px 0 var(--leaf-lip)}
+
+.extras{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:clamp(56px,8vw,96px);padding-top:clamp(40px,6vw,64px);border-top:2px dashed var(--line)}
+.extra{display:grid;grid-template-columns:72px 1fr;gap:14px;align-items:start}
+.extra img{width:72px;height:96px;object-fit:contain}
+.extra h3{font:700 1.15rem/1.2 var(--display);color:var(--ink)}
+.extra p{margin-top:4px;font-size:.98rem;color:var(--ink-2)}
+
+/* Filosofía: banda piel */
+.belief{background:var(--skin);color:var(--pulp);padding:clamp(64px,9vw,112px) 0;margin-top:clamp(64px,9vw,112px)}
+.belief .wrap{display:grid;grid-template-columns:1.4fr .6fr;align-items:center;gap:40px}
+.belief blockquote{margin:0;font:700 clamp(2.1rem,4.8vw,3.7rem)/1.06 var(--display);letter-spacing:-.02em;max-width:16ch}
+.belief p{margin-top:22px;color:#d9ead2;max-width:46ch;font-size:1.1rem}
+.belief img{justify-self:center;width:min(100%,240px)}
+
+/* Preguntas */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,5vw,72px);align-items:start}
+.faq__list{display:grid;gap:12px}
+.faq details{background:var(--surface);border-radius:20px;padding:0 22px;border:2px solid transparent;transition:border-color .15s}
+.faq details[open]{border-color:var(--pulp)}
+.faq summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;cursor:pointer;font:600 1.12rem/1.3 var(--display);color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:28px;height:28px;border-radius:50%;background:var(--pulp-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231E5631' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/14px no-repeat;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 0 20px;color:var(--ink-2);max-width:60ch}
+.faq details a{color:var(--skin);font-weight:700}
+
+/* Llamada final */
+.final{padding-bottom:clamp(64px,9vw,112px)}
+.final__box{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px;padding:clamp(32px,5vw,56px);border-radius:40px;background:var(--pulp);overflow:hidden}
+.final__box h2{color:var(--skin)}
+.final__box p{margin:12px 0 26px;color:var(--skin-2);font-weight:600;max-width:40ch}
+.final__box img{width:clamp(150px,18vw,220px);margin:-20px 0 -70px}
+
+/* Pie */
+.foot{padding:40px 0 56px;border-top:1px solid var(--line);font-size:.95rem;color:var(--ink-2)}
+.foot .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px}
+.foot nav{display:flex;flex-wrap:wrap;gap:10px 22px}
+.foot a{text-decoration:none;font-weight:700}
+.foot a:hover{color:var(--skin);text-decoration:underline}
+.foot .disclaimer{flex-basis:100%;font-size:.88rem;max-width:80ch}
+
+/* Aviso al llegar por enlace de influencer */
+.redirect{position:fixed;inset:auto 16px 16px;z-index:40;display:flex;align-items:center;gap:14px;max-width:520px;margin-inline:auto;padding:14px 16px;border-radius:22px;background:var(--skin);color:#fff;box-shadow:0 18px 40px -18px rgba(22,48,33,.7)}
+.redirect[hidden]{display:none}
+.redirect img{width:44px;height:58px;object-fit:contain}
+.redirect p{flex:1;font-weight:700;line-height:1.3}
+.redirect a{flex:none}
+
+/* Pantalla de ayuda dentro de TikTok */
+.inapp{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:24px 20px;background:var(--skin);color:#fff;overflow-y:auto}
+.inapp[hidden]{display:none}
+.inapp__arrow{position:absolute;top:6px;right:14px;width:58px;height:80px;color:var(--pulp)}
+.inapp__card{width:min(100%,380px);text-align:center}
+.inapp__card img{width:96px;height:auto;margin:0 auto 10px}
+.inapp h2{font:700 clamp(1.5rem,6.4vw,1.9rem)/1.12 var(--display);color:#fff}
+.inapp__steps{list-style:none;counter-reset:inapp;margin:20px 0 22px;padding:0;display:grid;gap:12px;text-align:left}
+.inapp__steps li{counter-increment:inapp;display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.1);font-weight:700;font-size:1.05rem}
+.inapp__steps li::before{content:counter(inapp);flex:none;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--pulp);color:var(--skin);font:700 1.1rem/1 var(--display)}
+.inapp__steps strong{color:var(--pulp)}
+.inapp .btn{width:100%}
+@media (prefers-reduced-motion:no-preference){
+  .inapp__arrow{animation:nudge 1.2s ease-in-out infinite}
+  @keyframes nudge{50%{transform:translate(4px,-6px)}}
+}
+
+/* ---------- Móvil ---------- */
+@media (max-width:900px){
+  .top nav{display:none}
+  .hero .wrap{grid-template-columns:1fr}
+  .avocado{order:-1;width:min(56%,250px);margin-top:4px}
+    .hero{padding-top:12px}
+  .hero .lede{margin:14px 0 22px}
+  .hero h1{max-width:12ch}
+  .steps{grid-template-columns:1fr;gap:28px}
+  .steps li{padding:4px 0 0 76px;min-height:56px}
+  .steps li:not(:last-child)::after{top:64px;bottom:-24px;left:27px;right:auto;border-top:0;border-left:3px dotted #c4d6b4}
+  .feature,.feature:nth-of-type(even){grid-template-columns:1fr}
+  .feature:nth-of-type(even) .feature__art{order:0}
+  .feature__art{max-width:240px}
+  .extras{grid-template-columns:1fr 1fr}
+  .belief .wrap{grid-template-columns:1fr}
+  .belief img{width:150px;justify-self:start}
+  .faq{grid-template-columns:1fr}
+  .final__box{grid-template-columns:1fr}
+  .final__box img{justify-self:end;margin:-10px -10px -50px 0}
+}
+@media (max-width:560px){
+  body{font-size:17px}
+  .hero h1{font-size:clamp(2.2rem,10.5vw,2.9rem)}
+  .foot nav a{display:inline-block;padding:8px 0}
+  .faq .intro a{display:inline-block;padding:6px 0}
+  .extras{grid-template-columns:1fr}
+  .stores .btn{flex:1 1 100%}
+  .features{border-radius:32px}
+}

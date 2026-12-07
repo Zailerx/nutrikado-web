@@ -1,0 +1,25 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "redirects": [
+      { "source": "/recetas", "destination": "/recetas/", "type": 301 },
+      { "source": "/guias", "destination": "/guias/", "type": 301 },
+      { "source": "/herramientas", "destination": "/herramientas/", "type": 301 },
+      { "source": "/sobre-nosotros", "destination": "/sobre-nosotros/", "type": 301 }
+    ],
+    "headers": [
+      { "source": "**/*.html", "headers": [{ "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }] },
+      { "regex": "^/([A-Za-z0-9_-]{2,40})?$", "headers": [{ "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }] },
+      { "source": "**/*.@(js|css)", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] },
+      { "source": "/assets/**/*.@(woff2|webp|png|jpg)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }] },
+      { "source": "**", "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ] }
+    ],
+    "rewrites": [
+      { "regex": "^/[A-Za-z0-9_-]{2,40}$", "destination": "/index.html" }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% import "_byline.html" as b %}
+{% import "_schema_comun.html" as s %}
+{% set r = g.receta %}
+{% block title %}{{ g.seo_titulo }}{% endblock %}
+{% block description %}{{ g.descripcion }}{% endblock %}
+{% block ogtype %}article{% endblock %}
+{% block ogimage %}{% if g.foto %}{{ site }}/assets/fotos/{{ g.foto }}{% else %}{{ site }}/assets/img/share.jpg{% endif %}{% endblock %}
+{% block schema %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {{ s.webpage(g, canonical) }},
+ {"@type":"Recipe","name":{{ g.titulo|tojson }},"description":{{ g.descripcion|tojson }},"inLanguage":"es-ES",
+  {% if g.foto %}"image":["{{ site }}/assets/fotos/{{ g.foto }}"],{% endif %}
+  "author":{{ s.org() }},"datePublished":"{{ g.fecha }}","recipeCategory":{{ g.categoria|tojson }},"recipeCuisine":"Española",
+  "recipeYield":"{{ r.raciones }} {{ 'ración' if r.raciones == 1 else 'raciones' }}",
+  {% if g.preparacion %}"prepTime":"PT{{ g.preparacion }}M",{% endif %}{% if g.coccion %}"cookTime":"PT{{ g.coccion }}M",{% endif %}{% if g.tiempo %}"totalTime":"PT{{ g.tiempo }}M",{% endif %}
+  {% if g.etiquetas %}"keywords":{{ g.etiquetas|join(', ')|tojson }},{% endif %}
+  "nutrition":{"@type":"NutritionInformation","servingSize":"1 ración","calories":"{{ r.racion.kcal|round|int }} kcal","proteinContent":"{{ r.racion.p|round(1) }} g","carbohydrateContent":"{{ r.racion.c|round(1) }} g","fatContent":"{{ r.racion.g|round(1) }} g"},
+  "recipeIngredient":[{% for i in r.ingredientes %}{{ ((i.cantidad ~ ' ' ~ i.texto) if i.gramos else (i.texto ~ ', ' ~ i.cantidad))|trim|tojson }}{% if not loop.last %},{% endif %}{% endfor %}],
+  "recipeInstructions":[{% for p in g.pasos %}{"@type":"HowToStep","position":{{ loop.index }},"text":{{ p|tojson }}}{% if not loop.last %},{% endif %}{% endfor %}]},
+ {{ s.migas(seccion, g, canonical) }}
+]}
+</script>
+{% endblock %}
+{% block main %}
+<article class="article recipe">
+  <header class="wrap article-head">
+    <nav class="crumbs" aria-label="Ruta"><a href="/">Inicio</a><span aria-hidden="true">/</span><a href="/recetas/">Recetas</a><span aria-hidden="true">/</span><span>{{ g.categoria }}</span></nav>
+    <div class="article-top">
+      <div>
+        <h1>{{ g.titulo }}</h1>
+        <p class="lead">{{ g.entradilla }}</p>
+        {{ b.byline(g) }}
+      </div>
+      {% if g.foto %}<img class="recipe-photo" src="/assets/fotos/{{ g.foto }}" alt="{{ g.titulo }}" width="480" height="360">{% else %}<img class="article-kado" src="/assets/img/{{ g.imagen }}.webp" alt="" width="200" height="280">{% endif %}
+    </div>
+    <ul class="recipe-facts" aria-label="Datos de la receta">
+      <li><strong>{{ num(r.racion.kcal) }}</strong><span>kcal por ración</span></li>
+      <li><strong>{{ num(r.racion.p) }} g</strong><span>proteína</span></li>
+      <li><strong>{{ num(r.racion.c) }} g</strong><span>hidratos</span></li>
+      <li><strong>{{ num(r.racion.g) }} g</strong><span>grasas</span></li>
+      {% if g.tiempo %}<li><strong>{{ g.tiempo }} min</strong><span>en total</span></li>{% endif %}
+    </ul>
+    {% if g.etiquetas %}<p class="tags">{% for e in g.etiquetas %}<span>{{ e }}</span>{% endfor %}</p>{% endif %}
+  </header>
+
+  <div class="wrap recipe-grid">
+    <aside class="ingredients" aria-labelledby="ing">
+      <h2 id="ing">Ingredientes <small>({{ r.raciones }} {{ 'ración' if r.raciones == 1 else 'raciones' }})</small></h2>
+      <ul>
+        {% for i in r.ingredientes %}<li><span class="q">{{ i.cantidad }}</span> {{ i.texto }}</li>{% endfor %}
+      </ul>
+      <p class="ing-note">Calorías y macros calculados con la base de alimentos de NutriKado{% if r.ingredientes|selectattr('gramos', 'none')|list %}; lo marcado «al gusto» no se cuenta{% endif %}. Son valores orientativos.</p>
+    </aside>
+    <div class="prose">
+      {{ g.body|safe }}
+
+      {% if r.cambios %}
+      <section class="swaps" aria-labelledby="cambios">
+        <h2 id="cambios">¿No tienes algún ingrediente? Cámbialo</h2>
+        <p>Cantidades con las mismas calorías, calculadas con nuestro <a href="/herramientas/equivalencias-alimentos/">buscador de equivalencias</a>:</p>
+        <ul>
+          {% for ch in r.cambios %}<li><strong>{{ num(ch.gramos) }} g de {{ ch.de }}</strong> = {% for o in ch.opciones %}{{ o.gramos }} g de {{ o.nombre }}{% if not loop.last %} · {% endif %}{% endfor %}</li>{% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+      {% with cta=ctas.recetas, inline=true %}{% include "_cta.html" %}{% endwith %}
+      {% include "_fuentes.html" %}
+    </div>
+  </div>
+</article>
+{% include "_relacionadas.html" %}
+{% with cta=ctas.general, inline=false %}{% include "_cta.html" %}{% endwith %}
+{% endblock %}

@@ -1,0 +1,32 @@
+{
+  "general": {
+    "titulo": "Tu menú de cada día, con las cantidades ya calculadas",
+    "texto": "NutriKado te prepara desayuno, comida, cena y snacks según tu objetivo. Si un ingrediente no te gusta, lo cambias por otro equivalente y sigues con tu plan.",
+    "boton": "Descargar NutriKado"
+  },
+  "recetas": {
+    "titulo": "¿Quieres esta receta con tus cantidades?",
+    "texto": "En NutriKado las recetas del día vienen ajustadas a tu plan: no tienes que calcular ni pesar a ojo. Y si te falta un ingrediente, la app te propone otro equivalente.",
+    "boton": "Ver mi menú en NutriKado"
+  },
+  "equivalencias": {
+    "titulo": "Cambia ingredientes sin salirte del plan",
+    "texto": "Dentro de NutriKado, cada ingrediente de tu menú tiene un botón para cambiarlo por otro equivalente, con la cantidad ya calculada.",
+    "boton": "Probar NutriKado"
+  },
+  "menu": {
+    "titulo": "Deja que la app haga el menú por ti",
+    "texto": "NutriKado te da un menú para cada día y la lista de la compra con lo que necesitas. Puedes ver los próximos días para organizarte.",
+    "boton": "Descargar NutriKado"
+  },
+  "calorias": {
+    "titulo": "Olvídate de contar calorías",
+    "texto": "Con unas preguntas, NutriKado calcula lo que necesitas y lo convierte en recetas con las cantidades hechas. Tú solo cocinas.",
+    "boton": "Hacer el cuestionario gratis"
+  },
+  "habitos": {
+    "titulo": "Un hábito que puedas mantener",
+    "texto": "NutriKado no te prohíbe nada: te ayuda a que la mayoría de tus comidas sean buenas, con racha, registro de agua y lecciones cortas de nutrición.",
+    "boton": "Descargar NutriKado"
+  }
+}

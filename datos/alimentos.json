@@ -1,0 +1,4212 @@
+[
+{
+"id": "ACEITE DE COCO",
+"nombre": "Aceite de coco",
+"kcal": 900.0,
+"p": 0.0,
+"c": 0.0,
+"g": 100.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "ACEITE DE GIRASOL",
+"nombre": "Aceite de girasol",
+"kcal": 828.0,
+"p": 0.0,
+"c": 0.0,
+"g": 92.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "ACEITE DE OLIVA",
+"nombre": "Aceite de oliva",
+"kcal": 900.0,
+"p": 0.0,
+"c": 0.0,
+"g": 100.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "ACEITUNA RELLENA DE ANCHOAS",
+"nombre": "Aceituna rellena de anchoas",
+"kcal": 159.0,
+"p": 1.5,
+"c": 0.0,
+"g": 16.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "ACEITUNAS NEGRAS SIN HUESO (HACENDADO)",
+"nombre": "Aceitunas negras sin hueso (hacendado)",
+"kcal": 119.0,
+"p": 0.5,
+"c": 0.0,
+"g": 13.0,
+"tipo": "G",
+"publico": false
+},
+{
+"id": "ACEITUNAS VERDES SIN HUESO",
+"nombre": "Aceitunas verdes sin hueso",
+"kcal": 169.0,
+"p": 1.0,
+"c": 0.0,
+"g": 17.7,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "AGUACATE/GUACAMOLE",
+"nombre": "Aguacate",
+"kcal": 149.0,
+"p": 1.9,
+"c": 2.0,
+"g": 13.7,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "ALBARICOQUE/DAMASCO",
+"nombre": "Albaricoque",
+"kcal": 45.6,
+"p": 1.4,
+"c": 9.1,
+"g": 0.4,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "ALBÓNDIGAS DE CERDO",
+"nombre": "Albóndigas de cerdo",
+"kcal": 232.0,
+"p": 16.0,
+"c": 0.5,
+"g": 19.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "ALBÓNDIGAS DE POLLO",
+"nombre": "Albóndigas de pollo",
+"kcal": 167.0,
+"p": 17.9,
+"c": 1.4,
+"g": 9.6,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "ALITAS PARTIDAS POLLO (HACENDADO)",
+"nombre": "Alitas partidas pollo (hacendado)",
+"kcal": 154.9,
+"p": 19.0,
+"c": 0.6,
+"g": 8.5,
+"tipo": "PG",
+"publico": false
+},
+{
+"id": "ALMEJAS",
+"nombre": "Almejas",
+"kcal": 71.6,
+"p": 10.9,
+"c": 5.2,
+"g": 0.8,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "ALMENDRAS",
+"nombre": "Almendras",
+"kcal": 613.0,
+"p": 21.0,
+"c": 22.0,
+"g": 49.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "ALMENDRAS BAÑADAS EN CHOCOLATE",
+"nombre": "Almendras bañadas en chocolate",
+"kcal": 530.0,
+"p": 10.0,
+"c": 46.0,
+"g": 34.0,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "ALTRAMUCES",
+"nombre": "Altramuces",
+"kcal": 105.0,
+"p": 12.0,
+"c": 9.0,
+"g": 1.7,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "ALUBIA BLANCA (PESO EN CRUDO)",
+"nombre": "Alubia blanca (en crudo)",
+"kcal": 292.0,
+"p": 21.4,
+"c": 40.0,
+"g": 1.0,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "ALUBIA BLANCA EN CONSERVA",
+"nombre": "Alubia blanca en conserva",
+"kcal": 83.0,
+"p": 5.8,
+"c": 10.7,
+"g": 0.4,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "ANACARDOS",
+"nombre": "Anacardos",
+"kcal": 566.0,
+"p": 15.0,
+"c": 23.0,
+"g": 46.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "ANCHOAS EN ACEITE DE OLIVA (escurrido)",
+"nombre": "Anchoas en aceite de oliva (escurrido)",
+"kcal": 185.7,
+"p": 21.0,
+"c": 0.4,
+"g": 10.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "AQUARIUS",
+"nombre": "Aquarius",
+"kcal": 20.0,
+"p": 0.0,
+"c": 4.4,
+"g": 0.0,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "ARÁNDANOS CONGELADOS",
+"nombre": "Arándanos congelados",
+"kcal": 44.0,
+"p": 0.0,
+"c": 11.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "ARROZ BLANCO DE CUALQUIER TIPO (PESO EN CRUDO)",
+"nombre": "Arroz blanco (en crudo)",
+"kcal": 349.3,
+"p": 8.2,
+"c": 78.0,
+"g": 0.5,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "ARROZ COCIDO EN VASITOS",
+"nombre": "Arroz cocido en vasitos",
+"kcal": 150.0,
+"p": 3.3,
+"c": 31.0,
+"g": 2.1,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "ARROZ CON LECHE",
+"nombre": "Arroz con leche",
+"kcal": 138.0,
+"p": 3.5,
+"c": 22.7,
+"g": 3.7,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "ARROZ INTEGRAL (PESO EN CRUDO)",
+"nombre": "Arroz integral (en crudo)",
+"kcal": 332.9,
+"p": 8.2,
+"c": 69.4,
+"g": 2.5,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "Arroz para microondas Hacendado ultracongelado",
+"nombre": "Arroz para microondas hacendado ultracongelado",
+"kcal": 126.0,
+"p": 2.7,
+"c": 28.0,
+"g": 0.3,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "ARROZ TRES DELICIAS",
+"nombre": "Arroz tres delicias",
+"kcal": 109.6,
+"p": 4.8,
+"c": 19.0,
+"g": 1.6,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "ATÚN CLARO AL NATURAL (escurrido)",
+"nombre": "Atún claro al natural (escurrido)",
+"kcal": 98.0,
+"p": 21.0,
+"c": 0.5,
+"g": 1.2,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "ATÚN CLARO CON ACEITE OLIVA (escurrido)",
+"nombre": "Atún claro con aceite oliva (escurrido)",
+"kcal": 245.0,
+"p": 21.0,
+"c": 0.9,
+"g": 18.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "ATÚN FRESCO",
+"nombre": "Atún fresco",
+"kcal": 80.3,
+"p": 18.0,
+"c": 0.5,
+"g": 0.7,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "AVELLANAS",
+"nombre": "Avellanas",
+"kcal": 691.0,
+"p": 17.0,
+"c": 5.0,
+"g": 67.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "AZUCAR",
+"nombre": "Azúcar",
+"kcal": 400.0,
+"p": 0.0,
+"c": 100.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "BACALAO",
+"nombre": "Bacalao",
+"kcal": 73.0,
+"p": 15.0,
+"c": 1.0,
+"g": 1.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "Bacon en tacos",
+"nombre": "Bacon en tacos",
+"kcal": 287.0,
+"p": 15.0,
+"c": 0.5,
+"g": 25.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "BATIDO DE PROTEINAS DE DISTINTOS SABORES SIN AZÚCAR AÑADIDO",
+"nombre": "Batido de proteínas de distintos sabores sin azúcar añadido",
+"kcal": 52.0,
+"p": 7.1,
+"c": 5.0,
+"g": 0.4,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "Bebida de arroz con avellanas",
+"nombre": "Bebida de arroz con avellanas",
+"kcal": 50.0,
+"p": 0.6,
+"c": 6.9,
+"g": 2.1,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "BEBIDA DE ARROZ sin azúcar",
+"nombre": "Bebida de arroz sin azúcar",
+"kcal": 38.0,
+"p": 0.4,
+"c": 6.4,
+"g": 1.2,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "BEBIDA DE AVENA CON AZÚCAR",
+"nombre": "Bebida de avena con azúcar",
+"kcal": 49.0,
+"p": 1.2,
+"c": 9.0,
+"g": 0.7,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "BEBIDA DE AVENA CON CAFÉ",
+"nombre": "Bebida de avena con café",
+"kcal": 47.0,
+"p": 1.2,
+"c": 6.4,
+"g": 1.8,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "BEBIDA DE AVENA SIN AZUCAR (HACENDADO)",
+"nombre": "Bebida de avena sin azúcar (hacendado)",
+"kcal": 50.0,
+"p": 0.5,
+"c": 6.8,
+"g": 2.5,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "BEBIDA DE SOJA CON AZUCAR",
+"nombre": "Bebida de soja con azúcar",
+"kcal": 43.0,
+"p": 3.1,
+"c": 3.0,
+"g": 1.7,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "BEBIDA DE SOJA SIN AZÚCARES",
+"nombre": "Bebida de soja sin azúcares",
+"kcal": 30.1,
+"p": 3.1,
+"c": 0.6,
+"g": 1.7,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "Bebida láctea Omega 3 Puleva con nueces y leche desnatada",
+"nombre": "Bebida láctea omega 3 puleva con nueces y leche desnatada",
+"kcal": 49.9,
+"p": 2.9,
+"c": 4.4,
+"g": 2.3,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "BEBIDA VEGETAL O LECHE DE COCO SIN AZÚCAR (ALPRO)",
+"nombre": "Bebida vegetal o leche de coco sin azúcar (alpro)",
+"kcal": 11.2,
+"p": 0.0,
+"c": 0.1,
+"g": 1.2,
+"tipo": "G",
+"publico": false
+},
+{
+"id": "BESUGO",
+"nombre": "Besugo",
+"kcal": 90.0,
+"p": 18.0,
+"c": 0.0,
+"g": 2.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "BISCOTES",
+"nombre": "Biscotes",
+"kcal": 397.2,
+"p": 11.0,
+"c": 73.0,
+"g": 6.8,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "BONIATO/BATATA",
+"nombre": "Boniato",
+"kcal": 87.3,
+"p": 1.6,
+"c": 20.0,
+"g": 0.1,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "BONITO DEL NORTE EN ACEITE DE OLIVA",
+"nombre": "Bonito del norte en aceite de oliva",
+"kcal": 349.0,
+"p": 17.0,
+"c": 0.5,
+"g": 31.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "BOQUERONES EN VINAGRE CON ACEITE DE GIRASOL (ESCURRIDO)",
+"nombre": "Boquerones en vinagre con aceite de girasol (escurrido)",
+"kcal": 156.0,
+"p": 24.7,
+"c": 0.7,
+"g": 6.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "BROTOLA",
+"nombre": "Brotola",
+"kcal": 81.2,
+"p": 17.0,
+"c": 1.5,
+"g": 0.8,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "BULGUR (PESO EN CRUDO)",
+"nombre": "Bulgur (en crudo)",
+"kcal": 333.5,
+"p": 11.0,
+"c": 69.0,
+"g": 1.5,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "BURRATA",
+"nombre": "Burrata",
+"kcal": 242.8,
+"p": 14.0,
+"c": 1.7,
+"g": 20.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "CABALLA",
+"nombre": "Caballa",
+"kcal": 197.0,
+"p": 20.0,
+"c": 0.0,
+"g": 13.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "CABALLA DEL SUR EN ACEITE DE OLIVA (ESCURRIDA)",
+"nombre": "Caballa del sur en aceite de oliva (escurrida)",
+"kcal": 200.0,
+"p": 22.0,
+"c": 0.5,
+"g": 10.5,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "CACAHUETE",
+"nombre": "Cacahuete",
+"kcal": 585.8,
+"p": 29.5,
+"c": 7.6,
+"g": 48.6,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "CACAHUETE EN POLVO DESGRASADO (HACENDADO)",
+"nombre": "Cacahuete en polvo desgrasado (hacendado)",
+"kcal": 416.0,
+"p": 46.7,
+"c": 21.0,
+"g": 13.0,
+"tipo": "PG",
+"publico": false
+},
+{
+"id": "CACAO 72% (HACENDADO)",
+"nombre": "Cacao 72% (hacendado)",
+"kcal": 568.0,
+"p": 10.0,
+"c": 32.0,
+"g": 42.0,
+"tipo": "G",
+"publico": false
+},
+{
+"id": "CACAO 85% (HACENDADO)",
+"nombre": "Cacao 85% (hacendado)",
+"kcal": 597.0,
+"p": 12.0,
+"c": 20.0,
+"g": 49.0,
+"tipo": "G",
+"publico": false
+},
+{
+"id": "CACAO 99% (HACENDADO)",
+"nombre": "Cacao 99% (hacendado)",
+"kcal": 610.0,
+"p": 15.0,
+"c": 8.0,
+"g": 54.0,
+"tipo": "G",
+"publico": false
+},
+{
+"id": "Cacao Desgrasado En Polvo",
+"nombre": "Cacao desgrasado en polvo",
+"kcal": 301.0,
+"p": 22.0,
+"c": 13.0,
+"g": 11.0,
+"tipo": "G",
+"publico": false
+},
+{
+"id": "Cacao puro en polvo",
+"nombre": "Cacao puro en polvo",
+"kcal": 375.0,
+"p": 25.5,
+"c": 16.3,
+"g": 16.0,
+"tipo": "G",
+"publico": false
+},
+{
+"id": "CAFE LATTE PROTEINA SIN AZÚCAR (KAIKU)",
+"nombre": "Cafe latte proteína sin azúcar (kaiku)",
+"kcal": 55.5,
+"p": 7.7,
+"c": 3.7,
+"g": 1.1,
+"tipo": "PC",
+"publico": false
+},
+{
+"id": "CALAMARES",
+"nombre": "Calamares",
+"kcal": 77.5,
+"p": 16.0,
+"c": 0.0,
+"g": 1.5,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "CALAMARES EN TINTA",
+"nombre": "Calamares en tinta",
+"kcal": 190.0,
+"p": 12.0,
+"c": 6.0,
+"g": 16.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "CAQUI",
+"nombre": "Caqui",
+"kcal": 84.0,
+"p": 0.0,
+"c": 21.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "CARNE DE CODORNIZ",
+"nombre": "Carne de codorniz",
+"kcal": 149.0,
+"p": 21.76,
+"c": 0.0,
+"g": 7.3,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "Carne de Kebab",
+"nombre": "Carne de kebab",
+"kcal": 211.0,
+"p": 21.2,
+"c": 1.0,
+"g": 14.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "CARNE PICADA DE POLLO",
+"nombre": "Carne picada de pollo",
+"kcal": 144.0,
+"p": 17.0,
+"c": 3.0,
+"g": 7.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "CARNE PICADA POLLO Y PAVO (HACENDADO)",
+"nombre": "Carne picada pollo y pavo (hacendado)",
+"kcal": 134.0,
+"p": 19.0,
+"c": 1.0,
+"g": 6.0,
+"tipo": "PG",
+"publico": false
+},
+{
+"id": "CARNE PICADA VACUNO Y CERDO",
+"nombre": "Carne picada vacuno y cerdo",
+"kcal": 190.0,
+"p": 17.0,
+"c": 1.0,
+"g": 12.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "CARRILLADA DE CERDO",
+"nombre": "Carrillada de cerdo",
+"kcal": 140.0,
+"p": 20.0,
+"c": 0.0,
+"g": 7.3,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "CASTAÑAS",
+"nombre": "Castañas",
+"kcal": 172.0,
+"p": 4.1,
+"c": 36.6,
+"g": 1.5,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "CEBOLLA FRITA",
+"nombre": "Cebolla frita",
+"kcal": 580.0,
+"p": 6.0,
+"c": 40.0,
+"g": 44.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "CERALES CRUNCHY DE AVENA (MERCADONA)",
+"nombre": "Cereales crunchy de avena",
+"kcal": 368.2,
+"p": 13.0,
+"c": 66.0,
+"g": 5.8,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "Cereales avena Crunchy de cacao",
+"nombre": "Cereales avena crunchy de cacao",
+"kcal": 369.6,
+"p": 13.0,
+"c": 65.0,
+"g": 6.4,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "Cereales Cereal Mix Hacendado 0% azúcares añadidos",
+"nombre": "Cereales cereal mix hacendado 0% azúcares añadidos",
+"kcal": 372.0,
+"p": 10.0,
+"c": 74.0,
+"g": 4.0,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "Cereales copos de maíz Corn Flakes 0% azúcares añadidos",
+"nombre": "Cereales copos de maíz corn flakes 0% azúcares añadidos",
+"kcal": 373.0,
+"p": 6.7,
+"c": 82.0,
+"g": 1.1,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "CEREALES ESPELTA",
+"nombre": "Cereales espelta",
+"kcal": 364.0,
+"p": 14.6,
+"c": 66.0,
+"g": 2.7,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "CEREZAS",
+"nombre": "Cerezas",
+"kcal": 65.0,
+"p": 1.0,
+"c": 14.0,
+"g": 0.2,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "CHOCOLATE BLANCO",
+"nombre": "Chocolate blanco",
+"kcal": 556.0,
+"p": 6.6,
+"c": 56.0,
+"g": 34.0,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "CHOCOLATE CON LECHE",
+"nombre": "Chocolate con leche",
+"kcal": 556.0,
+"p": 9.3,
+"c": 50.0,
+"g": 35.0,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "CHORIZO DE PAVO",
+"nombre": "Chorizo de pavo",
+"kcal": 309.0,
+"p": 31.0,
+"c": 3.5,
+"g": 19.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "CHORIZO IBERICO",
+"nombre": "Chorizo ibérico",
+"kcal": 446.0,
+"p": 20.0,
+"c": 1.5,
+"g": 40.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "Chuletas aguja de cerdo",
+"nombre": "Chuletas aguja de cerdo",
+"kcal": 189.0,
+"p": 18.0,
+"c": 1.0,
+"g": 12.5,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "Chuletas de cerdo sajonia",
+"nombre": "Chuletas de cerdo sajonia",
+"kcal": 112.0,
+"p": 11.0,
+"c": 3.2,
+"g": 6.3,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "Chuletas de cordero pierna",
+"nombre": "Chuletas de cordero pierna",
+"kcal": 121.4,
+"p": 19.5,
+"c": 0.5,
+"g": 4.6,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "Chuletas lomo de cerdo finas",
+"nombre": "Chuletas lomo de cerdo finas",
+"kcal": 152.0,
+"p": 21.8,
+"c": 2.8,
+"g": 7.2,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "CIRUELA",
+"nombre": "Ciruela",
+"kcal": 53.0,
+"p": 0.8,
+"c": 12.0,
+"g": 0.2,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "CLARA DE HUEVO",
+"nombre": "Clara de huevo",
+"kcal": 48.9,
+"p": 11.0,
+"c": 0.1,
+"g": 0.5,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "COLACAO/NESQUIK",
+"nombre": "Colacao o nesquik",
+"kcal": 377.0,
+"p": 6.6,
+"c": 78.0,
+"g": 2.5,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "CONEJO",
+"nombre": "Conejo",
+"kcal": 172.0,
+"p": 25.0,
+"c": 0.0,
+"g": 8.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "CONEJO TROCEADO (HACENDADO)",
+"nombre": "Conejo troceado (hacendado)",
+"kcal": 131.7,
+"p": 21.0,
+"c": 0.0,
+"g": 5.3,
+"tipo": "PG",
+"publico": false
+},
+{
+"id": "COPOS DE AVENA",
+"nombre": "Copos de avena",
+"kcal": 355.0,
+"p": 14.0,
+"c": 59.0,
+"g": 7.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "CORDERO",
+"nombre": "Cordero",
+"kcal": 330.0,
+"p": 15.0,
+"c": 0.0,
+"g": 30.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "CORNFLAKES SIN AZÚCAR",
+"nombre": "Cornflakes sin azúcar",
+"kcal": 372.1,
+"p": 7.0,
+"c": 84.0,
+"g": 0.9,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "CORZO",
+"nombre": "Corzo",
+"kcal": 102.0,
+"p": 21.0,
+"c": 0.0,
+"g": 2.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "COSTILLAS DE CERDO",
+"nombre": "Costillas de cerdo",
+"kcal": 282.0,
+"p": 17.0,
+"c": 0.0,
+"g": 22.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "COULANT DE CHOCOLATE",
+"nombre": "Coulant de chocolate",
+"kcal": 390.0,
+"p": 6.5,
+"c": 40.2,
+"g": 21.8,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "COUS COUS",
+"nombre": "Cous cous",
+"kcal": 340.2,
+"p": 12.0,
+"c": 69.0,
+"g": 1.8,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "CREMA CALABAZA Y ZANAHORIA (HACENDADO)",
+"nombre": "Crema calabaza y zanahoria (hacendado)",
+"kcal": 46.6,
+"p": 0.4,
+"c": 5.4,
+"g": 2.6,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "CREMA DE ALMENDRAS 100%",
+"nombre": "Crema de almendras 100%",
+"kcal": 665.0,
+"p": 24.0,
+"c": 0,
+"g": 59.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "CREMA DE CACAHUETES 100%",
+"nombre": "Crema de cacahuetes 100%",
+"kcal": 598.0,
+"p": 30.0,
+"c": 7.0,
+"g": 50.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "CREMA DE CALABAZA (HACENDADO)",
+"nombre": "Crema de calabaza (hacendado)",
+"kcal": 34.1,
+"p": 0.7,
+"c": 4.9,
+"g": 1.3,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "Crema de lentejas Hacendado",
+"nombre": "Crema de lentejas hacendado",
+"kcal": 70.0,
+"p": 4.6,
+"c": 6.1,
+"g": 2.2,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "CREMA DE POLLO CON VERDURAS HACENDADO",
+"nombre": "Crema de pollo con verduras hacendado",
+"kcal": 43.4,
+"p": 1.0,
+"c": 4.0,
+"g": 2.6,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "CREMA DE VERDURAS (HACENDADO)",
+"nombre": "Crema de verduras (hacendado)",
+"kcal": 44.6,
+"p": 0.6,
+"c": 4.7,
+"g": 2.6,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "CROISSANT DE CHOCOLATE",
+"nombre": "Croissant de chocolate",
+"kcal": 500.0,
+"p": 6.2,
+"c": 47.0,
+"g": 31.0,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "DATILES/PASAS",
+"nombre": "Dátiles o pasas",
+"kcal": 308.0,
+"p": 2.0,
+"c": 75.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "DONUTS CHOCOLATE",
+"nombre": "Donuts chocolate",
+"kcal": 458.0,
+"p": 7.0,
+"c": 40.0,
+"g": 30.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "DORADA",
+"nombre": "Dorada",
+"kcal": 134.0,
+"p": 20.0,
+"c": 0.0,
+"g": 6.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "DORITOS CHILLI",
+"nombre": "Doritos chilli",
+"kcal": 506.0,
+"p": 6.6,
+"c": 62.3,
+"g": 25.6,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "DURAZNO",
+"nombre": "Melocotón (durazno)",
+"kcal": 162.3,
+"p": 0.9,
+"c": 39.0,
+"g": 0.3,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "EMPANADA DE ATÚN (MERCADONA)",
+"nombre": "Empanada de atún (mercadona)",
+"kcal": 230.0,
+"p": 8.0,
+"c": 30.0,
+"g": 11.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "Empanada rellena de pollo y setas con crema de queso",
+"nombre": "Empanada rellena de pollo y setas con crema de queso",
+"kcal": 265.6,
+"p": 7.4,
+"c": 32.0,
+"g": 12.0,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "EMPERADOR",
+"nombre": "Emperador",
+"kcal": 151.1,
+"p": 20.0,
+"c": 0.0,
+"g": 7.9,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "Ensalada California",
+"nombre": "Ensalada california",
+"kcal": 226.0,
+"p": 5.3,
+"c": 18.0,
+"g": 14.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "ENSALADA WRAP TEXAS (HACENDADO)",
+"nombre": "Ensalada wrap texas (hacendado)",
+"kcal": 185.0,
+"p": 9.6,
+"c": 15.0,
+"g": 9.3,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "ENSATUN (HACENDADO)",
+"nombre": "Ensatun (hacendado)",
+"kcal": 156.0,
+"p": 8.5,
+"c": 5.1,
+"g": 11.0,
+"tipo": "PG",
+"publico": false
+},
+{
+"id": "FIDEOS",
+"nombre": "Fideos",
+"kcal": 329.0,
+"p": 12.0,
+"c": 68.0,
+"g": 1.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "FIDEUÁ (PESO EN CRUDO)",
+"nombre": "Fideuá (en crudo)",
+"kcal": 338.0,
+"p": 12.0,
+"c": 68.0,
+"g": 2.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "Filete de lomo extra-tierno (Hacendado)",
+"nombre": "Filete de lomo extra-tierno (hacendado)",
+"kcal": 92.0,
+"p": 19.0,
+"c": 1.0,
+"g": 3.5,
+"tipo": "P",
+"publico": false
+},
+{
+"id": "FILETES DE PECHUGA DE PAVO",
+"nombre": "Filetes de pechuga de pavo",
+"kcal": 109.0,
+"p": 25.0,
+"c": 0.0,
+"g": 1.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "Filetes de vacuno",
+"nombre": "Filetes de vacuno",
+"kcal": 125.5,
+"p": 23.0,
+"c": 0.5,
+"g": 3.5,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "Filetes secreto de cerdo",
+"nombre": "Filetes secreto de cerdo",
+"kcal": 146.0,
+"p": 19.0,
+"c": 0.0,
+"g": 7.5,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "FLAN",
+"nombre": "Flan",
+"kcal": 149.7,
+"p": 5.0,
+"c": 25.0,
+"g": 3.3,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "FLAN PROTEICO",
+"nombre": "Flan proteico",
+"kcal": 62.0,
+"p": 10.0,
+"c": 6.0,
+"g": 0.0,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "FRESA",
+"nombre": "Fresa",
+"kcal": 36.1,
+"p": 0.67,
+"c": 7.68,
+"g": 0.3,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "FRITADA PISTO",
+"nombre": "Fritada pisto",
+"kcal": 88.0,
+"p": 1.2,
+"c": 10.0,
+"g": 4.8,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "FRUTA",
+"nombre": "Fruta",
+"kcal": 50.0,
+"p": 0.0,
+"c": 12.5,
+"g": 0.0,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "FRUTA DESHIDRATADA",
+"nombre": "Fruta deshidratada",
+"kcal": 260.0,
+"p": 0.0,
+"c": 65.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "FRUTOS ROJOS",
+"nombre": "Frutos rojos",
+"kcal": 48.0,
+"p": 0.0,
+"c": 12.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "FRUTOS SECOS A ELEGIR",
+"nombre": "Frutos secos a elegir",
+"kcal": 700.6,
+"p": 15.2,
+"c": 13.7,
+"g": 65.0,
+"tipo": "G",
+"publico": false
+},
+{
+"id": "FRUTOS SECOS O CACAO 85% O SUPERIOR",
+"nombre": "Frutos secos o cacao 85% o superior",
+"kcal": 700.6,
+"p": 15.2,
+"c": 13.7,
+"g": 65.0,
+"tipo": "G",
+"publico": false
+},
+{
+"id": "FUET ESPETEC",
+"nombre": "Fuet espetec",
+"kcal": 421.6,
+"p": 27.5,
+"c": 1.4,
+"g": 34.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "GALLETA MARÍA DORADA (HACENDADO)",
+"nombre": "Galleta maría dorada (hacendado)",
+"kcal": 443.0,
+"p": 7.0,
+"c": 71.0,
+"g": 14.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "GALLETAS CON CEREALES Y PEPITAS DE CHOCOLATE NEGRO 0% AZUCARES",
+"nombre": "Galletas con cereales y pepitas de chocolate negro 0% azúcares",
+"kcal": 424.7,
+"p": 8.8,
+"c": 54.4,
+"g": 19.1,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "GALLETAS DIGESTIVE AVENA HACENDADO",
+"nombre": "Galletas digestive avena hacendado",
+"kcal": 477.0,
+"p": 7.7,
+"c": 61.0,
+"g": 21.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "GALLETAS DIGESTIVE CHOCOLATE",
+"nombre": "Galletas digestive chocolate",
+"kcal": 463.0,
+"p": 6.0,
+"c": 63.0,
+"g": 20.0,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "GALLETAS TOSTARRICA",
+"nombre": "Galletas tostarrica",
+"kcal": 463.0,
+"p": 7.5,
+"c": 73.0,
+"g": 15.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "GAMBAS PELADAS",
+"nombre": "Gambas peladas",
+"kcal": 71.8,
+"p": 14.7,
+"c": 1.0,
+"g": 1.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "GARBANZOS (PESO EN CRUDO)",
+"nombre": "Garbanzos (en crudo)",
+"kcal": 348.0,
+"p": 18.6,
+"c": 47.5,
+"g": 6.1,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "GARBANZOS EN CONSERVA",
+"nombre": "Garbanzos en conserva",
+"kcal": 95.7,
+"p": 6.3,
+"c": 13.8,
+"g": 1.7,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "Gazpacho fresco Hacendado",
+"nombre": "Gazpacho fresco hacendado",
+"kcal": 75.0,
+"p": 0.6,
+"c": 2.5,
+"g": 7.0,
+"tipo": "G",
+"publico": false
+},
+{
+"id": "Gazpacho tradicional Hacendado",
+"nombre": "Gazpacho tradicional hacendado",
+"kcal": 40.0,
+"p": 1.0,
+"c": 3.4,
+"g": 2.6,
+"tipo": "G",
+"publico": false
+},
+{
+"id": "GNOCCHI",
+"nombre": "Gnocchi",
+"kcal": 172.0,
+"p": 4.5,
+"c": 37.6,
+"g": 0.4,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "GOTAS CHOCOLATE (MERCADONA)",
+"nombre": "Gotas chocolate (mercadona)",
+"kcal": 485.0,
+"p": 6.0,
+"c": 59.0,
+"g": 25.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "GRANADA",
+"nombre": "Granada",
+"kcal": 68.0,
+"p": 1.0,
+"c": 17.7,
+"g": 0.3,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "GUACAMOLE",
+"nombre": "Guacamole",
+"kcal": 149.0,
+"p": 1.9,
+"c": 2.0,
+"g": 13.7,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "GUISANTES",
+"nombre": "Guisantes",
+"kcal": 75.0,
+"p": 5.2,
+"c": 6.0,
+"g": 1.0,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "GULAS",
+"nombre": "Gulas",
+"kcal": 134.1,
+"p": 7.4,
+"c": 8.8,
+"g": 7.7,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "Gyozas pollo y verduras",
+"nombre": "Gyozas pollo y verduras",
+"kcal": 165.0,
+"p": 5.7,
+"c": 23.0,
+"g": 5.6,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "HABAS",
+"nombre": "Habas",
+"kcal": 57.0,
+"p": 7.0,
+"c": 3.0,
+"g": 0.7,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "Hamburguesa de pavo y espinacas",
+"nombre": "Hamburguesa de pavo y espinacas",
+"kcal": 129.0,
+"p": 14.0,
+"c": 1.0,
+"g": 6.9,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "HAMBURGUESA DE POLLO",
+"nombre": "Hamburguesa de pollo",
+"kcal": 129.0,
+"p": 16.0,
+"c": 1.6,
+"g": 5.8,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "HAMBURGUESA DE VACUNO",
+"nombre": "Hamburguesa de vacuno",
+"kcal": 222.5,
+"p": 17.0,
+"c": 3.1,
+"g": 14.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "Hamburguesa de Vacuno Angus",
+"nombre": "Hamburguesa de vacuno angus",
+"kcal": 195.0,
+"p": 15.0,
+"c": 0.0,
+"g": 15.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "HAMBURGUESA ORIGINALES VEGANA (HEURA)",
+"nombre": "Hamburguesa originales vegana (heura)",
+"kcal": 207.0,
+"p": 19.0,
+"c": 4.2,
+"g": 12.0,
+"tipo": "PG",
+"publico": false
+},
+{
+"id": "HAMBURGUESA VACUNO JAMON Y CEBOLLA CARAMELIZADA (HACENDADO)",
+"nombre": "Hamburguesa vacuno jamon y cebolla caramelizada (hacendado)",
+"kcal": 213.0,
+"p": 17.0,
+"c": 3.4,
+"g": 15.0,
+"tipo": "PG",
+"publico": false
+},
+{
+"id": "HARINA DE ARROZ",
+"nombre": "Harina de arroz",
+"kcal": 361.0,
+"p": 7.0,
+"c": 81.0,
+"g": 1.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "harina de avena",
+"nombre": "Harina de avena",
+"kcal": 351.8,
+"p": 13.5,
+"c": 58.7,
+"g": 7.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "HARINA DE MAIZ BLANCO PRECOCIDA",
+"nombre": "Harina de maíz blanco precocida",
+"kcal": 351.2,
+"p": 7.8,
+"c": 75.5,
+"g": 2.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "HARINA DE TRIGO INTEGRAL",
+"nombre": "Harina de trigo integral",
+"kcal": 359.0,
+"p": 13.0,
+"c": 72.5,
+"g": 1.8,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "HARINA FINA DE MAÍZ",
+"nombre": "Harina fina de maíz",
+"kcal": 350.5,
+"p": 0.5,
+"c": 86.0,
+"g": 0.5,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "HELADO MAGNUM",
+"nombre": "Helado magnum",
+"kcal": 322.2,
+"p": 3.8,
+"c": 34.0,
+"g": 19.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "HELADO PROTEÍNAS DE PLÁTANO (HACENDADO)",
+"nombre": "Helado proteínas de plátano (hacendado)",
+"kcal": 148.4,
+"p": 9.3,
+"c": 17.0,
+"g": 4.8,
+"tipo": "PCG",
+"publico": false
+},
+{
+"id": "HIGADO DE TERNERA",
+"nombre": "Hígado de ternera",
+"kcal": 141.0,
+"p": 20.0,
+"c": 4.0,
+"g": 5.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "HIGOS",
+"nombre": "Higos",
+"kcal": 80.0,
+"p": 0.0,
+"c": 20.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "HORCHATA FRESCA",
+"nombre": "Horchata fresca",
+"kcal": 99.0,
+"p": 0.9,
+"c": 15.1,
+"g": 3.6,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "HUESITO",
+"nombre": "Huesito",
+"kcal": 500.0,
+"p": 6.5,
+"c": 65.0,
+"g": 24.6,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "HUEVO",
+"nombre": "Huevo",
+"kcal": 133.0,
+"p": 12.1,
+"c": 0.6,
+"g": 9.2,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "HUEVOS COCIDOS",
+"nombre": "Huevos cocidos",
+"kcal": 121.0,
+"p": 13.0,
+"c": 0.5,
+"g": 7.7,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "HUMMUS",
+"nombre": "Hummus",
+"kcal": 311.0,
+"p": 6.0,
+"c": 11.0,
+"g": 25.8,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "JABALÍ",
+"nombre": "Jabalí",
+"kcal": 111.0,
+"p": 21.0,
+"c": 0.0,
+"g": 3.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "JAMÓN COCIDO NATURAL",
+"nombre": "Jamón cocido natural",
+"kcal": 102.1,
+"p": 19.0,
+"c": 0.9,
+"g": 2.5,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "Jamón de bellota ibérico",
+"nombre": "Jamón de bellota ibérico",
+"kcal": 392.0,
+"p": 29.0,
+"c": 1.0,
+"g": 30.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "JAMÓN SERRANO",
+"nombre": "Jamón serrano",
+"kcal": 239.7,
+"p": 33.4,
+"c": 0.2,
+"g": 11.7,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "JUREL",
+"nombre": "Jurel",
+"kcal": 133.86,
+"p": 19.29,
+"c": 0.0,
+"g": 6.3,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "KEFIR",
+"nombre": "Kefir",
+"kcal": 74.0,
+"p": 3.9,
+"c": 5.1,
+"g": 4.2,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "KETCHUP",
+"nombre": "Ketchup",
+"kcal": 115.0,
+"p": 1.3,
+"c": 27.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "KETCHUP 0 HACENDADO",
+"nombre": "Ketchup 0 hacendado",
+"kcal": 83.0,
+"p": 1.7,
+"c": 17.8,
+"g": 0.0,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "KITKAT",
+"nombre": "Kitkat",
+"kcal": 534.0,
+"p": 8.0,
+"c": 58.0,
+"g": 30.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "KIWI",
+"nombre": "Kiwi",
+"kcal": 73.0,
+"p": 1.0,
+"c": 15.0,
+"g": 1.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "LANGOSTINOS",
+"nombre": "Langostinos",
+"kcal": 93.0,
+"p": 20.0,
+"c": 1.0,
+"g": 1.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "LECHE + PROTEINA",
+"nombre": "Leche + proteína",
+"kcal": 44.0,
+"p": 6.0,
+"c": 5.0,
+"g": 0.0,
+"tipo": "PC",
+"publico": false
+},
+{
+"id": "LECHE DE ALMENDRAS ZERO AZÚCARES",
+"nombre": "Leche de almendras zero azúcares",
+"kcal": 15.5,
+"p": 0.5,
+"c": 0.0,
+"g": 1.5,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "LECHE DESNATADA",
+"nombre": "Leche desnatada",
+"kcal": 33.9,
+"p": 3.1,
+"c": 4.7,
+"g": 0.3,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "LECHE ENTERA",
+"nombre": "Leche entera",
+"kcal": 63.0,
+"p": 3.1,
+"c": 4.6,
+"g": 3.6,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "LECHE EVAPORADA (MERCADONA)",
+"nombre": "Leche evaporada (mercadona)",
+"kcal": 116.4,
+"p": 7.4,
+"c": 11.0,
+"g": 4.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "LECHE FERMENTADA",
+"nombre": "Leche fermentada",
+"kcal": 41.0,
+"p": 3.2,
+"c": 4.0,
+"g": 1.5,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "LECHE O PREPARADO DE COCO PARA COCINAR",
+"nombre": "Leche o preparado de coco para cocinar",
+"kcal": 168.0,
+"p": 0.0,
+"c": 2.9,
+"g": 17.0,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "LECHE SEMIDESNATADA",
+"nombre": "Leche semidesnatada",
+"kcal": 46.4,
+"p": 3.3,
+"c": 4.7,
+"g": 1.6,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "Leche semidesnatada de cabra",
+"nombre": "Leche semidesnatada de cabra",
+"kcal": 50.0,
+"p": 3.4,
+"c": 4.5,
+"g": 1.6,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "LECHE SEMIDESNATADA SIN LACTOSA",
+"nombre": "Leche semidesnatada sin lactosa",
+"kcal": 43.9,
+"p": 3.0,
+"c": 4.6,
+"g": 1.5,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "LECHE SIN LACTOSA DESNATADA",
+"nombre": "Leche sin lactosa desnatada",
+"kcal": 24.0,
+"p": 3.0,
+"c": 3.0,
+"g": 0.0,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "LEGUMBRE EN CONSERVA A ELEGIR",
+"nombre": "Legumbre en conserva a elegir",
+"kcal": 89.4,
+"p": 6.3,
+"c": 13.8,
+"g": 1.0,
+"tipo": "PC",
+"publico": false
+},
+{
+"id": "LEGUMBRES EN SECO",
+"nombre": "Legumbres en seco",
+"kcal": 322.0,
+"p": 19.0,
+"c": 48.0,
+"g": 6.0,
+"tipo": "PC",
+"publico": false
+},
+{
+"id": "LENGUADO",
+"nombre": "Lenguado",
+"kcal": 77.7,
+"p": 16.5,
+"c": 0.0,
+"g": 1.3,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "LENTEJA ROJA SECA",
+"nombre": "Lenteja roja seca",
+"kcal": 282.9,
+"p": 24.0,
+"c": 42.0,
+"g": 2.1,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "LENTEJAS (PESO EN CRUDO)",
+"nombre": "Lentejas (en crudo)",
+"kcal": 330.0,
+"p": 22.0,
+"c": 56.0,
+"g": 2.0,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "LENTEJAS EN CONSERVA",
+"nombre": "Lentejas en conserva",
+"kcal": 86.6,
+"p": 6.2,
+"c": 13.2,
+"g": 1.0,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "LOMO DE CERDO (SIN GRASA)",
+"nombre": "Lomo de cerdo (sin grasa)",
+"kcal": 118.2,
+"p": 22.8,
+"c": 0.0,
+"g": 3.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "LOMO DE PAVO",
+"nombre": "Lomo de pavo",
+"kcal": 215.0,
+"p": 40.0,
+"c": 0.7,
+"g": 5.8,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "LOMO EMBUCHADO",
+"nombre": "Lomo embuchado",
+"kcal": 199.0,
+"p": 38.0,
+"c": 0.5,
+"g": 5.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "LONGANIZA DE CERDO",
+"nombre": "Longaniza de cerdo",
+"kcal": 218.0,
+"p": 13.0,
+"c": 1.0,
+"g": 18.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "LONGANIZA DE POLLO (HACENDADO)",
+"nombre": "Longaniza de pollo (hacendado)",
+"kcal": 120.0,
+"p": 16.0,
+"c": 0.8,
+"g": 6.0,
+"tipo": "PG",
+"publico": false
+},
+{
+"id": "LUBINA",
+"nombre": "Lubina",
+"kcal": 81.0,
+"p": 18.0,
+"c": 0.0,
+"g": 1.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "MAGDALENAS",
+"nombre": "Magdalenas",
+"kcal": 415.0,
+"p": 5.0,
+"c": 51.0,
+"g": 21.0,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "MAÍZ DE LATA",
+"nombre": "Maíz de lata",
+"kcal": 75.0,
+"p": 2.6,
+"c": 9.3,
+"g": 2.3,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "MANDARINA",
+"nombre": "Mandarina",
+"kcal": 38.4,
+"p": 0.6,
+"c": 9.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "MANGO",
+"nombre": "Mango",
+"kcal": 52.0,
+"p": 0.0,
+"c": 13.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "MANTEQUILLA",
+"nombre": "Mantequilla",
+"kcal": 746.0,
+"p": 0.5,
+"c": 1.5,
+"g": 82.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "MANTEQUILLA DE ANACARDOS 100%",
+"nombre": "Mantequilla de anacardos 100%",
+"kcal": 620.1,
+"p": 20.6,
+"c": 19.0,
+"g": 51.3,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "MANTEQUILLA LIGHT",
+"nombre": "Mantequilla light",
+"kcal": 375.0,
+"p": 0.5,
+"c": 1.0,
+"g": 41.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "MANZANA",
+"nombre": "Manzana",
+"kcal": 55.2,
+"p": 0.0,
+"c": 13.8,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "MASA DE PIZZA",
+"nombre": "Masa de pizza",
+"kcal": 272.2,
+"p": 8.6,
+"c": 50.0,
+"g": 4.2,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "MASA FRESCA EMPANADA",
+"nombre": "Masa fresca empanada",
+"kcal": 361.9,
+"p": 5.4,
+"c": 43.0,
+"g": 18.7,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "Maxi pan de hamburguesa Hacendado",
+"nombre": "Maxi pan de hamburguesa hacendado",
+"kcal": 277.0,
+"p": 9.4,
+"c": 44.0,
+"g": 6.2,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "MAYONESA",
+"nombre": "Mayonesa",
+"kcal": 599.0,
+"p": 0.6,
+"c": 2.4,
+"g": 65.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "MAYONESA LIGERESA",
+"nombre": "Mayonesa ligeresa",
+"kcal": 283.0,
+"p": 1.0,
+"c": 9.0,
+"g": 27.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "MAYONESA LIGHT",
+"nombre": "Mayonesa light",
+"kcal": 292.0,
+"p": 0.8,
+"c": 4.7,
+"g": 30.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "MEDALLONES SOLOMILLO CERDO",
+"nombre": "Medallones solomillo cerdo",
+"kcal": 100.0,
+"p": 17.4,
+"c": 0.4,
+"g": 3.2,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "MEJILLONES AL NATURAL (ESCURRIDOS)",
+"nombre": "Mejillones al natural (escurridos)",
+"kcal": 119.0,
+"p": 18.0,
+"c": 3.0,
+"g": 4.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "MEJILLONES ESCABECHE (ESCURRIDOS)",
+"nombre": "Mejillones escabeche (escurridos)",
+"kcal": 194.4,
+"p": 13.0,
+"c": 4.1,
+"g": 14.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "MELOCOTÓN",
+"nombre": "Melocotón",
+"kcal": 43.1,
+"p": 0.6,
+"c": 9.5,
+"g": 0.3,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "MELÓN",
+"nombre": "Melón",
+"kcal": 37.0,
+"p": 0.8,
+"c": 8.0,
+"g": 0.2,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "MERLUZA",
+"nombre": "Merluza",
+"kcal": 76.5,
+"p": 18.0,
+"c": 0.0,
+"g": 0.5,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "MERMELADA",
+"nombre": "Mermelada",
+"kcal": 192.0,
+"p": 0.0,
+"c": 48.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "MERMELADA 0% AZÚCARES",
+"nombre": "Mermelada 0% azúcares",
+"kcal": 40.0,
+"p": 0.6,
+"c": 11.5,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "MERO",
+"nombre": "Mero",
+"kcal": 80.8,
+"p": 19.0,
+"c": 1.2,
+"g": 0.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "MIEL",
+"nombre": "Miel",
+"kcal": 320.0,
+"p": 0.0,
+"c": 80.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "Mini burgers vegetales Hacendado con espinacas y zanahoria",
+"nombre": "Mini burgers vegetales hacendado con espinacas y zanahoria",
+"kcal": 233.0,
+"p": 10.7,
+"c": 12.3,
+"g": 14.7,
+"tipo": "PCG",
+"publico": false
+},
+{
+"id": "MOSTAZA DIJON",
+"nombre": "Mostaza dijon",
+"kcal": 135.0,
+"p": 7.2,
+"c": 1.8,
+"g": 11.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "MOUSSE CHOCOLATE PROTEINA HACENDADO",
+"nombre": "Mousse chocolate proteína hacendado",
+"kcal": 74.4,
+"p": 10.0,
+"c": 5.0,
+"g": 1.6,
+"tipo": "PC",
+"publico": false
+},
+{
+"id": "MOUSSE CHOCOLATE PROTEINAS (REINA)",
+"nombre": "Mousse chocolate proteínas (reina)",
+"kcal": 124.3,
+"p": 10.0,
+"c": 15.0,
+"g": 2.7,
+"tipo": "PC",
+"publico": false
+},
+{
+"id": "MOZZARELA EN LONCHAS",
+"nombre": "Mozzarella en lonchas",
+"kcal": 281.0,
+"p": 22.0,
+"c": 1.0,
+"g": 21.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "MOZZARELLA",
+"nombre": "Mozzarella",
+"kcal": 194.0,
+"p": 15.0,
+"c": 2.0,
+"g": 14.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "Muesli Crunchy Hacendado con chocolate",
+"nombre": "Muesli crunchy hacendado con chocolate",
+"kcal": 434.0,
+"p": 8.4,
+"c": 61.0,
+"g": 16.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "Muesli Crunchy Hacendado con fruta",
+"nombre": "Muesli crunchy hacendado con fruta",
+"kcal": 427.0,
+"p": 6.3,
+"c": 66.0,
+"g": 14.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "MUESLI SIN AZÚCAR (HACENDADO)",
+"nombre": "Muesli sin azúcar (hacendado)",
+"kcal": 410.2,
+"p": 9.3,
+"c": 64.0,
+"g": 13.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "MUSLO DE PAVO",
+"nombre": "Muslo de pavo",
+"kcal": 112.4,
+"p": 20.0,
+"c": 0.0,
+"g": 3.6,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "Muslos de pollo deshuesados con piel",
+"nombre": "Muslos de pollo deshuesados con piel",
+"kcal": 134.0,
+"p": 19.0,
+"c": 0.0,
+"g": 6.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "NACHOS",
+"nombre": "Nachos",
+"kcal": 490.7,
+"p": 6.2,
+"c": 56.4,
+"g": 26.7,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "NAPOLITANA DE CHOCOLATE",
+"nombre": "Napolitana de chocolate",
+"kcal": 441.0,
+"p": 5.0,
+"c": 43.0,
+"g": 27.0,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "NARANJA",
+"nombre": "Naranja",
+"kcal": 44.0,
+"p": 0.0,
+"c": 11.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "NATA LIGERA PARA COCINAR",
+"nombre": "Nata ligera para cocinar",
+"kcal": 163.0,
+"p": 2.0,
+"c": 5.0,
+"g": 15.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "Nata para montar",
+"nombre": "Nata para montar",
+"kcal": 335.0,
+"p": 2.0,
+"c": 3.1,
+"g": 35.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "NOODLES O TALLARINES DE ARROZ",
+"nombre": "Noodles o tallarines de arroz",
+"kcal": 339.0,
+"p": 6.4,
+"c": 77.0,
+"g": 0.6,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "NUECES",
+"nombre": "Nueces",
+"kcal": 700.6,
+"p": 15.2,
+"c": 13.7,
+"g": 65.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "PALETA CURADA",
+"nombre": "Paleta curada",
+"kcal": 300.0,
+"p": 24.0,
+"c": 1.0,
+"g": 23.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "PALETA DE CEBO IBÉRICA 50%",
+"nombre": "Paleta de cebo ibérica 50%",
+"kcal": 352.9,
+"p": 27.1,
+"c": 0.6,
+"g": 26.9,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "PALITOS DE SURIMI",
+"nombre": "Palitos de surimi",
+"kcal": 90.4,
+"p": 6.0,
+"c": 13.0,
+"g": 1.6,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "PALOMITAS MICROONDAS",
+"nombre": "Palomitas microondas",
+"kcal": 421.9,
+"p": 11.7,
+"c": 40.0,
+"g": 23.9,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "MAÍZ CRUDO PARA PALOMITAS",
+"nombre": "Maíz crudo para palomitas",
+"kcal": 318.9,
+"p": 9.6,
+"c": 60.0,
+"g": 4.5,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PAN BLANCO",
+"nombre": "Pan blanco",
+"kcal": 266.2,
+"p": 9.4,
+"c": 54.0,
+"g": 1.4,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PAN BLANCO RUSTICO MOLDE",
+"nombre": "Pan blanco rústico molde",
+"kcal": 255.8,
+"p": 9.0,
+"c": 50.0,
+"g": 2.2,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "Pan de burger Hacendado Rústico 100% integral",
+"nombre": "Pan de burger hacendado rústico 100% integral",
+"kcal": 263.0,
+"p": 11.0,
+"c": 40.0,
+"g": 4.8,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "PAN DE CENTENO",
+"nombre": "Pan de centeno",
+"kcal": 254.8,
+"p": 8.6,
+"c": 47.9,
+"g": 3.2,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PAN DE CENTENO 50%",
+"nombre": "Pan de centeno 50%",
+"kcal": 253.0,
+"p": 7.4,
+"c": 43.7,
+"g": 5.8,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PAN DE FIBRA Y SÉSAMO",
+"nombre": "Pan de fibra y sésamo",
+"kcal": 391.0,
+"p": 13.0,
+"c": 60.1,
+"g": 7.6,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PAN DE MOLDE 100% INTEGRAL",
+"nombre": "Pan de molde 100% integral",
+"kcal": 225.7,
+"p": 7.8,
+"c": 43.0,
+"g": 2.5,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "Pan de molde 12 cereales y semillas Hacendado",
+"nombre": "Pan de molde 12 cereales y semillas hacendado",
+"kcal": 250.0,
+"p": 11.0,
+"c": 38.0,
+"g": 5.7,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "PAN DE MOLDE CON 55% CENTENO",
+"nombre": "Pan de molde con 55% centeno",
+"kcal": 265.0,
+"p": 10.0,
+"c": 35.0,
+"g": 7.8,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PAN DE TRIGO SARRACENO",
+"nombre": "Pan de trigo sarraceno",
+"kcal": 230.8,
+"p": 6.7,
+"c": 42.0,
+"g": 4.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PAN INTEGRAL",
+"nombre": "Pan integral",
+"kcal": 225.7,
+"p": 7.8,
+"c": 43.0,
+"g": 2.5,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PAN PITA",
+"nombre": "Pan pita",
+"kcal": 260.0,
+"p": 9.0,
+"c": 51.0,
+"g": 1.3,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "Pan redondo sin gluten Hacendado",
+"nombre": "Pan redondo sin gluten hacendado",
+"kcal": 258.0,
+"p": 1.6,
+"c": 45.0,
+"g": 8.0,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "PAN SANDWICH CEREALES Y SEMILLAS",
+"nombre": "Pan sándwich cereales y semillas",
+"kcal": 277.9,
+"p": 11.0,
+"c": 47.0,
+"g": 5.1,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PAN THINS",
+"nombre": "Pan thins",
+"kcal": 250.0,
+"p": 10.0,
+"c": 47.0,
+"g": 2.5,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PAN TOSTADO INTEGRAL (HACENDADO)",
+"nombre": "Pan tostado integral (hacendado)",
+"kcal": 376.0,
+"p": 16.0,
+"c": 59.0,
+"g": 6.0,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "PAN TOSTADO INTEGRAN (CARREFOUR)",
+"nombre": "Pan tostado integran (carrefour)",
+"kcal": 367.4,
+"p": 13.0,
+"c": 64.0,
+"g": 6.6,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "PAN TRIGO ESPELTA 100% INTEGRAL",
+"nombre": "Pan trigo espelta 100% integral",
+"kcal": 258.2,
+"p": 10.6,
+"c": 45.4,
+"g": 3.8,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PAN WASA",
+"nombre": "Pan wasa",
+"kcal": 347.8,
+"p": 12.0,
+"c": 63.7,
+"g": 5.0,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "PAN WASA FIBRE",
+"nombre": "Pan wasa fibre",
+"kcal": 333.0,
+"p": 13.0,
+"c": 46.0,
+"g": 5.0,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "PANCETA DE CERDO",
+"nombre": "Panceta de cerdo",
+"kcal": 305.0,
+"p": 16.7,
+"c": 0.0,
+"g": 26.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "PAPILLA DE BEBE",
+"nombre": "Papilla de bebe",
+"kcal": 379.8,
+"p": 10.0,
+"c": 80.0,
+"g": 2.2,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "PARGO",
+"nombre": "Pargo",
+"kcal": 89.0,
+"p": 20.0,
+"c": 0.0,
+"g": 1.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "PASTA (MACARRONES,ESPAGUETIS,ETC...) (PESO EN CRUDO)",
+"nombre": "Pasta (en crudo)",
+"kcal": 329.0,
+"p": 12.0,
+"c": 68.0,
+"g": 1.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PASTA DE GUISANTE",
+"nombre": "Pasta de guisante",
+"kcal": 335.4,
+"p": 18.0,
+"c": 60.0,
+"g": 2.6,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "Pasta fusilli de lentejas rojas",
+"nombre": "Pasta fusilli de lentejas rojas",
+"kcal": 319.3,
+"p": 26.0,
+"c": 50.0,
+"g": 1.7,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "PASTA HELICE VEGETALES",
+"nombre": "Pasta hélice vegetales",
+"kcal": 346.0,
+"p": 13.0,
+"c": 68.0,
+"g": 1.5,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PASTA INTEGRAL (PESO EN CRUDO)",
+"nombre": "Pasta integral (en crudo)",
+"kcal": 333.1,
+"p": 12.0,
+"c": 67.0,
+"g": 1.9,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PATATA",
+"nombre": "Patata",
+"kcal": 76.0,
+"p": 2.0,
+"c": 17.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PATATA PARA MICROONDAS (HACENDADO)",
+"nombre": "Patata para microondas (hacendado)",
+"kcal": 70.5,
+"p": 1.7,
+"c": 15.7,
+"g": 0.1,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "PATATAS FRITAS EXTRA CRUNCH (HACENDADO)",
+"nombre": "Patatas fritas extra crunch (hacendado)",
+"kcal": 541.0,
+"p": 6.0,
+"c": 55.0,
+"g": 33.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "PATÉ A LAS FINAS HIERBAS",
+"nombre": "Paté a las finas hierbas",
+"kcal": 271.0,
+"p": 11.7,
+"c": 1.3,
+"g": 24.3,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "PATÉ DE ATÚN",
+"nombre": "Paté de atún",
+"kcal": 215.5,
+"p": 9.6,
+"c": 5.8,
+"g": 17.1,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "PATÉ DE HÍGADO DE CERDO",
+"nombre": "Paté de hígado de cerdo",
+"kcal": 350.0,
+"p": 8.5,
+"c": 4.1,
+"g": 31.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "PECHUGA DE PAVO EN LONCHAS",
+"nombre": "Pechuga de pavo en lonchas",
+"kcal": 75.7,
+"p": 16.5,
+"c": 1.3,
+"g": 0.5,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "PECHUGA DE POLLO",
+"nombre": "Pechuga de pollo",
+"kcal": 113.4,
+"p": 22.5,
+"c": 0.0,
+"g": 2.6,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "PERA",
+"nombre": "Pera",
+"kcal": 69.4,
+"p": 0.4,
+"c": 15.6,
+"g": 0.6,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PESCADILLA",
+"nombre": "Pescadilla",
+"kcal": 83.71,
+"p": 18.43,
+"c": 0.0,
+"g": 1.11,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "PESCADO BLANCO/CALAMARES",
+"nombre": "Pescado blanco o calamares",
+"kcal": 76.5,
+"p": 18.0,
+"c": 0.0,
+"g": 0.5,
+"tipo": "P",
+"publico": false
+},
+{
+"id": "PHILADELPHIA",
+"nombre": "Philadelphia",
+"kcal": 494.0,
+"p": 6.0,
+"c": 41.0,
+"g": 34.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "PHILADELPHIA LIGHT",
+"nombre": "Philadelphia light",
+"kcal": 148.0,
+"p": 5.9,
+"c": 4.1,
+"g": 12.0,
+"tipo": "G",
+"publico": false
+},
+{
+"id": "PIADINA",
+"nombre": "Piadina",
+"kcal": 329.0,
+"p": 9.0,
+"c": 53.0,
+"g": 9.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PICATOSTES CON AJO",
+"nombre": "Picatostes con ajo",
+"kcal": 496.0,
+"p": 11.0,
+"c": 59.0,
+"g": 24.0,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "PICATOSTES TOSTADOS",
+"nombre": "Picatostes tostados",
+"kcal": 375.0,
+"p": 9.8,
+"c": 78.0,
+"g": 1.7,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PICOS",
+"nombre": "Picos",
+"kcal": 411.4,
+"p": 11.2,
+"c": 77.7,
+"g": 6.2,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PICOS INTEGRALES (HACENDADO)",
+"nombre": "Picos integrales (hacendado)",
+"kcal": 375.5,
+"p": 13.8,
+"c": 65.0,
+"g": 6.7,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "PIÑA",
+"nombre": "Piña",
+"kcal": 44.0,
+"p": 0.0,
+"c": 11.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "PIÑA DESHIDRATADA (HACENDADO)",
+"nombre": "Piña deshidratada (hacendado)",
+"kcal": 314.0,
+"p": 3.4,
+"c": 82.0,
+"g": 0.8,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "PIPAS DE CALABAZA",
+"nombre": "Pipas de calabaza",
+"kcal": 666.8,
+"p": 31.0,
+"c": 9.7,
+"g": 56.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "PIPAS SIN PELAR",
+"nombre": "Pipas sin pelar",
+"kcal": 612.0,
+"p": 17.0,
+"c": 10.0,
+"g": 56.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "PISTACHOS",
+"nombre": "Pistachos",
+"kcal": 615.6,
+"p": 20.7,
+"c": 11.7,
+"g": 54.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "PISTO DE VERDURAS CONGELADO (HACENDADO)",
+"nombre": "Pisto de verduras congelado (hacendado)",
+"kcal": 55.9,
+"p": 1.6,
+"c": 9.9,
+"g": 1.1,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "PIZZA ATÚN HACENDADO",
+"nombre": "Pizza atún hacendado",
+"kcal": 263.0,
+"p": 14.0,
+"c": 27.0,
+"g": 11.0,
+"tipo": "PCG",
+"publico": false
+},
+{
+"id": "PIZZA JAMON Y QUESO HACENDADO",
+"nombre": "Pizza jamon y queso hacendado",
+"kcal": 224.0,
+"p": 14.0,
+"c": 25.0,
+"g": 7.5,
+"tipo": "PCG",
+"publico": false
+},
+{
+"id": "PIZZA POLLO (HACENDADO)",
+"nombre": "Pizza pollo (hacendado)",
+"kcal": 229.3,
+"p": 14.0,
+"c": 27.0,
+"g": 7.1,
+"tipo": "PCG",
+"publico": false
+},
+{
+"id": "PLATANO",
+"nombre": "Plátano",
+"kcal": 100.0,
+"p": 1.1,
+"c": 23.0,
+"g": 0.4,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "POLLO ASADO PRECOCINADO MERCADONA",
+"nombre": "Pollo asado precocinado mercadona",
+"kcal": 170.0,
+"p": 26.0,
+"c": 3.0,
+"g": 6.0,
+"tipo": "PG",
+"publico": false
+},
+{
+"id": "POTITO DE FRUTAS",
+"nombre": "Potito de frutas",
+"kcal": 64.0,
+"p": 0.0,
+"c": 16.0,
+"g": 0.0,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "POTITO DE VERDURAS Y POLLO",
+"nombre": "Potito de verduras y pollo",
+"kcal": 48.4,
+"p": 2.8,
+"c": 4.8,
+"g": 2.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "PROTEÍNA EN POLVO",
+"nombre": "Proteína en polvo",
+"kcal": 348.0,
+"p": 83.0,
+"c": 4.0,
+"g": 0.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "Pudding Vainilla Danone YoPro sin gluten",
+"nombre": "Pudding vainilla danone yopro sin gluten",
+"kcal": 72.0,
+"p": 10.0,
+"c": 5.9,
+"g": 0.8,
+"tipo": "P",
+"publico": false
+},
+{
+"id": "PULPO",
+"nombre": "Pulpo",
+"kcal": 55.0,
+"p": 11.0,
+"c": 0.0,
+"g": 1.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "PULPO COCIDO",
+"nombre": "Pulpo cocido",
+"kcal": 80.0,
+"p": 20.0,
+"c": 0.0,
+"g": 0.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "PURÉ DE CALABAZA",
+"nombre": "Puré de calabaza",
+"kcal": 79.27,
+"p": 1.19,
+"c": 9.56,
+"g": 4.03,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "QUESITOS DEL CASERÍO LIGHT",
+"nombre": "Quesitos del caserío light",
+"kcal": 151.0,
+"p": 11.5,
+"c": 6.0,
+"g": 9.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "QUESITOS EN PORCIONES",
+"nombre": "Quesitos en porciones",
+"kcal": 192.0,
+"p": 11.0,
+"c": 3.9,
+"g": 14.3,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "QUESO (CUALQUIER QUESO GRASO)",
+"nombre": "Queso curado o graso",
+"kcal": 370.0,
+"p": 25.0,
+"c": 0.0,
+"g": 30.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "QUESO BLANCO PASTEURIZADO 0%",
+"nombre": "Queso blanco pasteurizado 0%",
+"kcal": 60.0,
+"p": 11.0,
+"c": 4.0,
+"g": 0.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "QUESO BURGOS SIN LACTOSA",
+"nombre": "Queso burgos sin lactosa",
+"kcal": 148.9,
+"p": 10.3,
+"c": 3.3,
+"g": 10.5,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "QUESO COTTAGE",
+"nombre": "Queso cottage",
+"kcal": 99.2,
+"p": 14.0,
+"c": 1.8,
+"g": 4.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "QUESO COTTAGE LIGHT",
+"nombre": "Queso cottage light",
+"kcal": 65.8,
+"p": 12.0,
+"c": 4.0,
+"g": 0.2,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "QUESO DE CABRA",
+"nombre": "Queso de cabra",
+"kcal": 335.2,
+"p": 17.0,
+"c": 1.1,
+"g": 29.2,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "QUESO DE UNTAR LIGHT",
+"nombre": "Queso de untar light",
+"kcal": 163.4,
+"p": 8.3,
+"c": 3.3,
+"g": 13.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "QUESO DE UNTAR SIN LACTOSA",
+"nombre": "Queso de untar sin lactosa",
+"kcal": 287.8,
+"p": 4.1,
+"c": 2.6,
+"g": 29.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "QUESO EMMENTAL",
+"nombre": "Queso emmental",
+"kcal": 371.0,
+"p": 27.0,
+"c": 0.5,
+"g": 29.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "QUESO FETA",
+"nombre": "Queso feta",
+"kcal": 275.8,
+"p": 15.4,
+"c": 1.8,
+"g": 23.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "QUESO FRESCO 0%",
+"nombre": "Queso fresco 0%",
+"kcal": 60.0,
+"p": 11.0,
+"c": 4.0,
+"g": 0.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "Queso fresco 0% MG de vaca Burgo de Arias",
+"nombre": "Queso fresco 0% mg de vaca burgo de arias",
+"kcal": 58.0,
+"p": 11.0,
+"c": 3.6,
+"g": 0.0,
+"tipo": "P",
+"publico": false
+},
+{
+"id": "QUESO FRESCO BATIDO",
+"nombre": "Queso fresco batido",
+"kcal": 46.9,
+"p": 8.0,
+"c": 3.5,
+"g": 0.1,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "Queso fresco de vaca Burgo de Arias",
+"nombre": "Queso fresco de vaca burgo de arias",
+"kcal": 164.0,
+"p": 11.0,
+"c": 3.0,
+"g": 12.0,
+"tipo": "G",
+"publico": false
+},
+{
+"id": "QUESO FRESCO DE VACA Y CABRA",
+"nombre": "Queso fresco de vaca y cabra",
+"kcal": 241.0,
+"p": 15.0,
+"c": 2.65,
+"g": 19.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "QUESO FRESCO QUARK",
+"nombre": "Queso fresco quark",
+"kcal": 66.2,
+"p": 12.0,
+"c": 4.1,
+"g": 0.2,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "QUESO GOUDA",
+"nombre": "Queso gouda",
+"kcal": 366.7,
+"p": 23.5,
+"c": 0.0,
+"g": 30.3,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "QUESO HAVARTI LIGHT (Queso lonchas cremoso light)",
+"nombre": "Queso havarti light (queso lonchas cremoso light)",
+"kcal": 267.0,
+"p": 27.0,
+"c": 1.6,
+"g": 17.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "QUESO LIGHT (GENÉRICO)",
+"nombre": "Queso light",
+"kcal": 253.0,
+"p": 25.0,
+"c": 0.0,
+"g": 17.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "Queso lonchas cremoso de vaca",
+"nombre": "Queso lonchas cremoso de vaca",
+"kcal": 396.0,
+"p": 19.0,
+"c": 1.0,
+"g": 35.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "QUESO MOZARELLA",
+"nombre": "Queso mozzarella",
+"kcal": 202.0,
+"p": 17.0,
+"c": 2.0,
+"g": 14.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "QUESO RALLADO",
+"nombre": "Queso rallado",
+"kcal": 300.4,
+"p": 23.0,
+"c": 2.6,
+"g": 22.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "QUESO RICCOTA",
+"nombre": "Ricotta",
+"kcal": 120.0,
+"p": 8.0,
+"c": 4.0,
+"g": 8.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "Queso roquefort de oveja",
+"nombre": "Queso roquefort de oveja",
+"kcal": 364.0,
+"p": 19.0,
+"c": 0.0,
+"g": 32.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "QUESO RULO DE CABRA",
+"nombre": "Queso rulo de cabra",
+"kcal": 335.0,
+"p": 17.0,
+"c": 1.1,
+"g": 29.2,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "QUESO SEMICURADO SIN LACTOSA",
+"nombre": "Queso semicurado sin lactosa",
+"kcal": 410.0,
+"p": 25.0,
+"c": 1.0,
+"g": 34.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "QUINOA (PESO EN CRUDO)",
+"nombre": "Quinoa (en crudo)",
+"kcal": 382.0,
+"p": 13.0,
+"c": 69.0,
+"g": 6.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "REMOLACHA COCIDA",
+"nombre": "Remolacha cocida",
+"kcal": 46.6,
+"p": 1.4,
+"c": 11.0,
+"g": 0.2,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "REQUESÓN (Hacendado)",
+"nombre": "Requesón (hacendado)",
+"kcal": 139.0,
+"p": 9.9,
+"c": 2.2,
+"g": 10.0,
+"tipo": "PG",
+"publico": false
+},
+{
+"id": "REQUESON CABRA",
+"nombre": "Requesón cabra",
+"kcal": 163.0,
+"p": 16.0,
+"c": 0.0,
+"g": 11.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "REQUESÓN EL VENTERO",
+"nombre": "Requesón el ventero",
+"kcal": 105.0,
+"p": 9.0,
+"c": 6.1,
+"g": 5.0,
+"tipo": "PG",
+"publico": false
+},
+{
+"id": "SALCHICHAS DE DE POLLO Y PAVO",
+"nombre": "Salchichas de pollo y pavo",
+"kcal": 200.0,
+"p": 13.5,
+"c": 0.8,
+"g": 16.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "SALCHICHAS ESTILO FRANKFURT",
+"nombre": "Salchichas estilo frankfurt",
+"kcal": 200.0,
+"p": 11.5,
+"c": 5.2,
+"g": 14.9,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "SALCHICHAS RELLENAS DE QUESO",
+"nombre": "Salchichas rellenas de queso",
+"kcal": 254.2,
+"p": 15.0,
+"c": 1.3,
+"g": 21.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "Salchichón extra con pimienta en lonchas",
+"nombre": "Salchichón extra con pimienta en lonchas",
+"kcal": 295.0,
+"p": 23.0,
+"c": 3.6,
+"g": 21.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "SALMON AL NATURAL EN LATA (ESCURRIDO)",
+"nombre": "Salmón al natural en lata (escurrido)",
+"kcal": 143.0,
+"p": 17.0,
+"c": 1.8,
+"g": 7.5,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "SALMÓN/SALMÓN AHUMADO",
+"nombre": "Salmón",
+"kcal": 171.0,
+"p": 21.0,
+"c": 0.0,
+"g": 9.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "SALMONETE",
+"nombre": "Salmonete",
+"kcal": 89.3,
+"p": 14.0,
+"c": 0.0,
+"g": 3.7,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "SALSA MIEL Y MOSTAZA",
+"nombre": "Salsa miel y mostaza",
+"kcal": 158.0,
+"p": 1.3,
+"c": 36.0,
+"g": 1.1,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "SALSA YOGUR",
+"nombre": "Salsa yogur",
+"kcal": 275.0,
+"p": 0.8,
+"c": 8.7,
+"g": 26.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "SANDÍA",
+"nombre": "Sandía",
+"kcal": 27.0,
+"p": 0.7,
+"c": 5.6,
+"g": 0.2,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "SARDINAS",
+"nombre": "Sardinas",
+"kcal": 160.0,
+"p": 20.0,
+"c": 0.0,
+"g": 10.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "SARDINAS EN ACEITE DE OLIVA (HACENDADO)",
+"nombre": "Sardinas en aceite de oliva (hacendado)",
+"kcal": 289.8,
+"p": 20.0,
+"c": 0.7,
+"g": 23.0,
+"tipo": "PG",
+"publico": false
+},
+{
+"id": "SEITÁN",
+"nombre": "Seitán",
+"kcal": 150.0,
+"p": 20.0,
+"c": 14.0,
+"g": 1.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "SEMILLAS DE CHÍA",
+"nombre": "Semillas de chía",
+"kcal": 404.4,
+"p": 22.0,
+"c": 2.6,
+"g": 34.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "SEMILLAS DE LINO",
+"nombre": "Semillas de lino",
+"kcal": 489.0,
+"p": 22.0,
+"c": 13.0,
+"g": 31.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "SEPIA",
+"nombre": "Sepia",
+"kcal": 71.4,
+"p": 16.0,
+"c": 0.5,
+"g": 0.6,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "SOJA TEXTURIZADA",
+"nombre": "Soja texturizada",
+"kcal": 361.0,
+"p": 50.0,
+"c": 13.0,
+"g": 8.8,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "SOLOMILLO DE VACUNO",
+"nombre": "Solomillo de vacuno",
+"kcal": 115.0,
+"p": 21.0,
+"c": 1.0,
+"g": 3.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "TACOS DE JAMÓN",
+"nombre": "Tacos de jamón",
+"kcal": 223.0,
+"p": 21.0,
+"c": 1.0,
+"g": 15.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "TAHINI",
+"nombre": "Tahini",
+"kcal": 710.0,
+"p": 25.0,
+"c": 3.2,
+"g": 66.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "TEMPEH DE SOJA",
+"nombre": "Tempeh de soja",
+"kcal": 193.0,
+"p": 18.0,
+"c": 9.5,
+"g": 9.4,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "TEMPURA DE VERDURAS",
+"nombre": "Tempura de verduras",
+"kcal": 186.3,
+"p": 2.1,
+"c": 24.0,
+"g": 9.1,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "TIRAS DE POLLO AL NATURAL",
+"nombre": "Tiras de pollo al natural",
+"kcal": 106.8,
+"p": 23.4,
+"c": 0.6,
+"g": 1.2,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "TOFU",
+"nombre": "Tofu",
+"kcal": 120.0,
+"p": 11.1,
+"c": 2.0,
+"g": 6.9,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "TOMATE DOBLE CONCENTRADO",
+"nombre": "Tomate doble concentrado",
+"kcal": 110.6,
+"p": 5.3,
+"c": 21.0,
+"g": 0.6,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "TOMATE FRITO CON ACEITE DE OLIVA",
+"nombre": "Tomate frito con aceite de oliva",
+"kcal": 75.5,
+"p": 1.5,
+"c": 9.5,
+"g": 3.5,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "TORTILLA PATATAS PRECOCINADA",
+"nombre": "Tortilla patatas precocinada",
+"kcal": 155.0,
+"p": 5.7,
+"c": 11.0,
+"g": 9.8,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "TORTILLAS DE TRIGO FAJITAS",
+"nombre": "Tortillas de trigo fajitas",
+"kcal": 294.0,
+"p": 8.4,
+"c": 50.0,
+"g": 5.8,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "Tortillas de trigo integrales",
+"nombre": "Tortillas de trigo integrales",
+"kcal": 271.0,
+"p": 9.2,
+"c": 41.0,
+"g": 6.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "TORTITAS DE ARROZ",
+"nombre": "Tortitas de arroz",
+"kcal": 363.0,
+"p": 8.5,
+"c": 75.0,
+"g": 2.8,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "TORTITAS DE BICENTURY FRUTOS ROJOS",
+"nombre": "Tortitas de bicentury frutos rojos",
+"kcal": 474.0,
+"p": 7.1,
+"c": 70.0,
+"g": 18.0,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "TORTITAS DE MAIZ",
+"nombre": "Tortitas de maíz",
+"kcal": 368.0,
+"p": 7.5,
+"c": 80.0,
+"g": 1.8,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "TORTITAS DE MAÍZ CON CHOCOLATE",
+"nombre": "Tortitas de maíz con chocolate",
+"kcal": 476.0,
+"p": 6.0,
+"c": 64.0,
+"g": 21.0,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "TRIGO SARRACENO",
+"nombre": "Trigo sarraceno",
+"kcal": 363.8,
+"p": 10.2,
+"c": 66.0,
+"g": 2.6,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "TRUCHA",
+"nombre": "Trucha",
+"kcal": 87.0,
+"p": 15.0,
+"c": 0.0,
+"g": 3.0,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "TSATSIKI",
+"nombre": "Tsatsiki",
+"kcal": 200.0,
+"p": 3.7,
+"c": 3.1,
+"g": 18.4,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "Txistorra",
+"nombre": "Txistorra",
+"kcal": 486.0,
+"p": 18.0,
+"c": 0.0,
+"g": 46.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "UVA SIN SEMILLA",
+"nombre": "Uva sin semilla",
+"kcal": 68.0,
+"p": 0.0,
+"c": 17.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "UVAS",
+"nombre": "Uvas",
+"kcal": 68.0,
+"p": 0.0,
+"c": 17.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "VEGETALES EN CANTIDAD LIBRE",
+"nombre": "Vegetales en cantidad libre",
+"kcal": 0.0,
+"p": 0.0,
+"c": 0.0,
+"g": 0.0,
+"tipo": "V",
+"publico": false
+},
+{
+"id": "VERDEL",
+"nombre": "Verdel",
+"kcal": 180.0,
+"p": 18.0,
+"c": 0.0,
+"g": 12.0,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "WAKAME",
+"nombre": "Wakame",
+"kcal": 74.0,
+"p": 1.4,
+"c": 6.0,
+"g": 4.0,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "WEETABIX",
+"nombre": "Weetabix",
+"kcal": 342.0,
+"p": 12.0,
+"c": 69.0,
+"g": 2.0,
+"tipo": "C",
+"publico": false
+},
+{
+"id": "YOGUR + PROTEÍNAS DE CUALQUIER SABOR",
+"nombre": "Yogur + proteínas de cualquier sabor",
+"kcal": 56.9,
+"p": 10.0,
+"c": 3.1,
+"g": 0.5,
+"tipo": "P",
+"publico": false
+},
+{
+"id": "YOGUR 0% PIÑA",
+"nombre": "Yogur 0% piña",
+"kcal": 35.7,
+"p": 4.3,
+"c": 4.4,
+"g": 0.1,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "YOGUR ALPRO ARÁNDANOS",
+"nombre": "Yogur alpro arándanos",
+"kcal": 67.4,
+"p": 3.7,
+"c": 8.2,
+"g": 2.2,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "YOGUR ALPRO AVENA",
+"nombre": "Yogur alpro avena",
+"kcal": 45.2,
+"p": 3.8,
+"c": 3.0,
+"g": 2.0,
+"tipo": "PG",
+"publico": false
+},
+{
+"id": "YOGUR ALPRO DE COCO",
+"nombre": "Yogur alpro de coco",
+"kcal": 52.2,
+"p": 4.0,
+"c": 2.3,
+"g": 3.0,
+"tipo": "PG",
+"publico": false
+},
+{
+"id": "YOGUR ALPRO MANGO",
+"nombre": "Yogur alpro mango",
+"kcal": 58.6,
+"p": 3.7,
+"c": 6.0,
+"g": 2.2,
+"tipo": "CG",
+"publico": false
+},
+{
+"id": "Yogur de cabra",
+"nombre": "Yogur de cabra",
+"kcal": 73.0,
+"p": 4.0,
+"c": 3.0,
+"g": 5.0,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "YOGUR DE LIMON",
+"nombre": "Yogur de limón",
+"kcal": 95.0,
+"p": 3.5,
+"c": 10.5,
+"g": 2.2,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "YOGUR DE PROTEINA DE SABORES",
+"nombre": "Yogur de proteína de sabores",
+"kcal": 53.0,
+"p": 8.3,
+"c": 5.0,
+"g": 0.5,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "YOGUR DE SOJA",
+"nombre": "Yogur de soja",
+"kcal": 43.1,
+"p": 4.7,
+"c": 0.0,
+"g": 2.7,
+"tipo": "PG",
+"publico": true
+},
+{
+"id": "Yogur desnatado proteína con fresa Danone sin gluten y sin azúcar",
+"nombre": "Yogur desnatado proteína con fresa danone sin gluten y sin azúcar",
+"kcal": 50.0,
+"p": 6.1,
+"c": 5.0,
+"g": 0.1,
+"tipo": "P",
+"publico": false
+},
+{
+"id": "yogur frutos silvestres 0% bifidus hacendado",
+"nombre": "Yogur frutos silvestres 0% bifidus hacendado",
+"kcal": 46.1,
+"p": 3.8,
+"c": 7.5,
+"g": 0.1,
+"tipo": "PC",
+"publico": false
+},
+{
+"id": "YOGUR GRIEGO LIGERO",
+"nombre": "Yogur griego ligero",
+"kcal": 60.0,
+"p": 5.8,
+"c": 4.7,
+"g": 2.0,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "YOGUR GRIEGO NATURAL",
+"nombre": "Yogur griego natural",
+"kcal": 128.4,
+"p": 3.9,
+"c": 3.9,
+"g": 10.8,
+"tipo": "G",
+"publico": true
+},
+{
+"id": "YOGUR NATURAL DESNATADO 0% BIO (CARREFOUR)",
+"nombre": "Yogur natural desnatado 0% bio (carrefour)",
+"kcal": 38.1,
+"p": 3.4,
+"c": 5.0,
+"g": 0.5,
+"tipo": "PC",
+"publico": false
+},
+{
+"id": "YOGUR NATURAL ENTERO",
+"nombre": "Yogur natural entero",
+"kcal": 55.0,
+"p": 3.0,
+"c": 4.0,
+"g": 3.0,
+"tipo": "CG",
+"publico": true
+},
+{
+"id": "Yogur natural Hacendado 0% MG 0% azúcares añadidos",
+"nombre": "Yogur natural hacendado 0% mg 0% azúcares añadidos",
+"kcal": 36.0,
+"p": 4.3,
+"c": 4.5,
+"g": 0.1,
+"tipo": "PC",
+"publico": false
+},
+{
+"id": "YOGUR OVEJA DESNATADO",
+"nombre": "Yogur oveja desnatado",
+"kcal": 35.7,
+"p": 6.1,
+"c": 2.6,
+"g": 0.1,
+"tipo": "P",
+"publico": true
+},
+{
+"id": "YOGUR YOPRO BLUEBERRY (DANONE)",
+"nombre": "Yogur yopro blueberry (danone)",
+"kcal": 52.5,
+"p": 9.3,
+"c": 3.6,
+"g": 0.1,
+"tipo": "P",
+"publico": false
+},
+{
+"id": "YOGURT NATURAL SIN LACTOSA",
+"nombre": "Yogur natural sin lactosa",
+"kcal": 46.0,
+"p": 5.0,
+"c": 6.0,
+"g": 0.1,
+"tipo": "PC",
+"publico": true
+},
+{
+"id": "YOPRO BATIDO DE PROTEÍNAS VAINILLA",
+"nombre": "Yopro batido de proteínas vainilla",
+"kcal": 45.0,
+"p": 6.0,
+"c": 5.0,
+"g": 0.0,
+"tipo": "PC",
+"publico": false
+},
+{
+"id": "YUCA",
+"nombre": "Yuca",
+"kcal": 124.0,
+"p": 3.1,
+"c": 27.0,
+"g": 0.4,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "ZUMO DE GRANADA",
+"nombre": "Zumo de granada",
+"kcal": 60.0,
+"p": 0.0,
+"c": 15.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "ZUMO DE GROSELLA/UVA",
+"nombre": "Zumo de uva",
+"kcal": 56.0,
+"p": 0.0,
+"c": 14.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "ZUMO DE NARANJA",
+"nombre": "Zumo de naranja",
+"kcal": 44.0,
+"p": 0.7,
+"c": 10.0,
+"g": 0.1,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "ZUMO DE PIÑA",
+"nombre": "Zumo de piña",
+"kcal": 48.0,
+"p": 0.0,
+"c": 12.0,
+"g": 0.0,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "ZUMO DE TOMATE",
+"nombre": "Zumo de tomate",
+"kcal": 22.1,
+"p": 0.8,
+"c": 4.5,
+"g": 0.1,
+"tipo": "C",
+"publico": true
+},
+{
+"id": "Salmorejo",
+"nombre": "Salmorejo",
+"kcal": 134.0,
+"p": 1.5,
+"c": 9.5,
+"g": 10.0,
+"tipo": "CG",
+"publico": true
+}
+]
