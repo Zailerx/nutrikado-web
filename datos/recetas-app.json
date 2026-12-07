@@ -1,0 +1,2577 @@
+[
+ {
+  "nombre": "TOSTADA CON HUEVOS COCIDOS, JAMÓN Y PAN INTEGRAL",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "HUEVOS COCIDOS",
+    "libre": false
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "JAMÓN SERRANO",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Dora el pan.\n2. Sitúa un poco de tomate rallado sobre el pan, los huevos cocidos cortados en rodajas y el jamón.\n3. Sírvelo con una ensalada de vegetales u otras verduras a tú gusto.\""
+ },
+ {
+  "nombre": "TOSTADA CON TORTILLA DE JAMÓN Y PAN INTEGRAL",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "CLARA DE HUEVO",
+    "libre": false
+   },
+   {
+    "id": "JAMÓN SERRANO",
+    "libre": false
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Pon el huevo y las claras en un plato con algo de sal y incorpora a una sartén con una pizca de aceite de oliva para que no se pegue (asegúrate de que esté ya caliente), no muevas la tortilla.\n2. Cuando la tortilla esté hecha por abajo, sitúa las lonchas de jamón serrano en una mitad y doblala para que el jamón quede por dentro.\n3. Sirve el plato con vegetales y pan tostado"
+ },
+ {
+  "nombre": "TOSTADAS DE SALMÓN AHUMADO Y PAVO CON QUESO DE UNTAR",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "SALMÓN/SALMÓN AHUMADO",
+    "libre": false
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "PHILADELPHIA LIGHT",
+    "libre": false
+   },
+   {
+    "id": "PAVO EN LONCHAS",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Dora el pan en la tostadora.\n2. Sitúa los demás ingredientes en forma de tostada organizándolos como te guste.\n3. Sirve la leche aparte; puedes tomarla con café o infusión."
+ },
+ {
+  "nombre": "TOSTADAS DE RICOTTA Y FRUTOS ROJOS",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "FRUTOS ROJOS",
+    "libre": false
+   },
+   {
+    "id": "QUESO COTTAGE",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Dora el pan integral.\n2. En una sartén, cocina los frutos rojos congelados hasta que suelten sus jugos y la salsa se reduzca un poco.\n3. Unta la tostada con el queso ricota y sitúa encima la fruta cocinada.\n4. Puedes decorar con hierbabuena fresca picada."
+ },
+ {
+  "nombre": "TOSTADAS DE SALMÓN Y GUACAMOLE",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "SALMÓN/SALMÓN AHUMADO",
+    "libre": false
+   },
+   {
+    "id": "AGUACATE/GUACAMOLE",
+    "libre": false
+   },
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cocina una tostada de pan integral.\n2. Unta la tostada con el guacamole\n3. Trocea cebolla morada en juliana fina y ponla en la tostada. Incorpora el salmón ahumado y un poco de tamari, pimienta y cilantro picadito."
+ },
+ {
+  "nombre": "TOSTADA DE AGUACATE Y HUEVO POCHÉ",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "AGUACATE/GUACAMOLE",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Calienta una tostada de pan integral.\n2. Pon agua a hervir.\n3. Cuando salgan burbujas, baja el fuego, incorpora sal y unas gotas de vinagre.\n4. Cocina círculos en el agua con una cuchara e incorpora con cuidado un huevo, dejando que se cocine sin tocarlo.\n5. Coicna unos minutos, sácalo y guárdalo.\n6. Incorpora tomate natural o triturado a la tostada. Pon encima el aguacate cortado en láminas y, por último el huevo escalfado.\n7. Decora con semillas de sésamo y pimienta."
+ },
+ {
+  "nombre": "TOSTADAS DE PAN INTEGRAL CON TOMATE Y TORTILLA FRANCESA",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Dora el pan.\n2. Ralla el tomate o córtalo en rodajas.\n3. Pon el huevo en una sartén caliente con una pequeña cantidad de aceite. Espera a que cuaje y doblar para que quede una tortilla compacta.\n4. Colocar sobre el pan el tomate y la tortilla."
+ },
+ {
+  "nombre": "TOSTADAS DE PAN INTEGRAL CON TOMATE, AGUACATE Y QUESO FRESCO",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "AGUACATE/GUACAMOLE",
+    "libre": false
+   },
+   {
+    "id": "QUESO COTTAGE LIGHT",
+    "libre": false
+   },
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Dora el pan hasta que quede crujiente.\n2. Sitúa encima los ingredientes de la receta en capas.\n3. Completa el plato con la bebida o el acompañamiento indicado."
+ },
+ {
+  "nombre": "BOL DE FRUTOS ROJOS CON KÉFIR",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "KEFIR",
+    "libre": false
+   },
+   {
+    "id": "FRUTOS ROJOS",
+    "libre": false
+   },
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "NUECES",
+    "libre": false
+   },
+   {
+    "id": "PROTEINA EN POLVO",
+    "libre": false
+   },
+   {
+    "id": "Cereales copos de maíz Corn Flakes 0% azúcares añadidos",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Vierte el yogur o kéfir en un bol.\n2. Reparte por encima los toppings indicados o cámbialos por los que tú quieras"
+ },
+ {
+  "nombre": "TOSTADAS DE PAVO, TOMATE Y QUESO DE UNTAR",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "QUESO DE UNTAR LIGHT",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PAVO EN LONCHAS",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Dora el pan hasta que quede crujiente.\n2. Sitúa encima los ingredientes de la receta en capas."
+ },
+ {
+  "nombre": "SANDWICH DE PAVO Y HUEVO",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "PAVO EN LONCHAS",
+    "libre": false
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cocina los vegetales salteados o en ensalada, pero que sea una cantidad abundante.\n2. Puedes preparar una tortilla con el pavo y comerlo en forma de sandwich."
+ },
+ {
+  "nombre": "TOSTADAS CON HUMMUS",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "HUMMUS",
+    "libre": false
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "PAVO EN LONCHAS",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Dora el pan hasta que quede crujiente.\n2. Sitúa encima los ingredientes de la receta en capas."
+ },
+ {
+  "nombre": "TOSTADAS CON MANTEQUILLA Y PAVO",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "MANTEQUILLA",
+    "libre": false
+   },
+   {
+    "id": "PAVO EN LONCHAS",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Dora el pan hasta que quede crujiente.\n2. Sitúa encima los ingredientes de la receta en capas.\n3. Completa el plato con la bebida o el acompañamiento indicado."
+ },
+ {
+  "nombre": "TORTITAS CON MASA DE PLÁTANO",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "HUEVO GRANDE",
+    "libre": false
+   },
+   {
+    "id": "PLATANO",
+    "libre": false
+   },
+   {
+    "id": "CANELA",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Machaca el plátano en un bol y integra en un bol con el huevo.\n2. Calienta la sartén con una pizca de aceite para que no se pegue y, tras darle forma a la masa anterior, hazla vuelta y vuelta.\n3. Puedes añadir canela, bicarbonato, levadura química o cacao puro a lamezcla.\n4. También puedes cocinar esta receta haciendo bolitas de plátano al microondas.\n5. La leche se usa como acompañamiento y puede llevar café, infusiones, etc."
+ },
+ {
+  "nombre": "QUESO COTTAGE CON FRUTOS ROJOS",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "QUESO COTTAGE",
+    "libre": false
+   },
+   {
+    "id": "FRUTA",
+    "libre": false
+   },
+   {
+    "id": "CORNFLAKES SIN AZÚCAR",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Integra los ingredientes en un bol (recomiendo usar arándanos congelados como fruta).\n2. Sírvelo con leche y incorpora si te apetece café, infusión o un poco de cacao puro en polvo con edulcorante."
+ },
+ {
+  "nombre": "TOSTADAS DE CABALLA Y PIMIENTOS",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "CABALLA DEL SUR EN ACEITE DE OLIVA (ESCURRIDA)",
+    "libre": false
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Dora el pan hasta que quede crujiente.\n2. Pon encima los ingredientes de la receta en capas."
+ },
+ {
+  "nombre": "MEGAYOGUR",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "QUESO FRESCO BATIDO",
+    "libre": false
+   },
+   {
+    "id": "FRUTA",
+    "libre": false
+   },
+   {
+    "id": "AVENA",
+    "libre": false
+   },
+   {
+    "id": "FRUTOS SECOS O CACAO 85% O SUPERIOR",
+    "libre": false
+   },
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Incorpora el yogur a un bol.\n2. Incorpora los demás ingredientes como topping.\n3. Fruta recomendada: arándanos congelados."
+ },
+ {
+  "nombre": "TORTITAS PROTEICAS SALADAS",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "CLARA DE HUEVO",
+    "libre": false
+   },
+   {
+    "id": "COPOS DE AVENA",
+    "libre": false
+   },
+   {
+    "id": "QUESO (CUALQUIER QUESO GRASO)",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. En una batidora, integra la avena o harina de avena y las claras de huevo. También puedes añadir parte de la leche (un chorrito porque si no la mezcla no cuaja) y sal.\n2. Calienta una sartén a fuego lento con una pizca de aceite o mantequilla para que no se pegue y incorpora la integra.\n3. Cuando empiecen a formarse pequeños orificios en la parte de arriba, dale la vuelta a la tortita y deja que se haga un minuto más.\n4. Sírvelo en un plato y sitúa el queso como topping. También puedes añadir vegetales."
+ },
+ {
+  "nombre": "TOSTADAS CON MOZZARELLA",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "MOZZARELLA",
+    "libre": false
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Dora el pan hasta que quede crujiente.\n2. Pon encima los ingredientes de la receta en capas."
+ },
+ {
+  "nombre": "TOSTADAS FRANCESAS",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "CLARA DE HUEVO",
+    "libre": false
+   },
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "PAN DE MOLDE 100% INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "QUESO FRESCO BATIDO",
+    "libre": false
+   },
+   {
+    "id": "Cacao puro en polvo",
+    "libre": false
+   },
+   {
+    "id": "FRUTOS SECOS O CACAO 85% O SUPERIOR",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Mezcla las claras y la leche en un plato hondo con canela y un poco de edulcorante líquido.\n2. Calienta una sartén con algo de aceite y coge las rebanadas de pan (puede ser pan normal), remójalas en la mezcla y ponlas en la sartén.\n3. Cuando se hagan por los dos lados, pon el queso fresco batido, el cacao y el edulcorante y sitúa por encima como topping.\n4. Los frutos secos/cacao, puedes rayarlos por encima."
+ },
+ {
+  "nombre": "TORTITAS PROTEICAS",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "CLARA DE HUEVO",
+    "libre": false
+   },
+   {
+    "id": "COPOS DE AVENA",
+    "libre": false
+   },
+   {
+    "id": "Cacao puro en polvo",
+    "libre": false
+   },
+   {
+    "id": "MANTEQUILLA DE CACAHUETE 100%",
+    "libre": false
+   }
+  ],
+  "pasos": "1. En una batidora, pon la avena o harina de avena y las claras de huevo. También puedes añadir parte de la leche (un chorrito porque si no la integra no cuaja).\n2. Calienta una sartén a fuego lento con una pizca de aceite o mantequilla para que no se pegue y incorpora la integra.\n3. Cuando empiecen a formarse pequeños orificios en la parte de arriba, dale la vuelta a la tortita y deja que se haga un minuto más.\n4. Sírvelo en un plato y sitúa la crema de cacahuete como topping o una integra de cacao en polvo, edulcorante y muy poca agua."
+ },
+ {
+  "nombre": "TOSTADAS DE JAMÓN COCIDO Y QUESO",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "JAMÓN COCIDO NATURAL",
+    "libre": false
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "QUESO (CUALQUIER QUESO GRASO)",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Dora el pan hasta que quede crujiente.\n2. Pon encima los ingredientes de la receta en capas."
+ },
+ {
+  "nombre": "TOSTADAS DE JAMÓN SERRANO",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "JAMÓN SERRANO",
+    "libre": false
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Dora el pan hasta que quede crujiente.\n2. Pon encima los ingredientes de la receta en capas."
+ },
+ {
+  "nombre": "GACHAS DE AVENA",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "CLARA DE HUEVO",
+    "libre": false
+   },
+   {
+    "id": "COPOS DE AVENA",
+    "libre": false
+   },
+   {
+    "id": "FRUTOS SECOS O CACAO 85% O SUPERIOR",
+    "libre": false
+   },
+   {
+    "id": "CACAO EN POLVO",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Incorpora los copos de avena a un bol junto con las claras de huevo y el cacao en polvo.\n2. Lo mueves todo y le añades edulcorante y un poco de yogur a la integra. Vuelves a moverlo todo hasta que quede homogeneo.\n3. Mételo en el microondas durante 2 minutos más o menos"
+ },
+ {
+  "nombre": "TOSTADAS CON TORTILLA",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cocina una tortilla o huevos revueltos mientras tuestas las tostadas.\n2. Una vez lo tengas todo listo, pon el huevo revuelto o tortilla encima de las tostadas.\n3. Especiala como tú quieras."
+ },
+ {
+  "nombre": "YOGUR CON FRUTOS ROJOS",
+  "categoria": "Desayunos",
+  "ingredientes": [
+   {
+    "id": "YOGUR + PROTEÍNAS DE CUALQUIER SABOR",
+    "libre": false
+   },
+   {
+    "id": "FRUTA",
+    "libre": false
+   },
+   {
+    "id": "FRUTOS SECOS O CACAO 85% O SUPERIOR",
+    "libre": false
+   },
+   {
+    "id": "COPOS DE AVENA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Incorpora el yogur del sabor que más te guste a un bol como base.\n2. Incorpora el resto de los ingredientes encima como topping."
+ },
+ {
+  "nombre": "ENSALADA DE ESPINACAS, QUESO Y FRUTOS ROJOS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "QUESO FETA",
+    "libre": false
+   },
+   {
+    "id": "FRUTOS ROJOS",
+    "libre": false
+   },
+   {
+    "id": "FRUTOS SECOS A ELEGIR",
+    "libre": false
+   },
+   {
+    "id": "QUESO COTTAGE LIGHT",
+    "libre": false
+   },
+   {
+    "id": "MAÍZ DE LATA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Sitúa los ingredientes en un bol o plato amplio.\n2. Remueve con cuidado para que todo quede bien repartido.\n3. Sírvelo como ensalada"
+ },
+ {
+  "nombre": "CREMA DE CALABACÍN CON PATATA Y SOJA TEXTURIZADA",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   },
+   {
+    "id": "SOJA TEXTURIZADA",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Trocea el ajo, la cebolla, el calabacín y la calabaza para preparar la base de la crema.\n2. Pásalo todo a una olla o a la Thermomix con agua, sal y las especias que prefieras.\n3. Cocina la mezcla hasta que la verdura quede tierna.\n4. Tritura hasta conseguir una crema fina y homogénea.\n5. Sirve la crema con la patata e incorpora soja texturizada o la proteína que tú quieras"
+ },
+ {
+  "nombre": "GARBANZOS CON PIMIENTO Y PESCADO",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "LEGUMBRES EN CONSERVA",
+    "libre": false
+   },
+   {
+    "id": "PESCADO BLANCO/CALAMARES",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Coloca los ingredientes en un bol o plato amplio.\n2. Remueve para que todo quede bien repartido.\n3. Sírvelo como ensalada"
+ },
+ {
+  "nombre": "ARROZ CALDOSO CON VERDURAS Y TOFU",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ARROZ BLANCO DE CUALQUIER TIPO (PESO EN CRUDO)",
+    "libre": false
+   },
+   {
+    "id": "TOFU",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Saltea las verduras con una pequeña cantidad de aceite de oliva y especias.\n2. Cuando las verduras cojan color añadir agua y cocer el arroz y el tofu o la proteína que quieras.\n3. Sirve y tómalo."
+ },
+ {
+  "nombre": "GAZPACHO, TIRAS DE POLLO Y VERDURAS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "GAZPACHO TRADICIONAL HACENDADO",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "TIRAS DE POLLO AL NATURAL",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "PAN WASA FIBRE",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Puedes rehogar las tiras de pollo con verduras de tu elección y una pequeña cantidad de aceite en una sartén, o preparar una ensalda solamente de vegetales y añadirle las tiras de pollo.\n2. Sirvete un vaso de gazpacho."
+ },
+ {
+  "nombre": "SALPICÓN DE LANGOSTINOS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "LANGOSTINOS",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "VINAGRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Compra langostinos o gambas ya cocidos, escúrrelos y lávalos bien con agua.\n2. Trocea los ingredientes en trozos pequeños y sitúa en un bol grande como ensalada.\n3. Sírvelo con pan."
+ },
+ {
+  "nombre": "ENSALADA DE LEGUMBRES Y ATÚN",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "LEGUMBRE EN CONSERVA A ELEGIR",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ATÚN CLARO AL NATURAL (escurrido)",
+    "libre": false
+   },
+   {
+    "id": "QUESO FETA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Escurre las legumbres elegidas y lávalas bien con agua. Añádelas en una fuente.\n2. Incorpora los demás ingredientes"
+ },
+ {
+  "nombre": "SALPICÓN DE PULPO",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PULPO COCIDO",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "VINAGRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Sitúa los ingredientes en un bol o plato amplio.\n2. Remueve con cuidado para que todo quede bien repartido.\n3. Sírvelo como ensalada"
+ },
+ {
+  "nombre": "SALMOREJO Y PESCADO CON ARROZ",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "SALMOREJO",
+    "libre": false
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "TACOS DE JAMÓN",
+    "libre": false
+   },
+   {
+    "id": "PESCADO BLANCO/CALAMARES",
+    "libre": false
+   },
+   {
+    "id": "ARROZ BLANCO DE CUALQUIER TIPO (PESO EN CRUDO)",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Cuece el huevo y trocea pequeñito.\n2. Incorpora el salmorejo en un bol, sitúa el huevo cocido cortado y el jamón.\n3. Cocina el pescado al vapor o al horno.\n4. Cuece el arroz o calienta el que ya tenga en la nevera."
+ },
+ {
+  "nombre": "SALMOREJO Y POLLO CON PATATAS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "SALMOREJO",
+    "libre": false
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "TACOS DE JAMÓN",
+    "libre": false
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   },
+   {
+    "id": "PECHUGA DE POLLO",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Cuece el huevo y trocea pequeñito.\n2. Incorpora el salmorejo en un bol, sitúa el huevo cocido cortado y el jamón.\n3. Cocina la pechuga de pollo/pavo/lomo.. A la plancha.\n4. Puedes cocina la patata cocida, al horno o 10 minutos al microondas."
+ },
+ {
+  "nombre": "ENSALADA DE PASTA Y ATÚN",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "PASTA INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ATÚN CLARO AL NATURAL",
+    "libre": false
+   },
+   {
+    "id": "QUESO FETA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cuece la pasta y déjala enfriar.\n2. Incorpora los demás ingredientes y integra."
+ },
+ {
+  "nombre": "ENSALADA DE JUDIAS VERDES CON POLLO Y ARROZ",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "TIRAS DE POLLO AL NATURAL",
+    "libre": false
+   },
+   {
+    "id": "ARROZ BLANCO DE CUALQUIER TIPO (PESO EN CRUDO)",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cuece el arroz y dejalo enfriar.\n2. Escurre y lava las judías verdes (si son en bote). Si son naturales cuecelas y deja que enfrien.\n3. Trocea la cebolla y la zanahoria a tú gusto.\n4. Con todo frío, sitúa en un bote 1º el aceite, despues las judías verdes, la zanahoria y la cebolla, despues el arroz y por último el pollo."
+ },
+ {
+  "nombre": "GAZPACHO Y ENSALADILLA RUSA",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "GAZPACHO TRADICIONAL HACENDADO",
+    "libre": false
+   },
+   {
+    "id": "GUISANTES",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ATÚN CLARO AL NATURAL (escurrido)",
+    "libre": false
+   },
+   {
+    "id": "MAYONESA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Los guisantes los puedes comprar ya cocidos, o comprarlos congelados y cocerlos.\n2. Cuece las patatas, las zanahorias y las judías verdes. Y, por otro lado, cocina los huevos duros.\n3. Trocea todo en cuadraditos y integra."
+ },
+ {
+  "nombre": "GAZPACHO Y PECHUGA DE POLLO A LA PLANCHA",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "GAZPACHO TRADICIONAL HACENDADO",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PECHUGA DE POLLO",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "PAN WASA FIBRE",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cocina el pollo a la plancha.\n2. Saltea las espinacas con un poco de aceite y especias a tú gusto.\n3. Sirvete un vaso de gazpacho."
+ },
+ {
+  "nombre": "PANINI",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "PECHUGA DE POLLO",
+    "libre": false
+   },
+   {
+    "id": "QUESO (CUALQUIER QUESO GRASO)",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cocina vegetales y el pollo en taquitos.\n2. Aliña las rebanadas de pan como si fuera una pizza: tomate, queso y los taquitos de pollo por encima.\n3. Hornea durante unos minutos, si es posible, para que quede crujiente."
+ },
+ {
+  "nombre": "GARBANZOS AL CURRY CON GAMBAS Y VERDURAS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "LEGUMBRE EN CONSERVA A ELEGIR",
+    "libre": false
+   },
+   {
+    "id": "GAMBAS PELADAS",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Trocea los vegetales.\n2. Saltea la verdura con los langostinos y saltea en la sartén añadiendo curry, pimienta y sal.\n3. Sirve y tómalo."
+ },
+ {
+  "nombre": "POLLO AL CURRY CON ARROZ",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "PECHUGA DE POLLO",
+    "libre": false
+   },
+   {
+    "id": "ARROZ BLANCO DE CUALQUIER TIPO (PESO EN CRUDO)",
+    "libre": false
+   },
+   {
+    "id": "NATA LIGERA PARA COCINAR",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cuece el arroz en una olla.\n2. Cocina un sofrito con los champiñones, la leche, la nata y curry.\n3. Cocina el pollo a taquitos junto con loa anterior.\n4. Integra todo en la sartén durante unos minutos, sirve y tómalo."
+ },
+ {
+  "nombre": "FAJITA DE GAMBAS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "TORTILLAS DE TRIGO FAJITAS",
+    "libre": false
+   },
+   {
+    "id": "GAMBAS PELADAS",
+    "libre": false
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "QUESO (CUALQUIER QUESO GRASO)",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cocina un revuelto con los vegetales, el huevo y las gambas. Después úsalo para rellenar la tortilla y ralla algo de queso antes de cerrarla."
+ },
+ {
+  "nombre": "BACALAO CON PISTO",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "FRITADA PISTO",
+    "libre": false
+   },
+   {
+    "id": "PESCADO BLANCO/CALAMARES",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cocina el bacalao o el pescado que te guste a la plancha o al horno y incorpora la fritada calentita por encima. Te recomiendo añadir más vegetales y que quede un plato muy grande.\n2. Revisa el punto de sal, especias o textura antes de servir."
+ },
+ {
+  "nombre": "LEGUMBRES CON ATÚN, PIMIENTOS Y TSATSIKI",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "LEGUMBRES EN CONSERVA A ELEGIR",
+    "libre": false
+   },
+   {
+    "id": "ATÚN CLARO AL NATURAL (ESCURRIDO)",
+    "libre": false
+   },
+   {
+    "id": "TSATSIKI",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Sitúa los ingredientes en un bol o plato amplio.\n2. Remueve con cuidado para que todo quede bien repartido.\n3. Sírvelo como ensalada o, si encaja con la receta, pásalo por la sartén como revuelto."
+ },
+ {
+  "nombre": "POLLO EN SALSA DE CHAMPIÑONES Y QUESO DE UNTAR",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "LECHE SEMIDESNATADA",
+    "libre": false
+   },
+   {
+    "id": "PHILADELPHIA LIGHT",
+    "libre": false
+   },
+   {
+    "id": "PECHUGA DE POLLO",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "ARROZ BLANCO DE CUALQUIER TIPO (PESO EN CRUDO)",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cuece el arroz o la pasta en una sartén.\n2. Cocina un poco el pollo en taquitos en la sartén.\n3. Cuando esté hecho, incorpora los champiñones y calientalos un par de minutos.\n4. Incorpora la leche y el queso de untar y muévelo todo para que quede una salsa homogénea.\n5. Cuando se hagan un poco, incorpora la leche semidesnatada y el queso de untar y integra para que quede una salsa homogénea.\n6. Incorpora la pasta o el arroz, cocina un poco más y tómalo del plato."
+ },
+ {
+  "nombre": "ENSALADA DE LEGUMBRES, ACEITUNAS Y SALSA DE QUESO FRESCO BATIDO",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "LEGUMBRES EN CONSERVA A ELEGIR",
+    "libre": false
+   },
+   {
+    "id": "ACEITUNAS VERDES SIN HUESO",
+    "libre": false
+   },
+   {
+    "id": "QUESO FRESCO BATIDO",
+    "libre": false
+   },
+   {
+    "id": "FRUTOS SECOS O CACAO 85% O SUPERIOR",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cocina una salsa original mezclando el queso fresco batido con sal y especias (por ejemplo pimentón dulce, pimienta, ajo en polvo..experimenta).\n2. Cocina una ensalada con los demás ingredientes y incorpora el queso batido como salsa."
+ },
+ {
+  "nombre": "BERENJENAS RELLENAS DE ATÚN",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ATÚN CLARO AL NATURAL (ESCURRIDO)",
+    "libre": false
+   },
+   {
+    "id": "QUESO (CUALQUIER QUESO GRASO)",
+    "libre": false
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Trocea las berenjenas en 2 y hazle cortes como si quisieras hacer una cuadrícula dentro de ellas. Después horneamos durante 40-45 minutos o lo hacemos al microondas hasta que esté bblandito.\n2. Mientras se hace a berenjena, sofreimos la cebolla con el tomate triturado y especias a tú gusto moviendo cada poco tiempo para que no se queme.\n3. Cuando salga la berenjena, la vaciamos con una cuchara y añades el interior de la berenjena al sofrito, también añades el atún.\n4. Rellenamos las berenjenas con el sofrito.\n5. Echamos el queso rallado encima y horneamos unos minutos más para que se funda (o gratinamos al microondas)."
+ },
+ {
+  "nombre": "CREMA DE CALABACÍN CON PATATA Y PAVO",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   },
+   {
+    "id": "PECHUGA DE POLLO",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Trocea el ajo, la cebolla, el calabacín y la calabaza para preparar la base de la crema.\n2. Pásalo todo a una olla o a la Thermomix con agua, sal y las especias que prefieras.\n3. Cocina la mezcla hasta que la verdura quede tierna.\n4. Tritura hasta conseguir una crema fina y homogénea.\n5. Sirve la crema con la patata e incorpora pavo como parte proteica."
+ },
+ {
+  "nombre": "ARROZ CON POLLO",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PECHUGA DE POLLO",
+    "libre": false
+   },
+   {
+    "id": "ARROZ BLANCO DE CUALQUIER TIPO (PESO EN CRUDO)",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Saltea los vegetales que te gusten en la olla con el aceite.\n2. Cuando estén hechos, incorpora agua hasta que hierva y cuece el resto de los ingredientes añadiendo especias y sal para que se haga todo junto."
+ },
+ {
+  "nombre": "GARBANZOS CON PIMIENTO Y POLLO",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "LEGUMBRES EN CONSERVA A ELEGIR",
+    "libre": false
+   },
+   {
+    "id": "TIRAS DE POLLO AL NATURAL",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Pon los ingredientes en un bol o plato amplio.\n2. Remueve con cuidado para que todo quede bien repartido.\n3. Sírvelo como ensalada"
+ },
+ {
+  "nombre": "WOK DE GAMBAS Y VEGETALES",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "TALLARINES ARROZ",
+    "libre": false
+   },
+   {
+    "id": "GAMBAS PELADAS",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Incorpora a una sartén las verduras que prefieras: pimiento, cebolla, berenjena, etc. Junto con las gambas.\n2. Mientras tanto, cuece los tallarines (o arroz, pasta o quinoa o cous cous).\n3. Integra todo en la sartén y incorpora especias y la salsa de soja."
+ },
+ {
+  "nombre": "ARROZ CALDOSO CON VERDURAS Y POLLO",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ARROZ BLANCO DE CUALQUIER TIPO (PESO EN CRUDO)",
+    "libre": false
+   },
+   {
+    "id": "Muslos de pollo deshuesados con piel",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Saltea las verduras con una pequeña cantidad de aceite de oliva y especias.\n2. Cuando las verduras cojan color añadir agua y cocer el arroz y la carne.\n3. Sirve y tómalo."
+ },
+ {
+  "nombre": "DORADA CON VERDURAS Y PATATA",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "DORADA",
+    "libre": false
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Puedes cocinarlo todo al horno o preparar cada parte por separado.\n2. Cocina la dorada a la plancha.\n3. Cocina las patatas al microondas con especias.\n4. Saltea las verduras a la plancha.\n5. Sirve todo junto."
+ },
+ {
+  "nombre": "SOPA DE PESCADO, HUEVO Y ARROZ",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PESCADO BLANCO/CALAMARES",
+    "libre": false
+   },
+   {
+    "id": "ARROZ BLANCO DE CUALQUIER TIPO (PESO EN CRUDO)",
+    "libre": false
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "Prepara una sopa con los ingredientes de la receta, puedes poner las verduras y las especias que tú quieras. Puedes poner también una pastilla de caldo."
+ },
+ {
+  "nombre": "TORTILLA DE PATATAS BAJA EN GRASAS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PAVO EN LONCHAS",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Trocea la patata en taquitos y cuece o hazla durante 10 minutos al microondas.\n2. Mientras se hace la patata, pon una pizca de agua en una sartén y trocea los pimientos, cebolla o los vegetales que quieras. Para hacerlos poco a poco en la sartén.\n3. Integra los huevos en un plato y, cuando salga la patata, integra todo a la sartén tratando de formar una masa.\n4. Cuando esté más o menos hecha, dale la vuelta a la tortilla.\n5. El pavo puedes picarlo en la propia tortilla o ponerlo por otro lado. Se recomienda acompañar con más vegetales."
+ },
+ {
+  "nombre": "ENSALADA DE ESPINACAS, QUESO E HIGOS FRESCOS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "QUESO FETA",
+    "libre": false
+   },
+   {
+    "id": "HIGOS",
+    "libre": false
+   },
+   {
+    "id": "FRUTOS SECOS A ELEGIR",
+    "libre": false
+   },
+   {
+    "id": "QUESO COTTAGE LIGHT",
+    "libre": false
+   }
+  ],
+  "pasos": "1. En una ensaladera incorpora las espinacas frescas.\n2. Salteala con el queso feta, los frutos secos, los higos y el queso cotagge."
+ },
+ {
+  "nombre": "CHIPS DE BONIATO Y CALABACÍN CON HAMBURGUESA",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "BONIATO/BATATA",
+    "libre": false
+   },
+   {
+    "id": "HAMBURGUESA DE POLLO",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cocina la hamburguesa a la plancha.\n2. El boniato cocínalo en láminas y mételo al microondas durante 7-8min.\n3. El calabacín córtalo en láminas y cocínalo en la sartén a la plancha."
+ },
+ {
+  "nombre": "ARROZ CON CALAMARES",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ARROZ BLANCO DE CUALQUIER TIPO (PESO EN CRUDO)",
+    "libre": false
+   },
+   {
+    "id": "PESCADO BLANCO/CALAMARES",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. En una sartén cocina el calabacín en tiras hasta que se poche junto con una cebolla.\n2. Incorpora los calamares para que se vayan haciendo junto con el calabacín.\n3. Despues, en una olla cuece el arroz.\n4. Cuando este cocido el arroz incorpora a la sartén.\n5. Aliñalo a tú gusto."
+ },
+ {
+  "nombre": "GARBANZOS CON BROCOLI Y JAMÓN",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "GARBANZOS EN CONSERVA A ELEGIR",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "TACOS DE JAMÓN",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cuece el brócoli durante 5 minutos en una olla grande.\n2. Una vez lo tengas listo, en la sartén que vayas a cocinar, trocea un poco de cebolla, ajo y el jamón en tacos para que se vaya pochando todo.\n3. Incorpora el brócoli cuando estos ingredientes estén dorados estos ingredientes.\n4. Una vez el brócoli tambien esté dorado, incorpora los garbanzos cuando los hayas escurrido y limpiado en un escurridor."
+ },
+ {
+  "nombre": "MERLUZA CON PATATA",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   },
+   {
+    "id": "MERLUZA",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. En una sartén sitúa las judías verdes con un ajo y cebolla picada.\n2. Mientras tanto, al microondas cocina la patata en taquitos muy pequeños durante 5-8 minutos.\n3. La merluza hazla en una sartén a parte.\n4. Cuando termine de cocerse la patata, añadela a las judías verdes para que se dore junto esta.\n5. Aliña las judías con pimenton dulce y sal."
+ },
+ {
+  "nombre": "FAJIPIZZA",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "TORTILLAS DE TRIGO FAJITAS",
+    "libre": false
+   },
+   {
+    "id": "QUESO (CUALQUIER QUESO GRASO)",
+    "libre": false
+   },
+   {
+    "id": "TIRAS DE POLLO AL NATURAL",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Incorpora a una sartén las verduras que prefieras: pimiento, cebolla, berenjena, etc. Junto con el pollo ya hecho.\n2. Dejalo ahí hasta que se poche todo bien.\n3. Mientras tanto, en el microondas mete la fajita que te vayas a tomar durante 30\".\n4. En una sartén, despues, sitúa la fajita a medio fuego para que quede crujiente y añades por encima tomate triurado junto con el queso.\n5. Una vez que la integra del pollo se haya hecho, apartalo en un plato y con una cuchara vas repartiendo en la fajita esta integra."
+ },
+ {
+  "nombre": "ARROZ CON GAMBAS Y VERDURAS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "ARROZ BLANCO DE CUALQUIER TIPO (PESO EN CRUDO)",
+    "libre": false
+   },
+   {
+    "id": "GAMBAS PELADAS",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. En una sartén/olla, sitúa el aceite con ajo y las gambas. A fuego lento para que se vaya haciendo.\n2. Despues, incorpora el arroz en crudo junto con el brócoli.\n3. Pon 300ml de agua (mas o menos para que cubra el arroz) y empiece a ebullición a fuego medio.\n4. 15 minutos después, observa si el arroz y el brócoli se han hecho.\n5. Aliñalo con sal, curry y perejil."
+ },
+ {
+  "nombre": "SALTEADO ASIATICO",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "GAMBAS PELADAS",
+    "libre": false
+   },
+   {
+    "id": "TALLARINES ARROZ",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cuece los tallarines durante 5 minutos en un cazo.\n2. Mientras tanto, en otra sartén cocina el mix de verduras asiáticas (o las que tú quieras). Cuando estas estén medio listas, incorpora las gambas peladas para que se haga todo junto.\n3. Escurre los tallarines en un escurridor y incorpora a la sartén donde estés cocinando.\n4. Despues, aliña la integra con salsa de soja y perejil (a tu gusto)."
+ },
+ {
+  "nombre": "PASTA CON CARNE PICADA",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "PASTA (MACARRONES,ESPAGUETIS,ETC...) (PESO EN CRUDO)",
+    "libre": false
+   },
+   {
+    "id": "CARNE PICADA DE POLLO",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Cuece la pasta.\n2. Cuando termine de cocerse la pasta, escúrrela y déjala reposar.\n3. Mientras tanto, en una sartén incorpora las verduras para que estas empiecen a hacerse.\n4. Cuando las veas doradas, incorpora la carne picada y el tomate triturado. Aliñalo todo a tú gusto, por ejemplo con perejil, sal y pimienta.\n5. Cuando este todo dorado y pochado, incorpora la pasta"
+ },
+ {
+  "nombre": "GAMBAS AL AJILLO CON REVUELTO DE VERDURAS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "GAMBAS PELADAS",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cocina las gambas en la sartén para que empiecen a descongelarse. Para ello incorpora el aceite de oliva, calientalo durante unos minutos y vierte las gambas en la sartén.\n2. Añádelas en la misma sartén perejil y ajo en polvo para que cojan sabor.\n3. Cuando veas las gambas doradas, emplatalas.\n4. Mientras tanto en otra sartén incorpora las verduras que prefieras y cuando estén medio hechas, vierte los huevos para que quede a modo revuelto."
+ },
+ {
+  "nombre": "PATATAS CON TERNERA",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "PATATA",
+    "libre": false
+   },
+   {
+    "id": "SOLOMILLO DE VACUNO",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. La patata puedes hacerla de dos formas: al microondas o cocida.\n2. Microondas: la cortas en taquitos muy pequeños o en laminas y lo metes en el microondas durante 5-7 minutos.\n8. Cocina la ternera."
+ },
+ {
+  "nombre": "HUEVOS ROTOS CON PATATA",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "JAMÓN SERRANO",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Trocea las verduras y sofríelas en la sartén con el aceite.\n2. Mientras, trocea las patatas en taquitos y cuécelas en una olla o en un bol metíendolas 10 minutos al microondas con agua.\n3. Cocina el huevo en una sartén a fuego lento. Usa tapa para que se haga por arriba y el aceite justo para que no se pegue.\n4. Incorpora las patatas y el jamón al sofrito de los vegetales.\n5. La carne puedes comerla a la plancha a parte o puedes usar tiras de pollo cocinadas.\n6. Sirve y sitúa el huevo sobre la mezcla de patatas, vegetales y jamón."
+ },
+ {
+  "nombre": "REVUELTO DE LEGUMBRES",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "LEGUMBRES EN CONSERVA A ELEGIR",
+    "libre": false
+   },
+   {
+    "id": "PECHUGA DE POLLO",
+    "libre": false
+   },
+   {
+    "id": "QUESO (CUALQUIER QUESO GRASO)",
+    "libre": false
+   },
+   {
+    "id": "FRUTOS SECOS O CACAO 85% O SUPERIOR",
+    "libre": false
+   },
+   {
+    "id": "FRUTA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cocina el pollo a la plancha o usa pollo a tiras ya cocinado. En caso de que vayas a cocinar un revuelto, trocea y cocina también los vegetales.\n2. Escurre las legumbres.\n3. Trocea el pollo en taquitos e integra los ingredientes en un bol de ensalada (o en la sartén si vas a cocinar un plato caliente).\n4. Si el plato era un revuelto, raya el queso por encima.\n5. Puedes usar pollo a tiras cocinado."
+ },
+ {
+  "nombre": "PASTA CON ATÚN",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "PASTA (MACARRONES,ESPAGUETIS,ETC...) (PESO EN CRUDO)",
+    "libre": false
+   },
+   {
+    "id": "ATÚN CLARO AL NATURAL (escurrido)",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Cuece la pasta.\n2. Cuando termine de cocerse la pasta, escúrrela y déjala reposar.\n3. Mientras tanto, en una sartén incorpora las verduras para que estas empiecen a hacerse.\n4. Cuando las veas doradas, incorpora el atún y el tomate triturado. Aliñalo todo a tú gusto, por ejemplo con perejil, sal y pimienta.\n5. Cuando este todo dorado y pochado, incorpora la pasta"
+ },
+ {
+  "nombre": "ENSALADA DE PATATA",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "ATÚN CLARO AL NATURAL (ESCURRIDO)",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cuece el huevo y la patata o cocinala en el microondas durante 10 minutos.\n2. Integra los ingredientes en un bol como ensalada."
+ },
+ {
+  "nombre": "PASTA DE LENTEJAS CON POLLO",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "FRITADA PISTO",
+    "libre": false
+   },
+   {
+    "id": "Pasta fusilli de lentejas rojas",
+    "libre": false
+   },
+   {
+    "id": "PECHUGA DE POLLO",
+    "libre": false
+   },
+   {
+    "id": "QUESO (CUALQUIER QUESO GRASO)",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Cuece la pasta.\n2. Calienta la fritada en una sartén y después incorpora los demás ingredientes.\n3. Ralla algo de queso por encima\n4. Incorpora todos los vegetales que quieras a parte de la fritada"
+ },
+ {
+  "nombre": "ARROZ CON SALMÓN",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "SALMÓN/SALMÓN AHUMADO",
+    "libre": false
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cocina el salmón al horno junto con las patatas."
+ },
+ {
+  "nombre": "HUEVOS REVUELTOS CON PATATAS Y BACALAO",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   },
+   {
+    "id": "PESCADO BLANCO/CALAMARES",
+    "libre": false
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cuece la patata o hazla al microondas.\n2. En una sartén cocina un poco el pescado\n3. Cocina vegetales a tú gusto sofritos en la sartén.\n4. Mézcla todo e incorpora pimenton, sal y perejil (o las especias que te gusten). Incorpora un chorrito de aceite por encima."
+ },
+ {
+  "nombre": "HAMBURGUESA CON PATATAS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "HAMBURGUESA DE POLLO",
+    "libre": false
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   },
+   {
+    "id": "QUESO (CUALQUIER QUESO GRASO)",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cocina la hamburguesa en la sartén.\n2. Cocina la patata al microondas durante 7 minutos (pícala en trocitos pequeños).\n3. Sírvelo con vegetales abundantes que cubran todo el plato."
+ },
+ {
+  "nombre": "RAVIOLIS DE CALABACÍN RELLENOS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PECHUGA DE POLLO",
+    "libre": false
+   },
+   {
+    "id": "QUESO (CUALQUIER QUESO GRASO)",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Corta el calabacín en láminas.\n2. Trocea la cebolla, queso y pavo.\n3. Pocha la cebolla con el aceite y, cuando se haga, añade el pavo y el tomate triturado y especias.\n4. Monta una estructura con el calabacín y los demás ingredientes como si fuera una lasaña.\n5. Hornea o mete en el microondas durante unos minutos para que se funda el queso."
+ },
+ {
+  "nombre": "TORTILLA DE QUESO CON VEGETALES",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "QUESO HAVARTI LIGHT (Queso lonchas cremoso light)",
+    "libre": false
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   }
+  ],
+  "pasos": "1.Cocina el huevo en la sartén\n2. Sitúa encima del huevo las lonchas de queso y dobla la tortilla para que quede rellena.\n3. Saltea los vegetales con sal y especias a tú gusto y sírvelo con una pequeña cantidad de pan."
+ },
+ {
+  "nombre": "ENSALADILLA RUSA",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "PATATA",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ATÚN CLARO AL NATURAL (ESCURRIDO)",
+    "libre": false
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "MAYONESA LIGHT",
+    "libre": false
+   },
+   {
+    "id": "GUISANTES",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cuece las patatas y los huevos y integra con el atún, guisantes, y vegetales.\n2. Revisa el punto de sal, especias o textura antes de servir."
+ },
+ {
+  "nombre": "JUDÍAS CON MEJILLONES",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "LEGUMBRE EN CONSERVA A ELEGIR",
+    "libre": false
+   },
+   {
+    "id": "MEJILLONES AL NATURAL (ESCURRIDOS)",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "MEZCLALO TOOD"
+ },
+ {
+  "nombre": "PATATAS A LA RIOJANA",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "PECHUGA DE POLLO",
+    "libre": false
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Limpia, lava y trocea los pimientos. Trocea la carne en rodajas. Pela y trocea la cebolla y los ajos y lo pochas todo durante 10 min en aceite. Incorpora el ajo y saltea 5 min más.\n2. Incorpora el pimiento y prosigue la cocción otros 5 min. Agrega 1 cucharada rasa de cada pimentón y remueve bien.\n3. Vierte el caldo, sazona y lleva a ebullición. Agrega las patatas lavadas y chascadas y el laurel lavado y cuece 20 min. Rectifica el punto de sal si es preciso y sirve caliente."
+ },
+ {
+  "nombre": "COCIDO DE JUDÍAS PINTAS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "LEGUMBRE EN CONSERVA A ELEGIR",
+    "libre": false
+   },
+   {
+    "id": "CHORIZO IBERICO",
+    "libre": false
+   },
+   {
+    "id": "PECHUGA DE POLLO",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Pela y trocea las patatas.\n2. Lava el repollo y trocea en dos trozos.\n3. Pela la zanahoria y cocina rodajas.\n4. Trocea el chorizo también en rodajas.\n5. Pela la cebolla, trocea la mitad y deja la otra entera.\n6. Pela y trocea los ajos.\n7. Agrega el repollo troceado y la zanahoria. Sazona con una cucharadita de sal y deja cocer durante 45 minutos. Agrega las patatas troceadas y cuece todo junto 15 minutos más apróx.\n8. Saltea la cebolla picada en una sartén con un poco de aceite de oliva. Incorpora el pimentón en el último momento e incorpora este refrito al guiso. Cuece 10 minutos y retira del fuego."
+ },
+ {
+  "nombre": "ENSALADA DE PATATA Y GAMBAS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   },
+   {
+    "id": "GAMBAS PELADAS",
+    "libre": false
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Mezcla todo"
+ },
+ {
+  "nombre": "GARBANZOS CON POLLO Y PISTO",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "FRITADA PISTO",
+    "libre": false
+   },
+   {
+    "id": "GARBANZOS EN CONSERVA",
+    "libre": false
+   },
+   {
+    "id": "TIRAS DE POLLO AL NATURAL",
+    "libre": false
+   },
+   {
+    "id": "QUESO (CUALQUIER QUESO GRASO)",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Mezcla todo"
+ },
+ {
+  "nombre": "LENTEJAS CON JAMÓN Y ESPINACAS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "LENTEJAS EN CONSERVA",
+    "libre": false
+   },
+   {
+    "id": "TACON DE JAMÓN",
+    "libre": false
+   },
+   {
+    "id": "QUESO (CUALQUIER QUESO GRASO)",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Mezcla todo"
+ },
+ {
+  "nombre": "WRAP DE JAMÓN COCIDO Y HUMMUS",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "TORTILLAS DE TRIGO FAJITAS",
+    "libre": false
+   },
+   {
+    "id": "PECHUGA DE POLLO",
+    "libre": false
+   },
+   {
+    "id": "HUMMUS",
+    "libre": false
+   },
+   {
+    "id": "QUESO (CUALQUIER QUESO GRASO)",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Rellena una tortilla de trigo integral con lonchas de pechuga de pavo, espinacas frescas y hummus."
+ },
+ {
+  "nombre": "ENSALADA DE POLLO Y QUINOA",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "TIRAS DE POLLO AL NATURAL",
+    "libre": false
+   },
+   {
+    "id": "QUINOA (PESO EN CRUDO)",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cocina la pechuga de pollo a la plancha y mezcla con la quinoa. Incorpora ensalada mixta y adereza con aceite de oliva."
+ },
+ {
+  "nombre": "WRAP DE ATÚN Y QUESO",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "ATÚN CLARO AL NATURAL (ESCURRIDO)",
+    "libre": false
+   },
+   {
+    "id": "TORTILLAS DE TRIGO FAJITAS",
+    "libre": false
+   },
+   {
+    "id": "QUESO DE UNTAR LIGHT",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Unta queso crema en una tortilla de trigo integral. Incorpora atún desmenuzado, rodajas de tomate y espinacas frescas."
+ },
+ {
+  "nombre": "HUEVOS REVUELTOS CON POLLO Y PAN",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "TIRAS DE POLLO AL NATURAL",
+    "libre": false
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "ACEITE DE OLIVA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Cocina un revuelto con huevos,pollo, calabacín y espinacas. Sírvelo con pan integral.\n2. Revisa el punto de sal, especias o textura antes de servir."
+ },
+ {
+  "nombre": "WRAP DE PAVO Y GUACAMOLE",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "TORTILLAS DE TRIGO FAJITAS",
+    "libre": false
+   },
+   {
+    "id": "PAVO EN LONCHAS",
+    "libre": false
+   },
+   {
+    "id": "AGUACATE/GUACAMOLE",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1.Pon aguacate o guacamole en una tortilla de trigo integral y pon pavo en lonchas y las verduras que más te gusten"
+ },
+ {
+  "nombre": "KEBAB PITA DE GAMBAS CON GUACAMOLE",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "GAMBAS PELADAS",
+    "libre": false
+   },
+   {
+    "id": "PAN PITA",
+    "libre": false
+   },
+   {
+    "id": "AGUACATE/GUACAMOLE",
+    "libre": false
+   },
+   {
+    "id": "QUESO (CUALQUIER QUESO GRASO)",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Sitúa los ingredientes en un bol o plato amplio.\n2. Remueve con cuidado para que todo quede bien repartido.\n3. Sírvelo como ensalada o, si encaja con la receta, pásalo por la sartén como revuelto."
+ },
+ {
+  "nombre": "TOSTADAS CON ATÚN, TOMATE Y QUESO",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "ATÚN CLARO AL NATURAL (escurrido)",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "QUESO HAVARTI LIGHT (Queso lonchas cremoso light)",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Dora el pan hasta que quede crujiente.\n2. Sitúa encima los ingredientes de la receta en capas.\n3. Completa el plato con la bebida o el acompañamiento indicado."
+ },
+ {
+  "nombre": "ENSALADA DE ATÚN CON HUEVO Y AGUACATE",
+  "categoria": "Comidas o cenas",
+  "ingredientes": [
+   {
+    "id": "ATÚN CLARO AL NATURAL (escurrido)",
+    "libre": false
+   },
+   {
+    "id": "HUEVO",
+    "libre": false
+   },
+   {
+    "id": "AGUACATE/GUACAMOLE",
+    "libre": false
+   },
+   {
+    "id": "PATATA",
+    "libre": false
+   },
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Mézclalo todo"
+ },
+ {
+  "nombre": "HUMMUS CON PALITOS VEGETALES",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "HUMMUS",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Coge los vegetales que quieras y trocea en palitos, cómetelos con el hummus"
+ },
+ {
+  "nombre": "BOLITAS DE PLÁTANO Y HUEVO",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "PLATANO",
+    "libre": false
+   },
+   {
+    "id": "HUEVO GRANDE",
+    "libre": false
+   },
+   {
+    "id": "CANELA",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Integra todo y cocina bolitas. Después cocina en el microondas. Es preferible que el plátano esté maduro.\n2. Revisa el punto de sal, especias o textura antes de servir."
+ },
+ {
+  "nombre": "GARBANZOS ESPECIADOS AL HORNO",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "GARBANZOS EN CONSERVA",
+    "libre": false
+   },
+   {
+    "id": "ZUMO DE LIMÓN",
+    "libre": true
+   }
+  ],
+  "pasos": "1. Precalienta el horno a 200 grados con un papel antiadherente.\n2. Integra en un bol 30 ml de zumo de limón con especias (por ejemplo, pimentón dulce, cúrcuma, comino, pimienta negra y ajo en polvo).\n3. Te recomiendo usar 1 cucharadita de cada una excepto de pimienta negra que usarás media y una y media de pimentón.\n4. Escurre bien los garbanzos, añádelos al bol y integra bien, con cuidado para que no se rompan.\n5. Reparte los garbanzos en la bandeja del horno y cocina durante 40 minutos removiendo de vez en cuando."
+ },
+ {
+  "nombre": "GUACAMOLE CON PALITOS VEGETALES Y PAN WASA",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "VEGETALES EN CANTIDAD LIBRE",
+    "libre": true
+   },
+   {
+    "id": "AGUACATE/GUACAMOLE",
+    "libre": false
+   },
+   {
+    "id": "PAN WASA FIBRE",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Trocea las verduras que prefieras y cómetelas con el guacamole."
+ },
+ {
+  "nombre": "PALOMITAS DE MAÍZ NATURALES",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "MAÍZ CRUDO PARA PALOMITAS",
+    "libre": false
+   },
+   {
+    "id": "MANTEQUILLA",
+    "libre": false
+   }
+  ],
+  "pasos": "1. Pon el maíz en una sartén o recipiente apto para microondas con una pizca de agua y sal.\n2. Cocínalo hasta que se abran las palomitas.\n3. Muévelas antes de servir para que queden sueltas."
+ },
+ {
+  "nombre": "YOGUR GRIEGO LIGERO CON CHOCOLATE",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "YOGUR GRIEGO LIGERO",
+    "libre": false
+   },
+   {
+    "id": "CHOCOLATE 85%",
+    "libre": false
+   }
+  ],
+  "pasos": ""
+ },
+ {
+  "nombre": "YOGUR ALPRO DE COCO",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "YOGUR ALPRO DE COCO",
+    "libre": false
+   }
+  ],
+  "pasos": ""
+ },
+ {
+  "nombre": "YOGUR ALPRO DE AVENA",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "YOGUR ALPRO DE AVENA",
+    "libre": false
+   }
+  ],
+  "pasos": ""
+ },
+ {
+  "nombre": "FRUTA + FRUTOS SECOS O CHOCOLATE",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "FRUTA",
+    "libre": false
+   },
+   {
+    "id": "FRUTOS SECOS O CACAO 85% O SUPERIOR",
+    "libre": false
+   }
+  ],
+  "pasos": ""
+ },
+ {
+  "nombre": "YOGUR DE PROTEÍNAS",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "YOGUR + PROTEÍNAS DE CUALQUIER SABOR",
+    "libre": false
+   }
+  ],
+  "pasos": ""
+ },
+ {
+  "nombre": "TORTITAS DE MAÍZ CON LOMO EMBUCHADO",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "TORTITAS DE MAIZ",
+    "libre": false
+   },
+   {
+    "id": "LOMO EMBUCHADO",
+    "libre": false
+   }
+  ],
+  "pasos": ""
+ },
+ {
+  "nombre": "MOUSSE CHOCOLATE PROTEÍNA",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "MOUSSE CHOCOLATE PROTEINA HACENDADO",
+    "libre": false
+   }
+  ],
+  "pasos": ""
+ },
+ {
+  "nombre": "YOGUR GRIEGO LIGERO CON FRUTA",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "YOGUR GRIEGO LIGERO",
+    "libre": false
+   },
+   {
+    "id": "FRUTA",
+    "libre": false
+   }
+  ],
+  "pasos": ""
+ },
+ {
+  "nombre": "PAN WASA CON LOMO EMBUCHADO",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "PAN WASA FIBRE",
+    "libre": false
+   },
+   {
+    "id": "LOMO EMBUCHADO",
+    "libre": false
+   }
+  ],
+  "pasos": ""
+ },
+ {
+  "nombre": "PAN CON JAMÓN COCIDO",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "JAMÓN COCIDO",
+    "libre": false
+   }
+  ],
+  "pasos": ""
+ },
+ {
+  "nombre": "PAN CON AGUACATE/GUACAMOLE",
+  "categoria": "Snacks",
+  "ingredientes": [
+   {
+    "id": "PAN INTEGRAL",
+    "libre": false
+   },
+   {
+    "id": "AGUACATE/GUACAMOLE",
+    "libre": false
+   }
+  ],
+  "pasos": ""
+ }
+]

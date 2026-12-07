@@ -8,6 +8,7 @@ Web estática: portada de la app, recetas, guías, herramientas y páginas legal
 - `contenido/recetas/`, `contenido/guias/`, `contenido/herramientas/`, `contenido/paginas/`: un `.md` por página.
 - `contenido/ctas.json`: textos de las llamadas a descargar la app (`{{cta clave}}`).
 - `datos/alimentos.json`: base de alimentos (la misma de la app). Se regenera con `python3 scripts/importar_alimentos.py ruta/a/food-database.js`.
+- `datos/recetas-app.json`: las 109 recetas de la app (nombre, ingredientes y pasos) para usarlas de base. Sus nombres de ingrediente no siempre coinciden con los ID de `alimentos.json`: busca el ID equivalente.
 - `datos/semillas.txt`: búsquedas para el autocompletado del informe diario.
 - `plantillas/`: diseño (Jinja2). `home.html` es la portada de siempre, con una sección de recetas y herramientas.
 - `static/`: estilos, `site.js` (botones de tienda y enlaces de influencers), legales, fuentes e imágenes de Kado.
@@ -62,6 +63,7 @@ ingredientes:
 cambios:
   - PECHUGA DE POLLO = FILETES DE PECHUGA DE PAVO, TOFU, GAMBAS PELADAS
 foto: pollo-curry.jpg  (opcional: foto real en static/assets/fotos/)
+app: POLLO AL CURRY CON ARROZ   (opcional: nombre de la receta de la app en la que se basa)
 ```
 
 - Cada ingrediente: `cantidad | ID EXACTO en datos/alimentos.json | texto visible (opcional)`. La cantidad debe llevar los gramos (`60 g`, `100 ml` o `2 (110 g)` con el texto `huevos`). Lo que no se pesa va como `al gusto | | texto` y no cuenta en las calorías.
