@@ -6,6 +6,7 @@ entradilla: Un pollo al curry cremoso sin litros de nata: la salsa se hace con l
 fecha: 2026-12-07
 categoria: Comidas
 imagen: kado-cocinando
+app: POLLO AL CURRY CON ARROZ
 raciones: 1
 preparacion: 5
 coccion: 20

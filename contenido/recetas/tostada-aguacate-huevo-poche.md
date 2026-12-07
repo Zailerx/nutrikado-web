@@ -6,6 +6,7 @@ entradilla: Un desayuno de 10 minutos con pan integral, aguacate y dos huevos po
 fecha: 2026-12-07
 categoria: Desayunos
 imagen: kado-cocinando
+app: TOSTADA DE AGUACATE Y HUEVO POCHÉ
 raciones: 1
 preparacion: 3
 coccion: 7
