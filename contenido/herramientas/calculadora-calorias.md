@@ -18,7 +18,32 @@ fuentes:
 
 - **Metabolismo basal:** lo que gasta tu cuerpo en reposo, solo por estar vivo (respirar, mantener la temperatura, el corazón…). Lo estimamos con la fórmula de Mifflin-St Jeor, una de las más usadas para adultos sanos.
 - **Para mantener tu peso:** el basal multiplicado por tu nivel de actividad. Es lo que gastas en un día normal.
-- **Tu objetivo:** para perder grasa restamos entre un 15 y un 20 % (como mucho unas 500 kcal) y nunca bajamos de un mínimo prudente. Para ganar músculo sumamos alrededor de un 10 %.
+- **Tu objetivo:** la cifra ajustada a lo que quieres conseguir. Abajo tienes cómo se calcula.
+
+## La fórmula que usamos
+
+La calculadora usa la **ecuación de Mifflin-St Jeor** para el metabolismo basal (peso en kg, altura en cm y edad en años):
+
+- **Mujeres:** 10 × peso + 6,25 × altura − 5 × edad − 161
+- **Hombres:** 10 × peso + 6,25 × altura − 5 × edad + 5
+
+Ese resultado se multiplica por tu **factor de actividad**:
+
+| Actividad | Factor |
+|---|---|
+| Sedentaria | 1,2 |
+| Ligera | 1,375 |
+| Moderada | 1,55 |
+| Alta | 1,725 |
+| Muy alta | 1,9 |
+
+Y después se ajusta según tu objetivo:
+
+- **Perder grasa:** se resta un 20 % de lo que gastas, como mucho 500 kcal, sin bajar del metabolismo basal ni de 1.200 kcal en mujeres o 1.500 kcal en hombres.
+- **Mantener:** se queda igual.
+- **Ganar músculo:** se suma un 10 %.
+
+Por ejemplo, una mujer de 35 años, 70 kg y 165 cm tiene un basal de 10 × 70 + 6,25 × 165 − 5 × 35 − 161 = 1.395 kcal. Con actividad ligera gasta unas 1.918 kcal al día (1.395 × 1,375).
 
 ## Cómo elegir tu nivel de actividad
 
