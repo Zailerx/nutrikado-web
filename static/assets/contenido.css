@@ -156,3 +156,7 @@
 .prose .btn--light{color:var(--skin)}
 .top .wrap > .btn{margin-left:auto}
 @media (max-width:900px){.recipe .prose{padding-top:8px}}
+.prot-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.prot-list li{background:var(--bg);border-radius:12px;padding:8px 12px}
+.prot-list small{color:var(--ink-2)}
+.tool .kcal-cards a,.tool p a{color:var(--skin);font-weight:700}

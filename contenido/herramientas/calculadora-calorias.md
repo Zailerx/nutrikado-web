@@ -7,7 +7,7 @@ fecha: 2026-12-07
 categoria: Calculadoras
 imagen: kado-zapatillas
 orden: 2
-relacionadas: equivalencias-alimentos
+relacionadas: equivalencias-alimentos, calculadora-proteina
 fuentes:
   - Mifflin MD et al. A new predictive equation for resting energy expenditure in healthy individuals (Am J Clin Nutr, 1990) | https://pubmed.ncbi.nlm.nih.gov/2305711/
   - AESAN. Recomendaciones dietéticas saludables y sostenibles para la población española | https://www.aesan.gob.es/es/nutricion/recomendaciones-dieteticas
@@ -75,7 +75,7 @@ Porque un déficit grande cuesta mucho de mantener, da más hambre y hace más f
 
 ### ¿Y la proteína?
 
-Te damos un rango orientativo de 1,2 a 1,6 g por kilo de peso, que es habitual cuando se quiere perder grasa conservando músculo o cuando se entrena. Si tienes una enfermedad renal o cualquier otra patología, pregunta a tu médico.
+Para un adulto sano, la referencia europea es de 0,83 g por kilo de peso al día, y si entrenas fuerza o resistencia se suele recomendar entre 1,4 y 2 g por kilo. Lo tienes calculado, con ejemplos de alimentos, en la [calculadora de proteína](/herramientas/calculadora-proteina/). Si tienes una enfermedad renal o cualquier otra patología, pregunta a tu médico.
 
 ### ¿Cómo paso de las calorías a un menú?
 

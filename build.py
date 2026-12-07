@@ -209,10 +209,11 @@ def render_shortcodes(html, env, page, nombre, by_path):
 
     def app(m):
         nombre_app = m.group(1)
-        if nombre_app not in ("equivalencias", "calorias"):
+        if nombre_app not in APPS:
             raise ValueError(f"{nombre}: {{{{app {nombre_app}}}}} no existe")
         page["usa_app"] = True
-        return env.get_template(f"_app_{nombre_app}.html").render(alimentos=alimentos_publicos())
+        return env.get_template(f"_app_{nombre_app}.html").render(
+            alimentos=alimentos_publicos(), datos=json.dumps(APPS[nombre_app](), ensure_ascii=False, separators=(",", ":")))
 
     def receta(m):
         r = by_path.get("recetas/" + m.group(1) + "/")
@@ -229,6 +230,25 @@ def render_shortcodes(html, env, page, nombre, by_path):
         raise ValueError(f"{nombre}: queda un {{{{…}}}} sin sustituir: {html[html.index('{{'):][:60]}")
     return html
 
+
+def _seleccion(ids):
+    return [{"n": ALIMENTOS[i]["nombre"], "k": ALIMENTOS[i]["kcal"], "p": ALIMENTOS[i]["p"]} for i in ids]
+
+
+# Herramientas interactivas: nombre -> datos que necesita (se incrustan en la página)
+APPS = {
+    "equivalencias": lambda: None,
+    "calorias": lambda: None,
+    "proteina": lambda: _seleccion([
+        "PECHUGA DE POLLO", "MERLUZA", "ATÚN CLARO AL NATURAL (escurrido)", "HUEVO", "TOFU",
+        "LENTEJAS (PESO EN CRUDO)", "GARBANZOS EN CONSERVA", "QUESO FRESCO BATIDO", "YOGUR GRIEGO LIGERO"]),
+    # Factor crudo -> cocido (Universidad Complutense: cocido a crudo ×0,5 pasta, ×0,4 arroz y legumbres)
+    "crudo": lambda: [dict(x, f=f) for x, f in zip(_seleccion([
+        "ARROZ BLANCO DE CUALQUIER TIPO (PESO EN CRUDO)", "ARROZ INTEGRAL (PESO EN CRUDO)",
+        "PASTA (MACARRONES,ESPAGUETIS,ETC...) (PESO EN CRUDO)", "PASTA INTEGRAL (PESO EN CRUDO)",
+        "LENTEJAS (PESO EN CRUDO)", "GARBANZOS (PESO EN CRUDO)", "ALUBIA BLANCA (PESO EN CRUDO)"]),
+        [2.5, 2.5, 2, 2, 2.5, 2.5, 2.5])],
+}
 
 _PUBLICOS = None
 

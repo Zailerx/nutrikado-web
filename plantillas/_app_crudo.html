@@ -1,0 +1,14 @@
+<form class="tool" data-tool="crudo" novalidate>
+  <script type="application/json" data-role="datos">{{ datos|safe }}</script>
+  <div class="tool-row">
+    <label class="field field-grow">Alimento <select name="alimento" data-role="alimento"></select></label>
+  </div>
+  <div class="tool-row">
+    <label class="field">Gramos <input type="number" name="gramos" inputmode="decimal" min="1" max="3000" step="1" value="80"></label>
+    <fieldset class="seg-field"><legend>Lo que tienes está</legend>
+      <div class="seg"><label><input type="radio" name="estado" value="crudo" checked> En crudo</label><label><input type="radio" name="estado" value="cocido"> Cocido</label></div>
+    </fieldset>
+  </div>
+  <div class="tool-out" data-role="resultado" aria-live="polite"></div>
+  <p class="tool-note">Factores aproximados de las tablas de raciones de la Universidad Complutense de Madrid. El peso real cambia según el tiempo de cocción y lo que se escurra.</p>
+</form>

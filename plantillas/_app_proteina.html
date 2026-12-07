@@ -1,0 +1,14 @@
+<form class="tool" data-tool="proteina" novalidate>
+  <script type="application/json" data-role="datos">{{ datos|safe }}</script>
+  <div class="tool-row">
+    <label class="field">Tu peso (kg) <input type="number" name="peso" inputmode="decimal" min="35" max="250" step="0.1" value="70"></label>
+    <label class="field">Comidas al día
+      <select name="comidas"><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option></select>
+    </label>
+  </div>
+  <fieldset class="seg-field"><legend>¿Haces ejercicio con regularidad?</legend>
+    <div class="seg"><label><input type="radio" name="nivel" value="base" checked> Poco o nada</label><label><input type="radio" name="nivel" value="activo"> Sí, fuerza o resistencia</label></div>
+  </fieldset>
+  <div class="tool-out" data-role="resultado" aria-live="polite"></div>
+  <p class="tool-note">Para adultos sanos. Si tienes una enfermedad renal u otra patología, pregunta a tu médico antes de cambiar la proteína de tu dieta.</p>
+</form>

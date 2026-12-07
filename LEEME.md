@@ -42,7 +42,7 @@ fuentes:
 ---
 ```
 
-- **Guías**: categorías `Menús`, `Cenas`, `Desayunos`, `Comer fuera`, `Compra`, `Hábitos`, `Equivalencias` (o la que encaje).
+- **Guías**: categorías `Menús` (menús semanales), `Equivalencias` (conversiones y cambios de alimentos), `Ideas` (colecciones: cenas, desayunos, táper…), `Compra`, `Hábitos` (o la que encaje).
 - **Herramientas**: además `orden: 1`.
 
 ### Recetas (contenido/recetas/<slug>.md)
@@ -76,7 +76,7 @@ app: POLLO AL CURRY CON ARROZ   (opcional: nombre de la receta de la app en la q
 - `{{cta clave}}`: llamada a la app, en su propia línea. Claves: `general`, `recetas`, `equivalencias`, `menu`, `calorias`, `habitos`.
 - `{{equiv 80 | ID ORIGEN | ID DESTINO}}`: frase con la equivalencia calculada («80 g de arroz (279 kcal) ≈ 370 g de patata»). Puede ir dentro de un párrafo.
 - `{{receta slug}}`: tarjeta enlazando a una receta (en su propia línea).
-- `{{app equivalencias}}`, `{{app calorias}}`: las herramientas interactivas.
+- `{{app equivalencias}}`, `{{app calorias}}`, `{{app proteina}}`, `{{app crudo}}`: las herramientas interactivas (en guías, mejor enlazarlas: `/herramientas/equivalencias-alimentos/`, `/herramientas/calculadora-calorias/`, `/herramientas/calculadora-proteina/`, `/herramientas/crudo-a-cocido/`).
 - `:::nota Título` … `:::`: recuadro destacado.
 - `:::solucion` … `:::`: respuesta oculta tras «Ver respuesta».
 - `:::preguntas` … `:::`: una por línea `Pregunta = respuesta`.

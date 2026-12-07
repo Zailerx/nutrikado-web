@@ -77,7 +77,7 @@
         objetivo = mant * 1.1;
         nota = "Un superávit pequeño (alrededor de un 10 %) junto con entrenamiento de fuerza, para ganar músculo sin acumular mucha grasa.";
       }
-      const prot = [peso * 1.2, peso * 1.6];
+      const prot = [peso * 1.4, peso * 2.0];
       out.innerHTML = `
         <div class="kcal-cards">
           <div><span>Metabolismo basal</span><strong>${fmt(basal)} kcal</strong></div>
@@ -85,7 +85,61 @@
           <div class="kcal-main"><span>${obj === "perder" ? "Para perder grasa" : obj === "ganar" ? "Para ganar músculo" : "Tu objetivo"}</span><strong>${fmt(Math.round(objetivo / 10) * 10)} kcal/día</strong></div>
         </div>
         ${nota ? `<p>${nota}</p>` : ""}
-        <p>Proteína orientativa: entre <strong>${fmt(prot[0])} y ${fmt(prot[1])} g al día</strong> (1,2–1,6 g por kg), repartida en las comidas.</p>`;
+        <p>Proteína: como mínimo <strong>${fmt(peso * 0.83)} g al día</strong> (0,83 g por kg); si entrenas, entre ${fmt(prot[0])} y ${fmt(prot[1])} g. Calcúlalo en detalle con la <a href="/herramientas/calculadora-proteina/">calculadora de proteína</a>.</p>`;
+    }
+    form.addEventListener("input", calcular);
+    form.addEventListener("submit", (e) => { e.preventDefault(); calcular(); });
+    calcular();
+  });
+  // ---------- Proteína ----------
+  document.querySelectorAll('[data-tool="proteina"]').forEach((form) => {
+    const fuentes = JSON.parse(form.querySelector('[data-role="datos"]').textContent);
+    const out = form.querySelector('[data-role="resultado"]');
+    function calcular() {
+      const f = new FormData(form);
+      const peso = +String(f.get("peso")).replace(",", "."), comidas = +f.get("comidas"), activo = f.get("nivel") === "activo";
+      if (!(peso >= 35 && peso <= 250)) { out.innerHTML = `<p class="tool-hint">Escribe un peso entre 35 y 250 kg.</p>`; return; }
+      const min = activo ? peso * 1.4 : peso * 0.83, max = activo ? peso * 2.0 : null;
+      const porComida = (max ? (min + max) / 2 : min) / comidas;
+      const ejemplos = fuentes.map((a) => `<li><strong>${fmt(cocina(porComida * 100 / a.p))} g</strong> de ${esc(a.n.toLowerCase())} <small>(${fmt(porComida * 100 / a.p * a.k / 100)} kcal)</small></li>`).join("");
+      out.innerHTML = `
+        <div class="kcal-cards">
+          <div class="kcal-main"><span>Proteína al día</span><strong>${max ? `${fmt(min)}–${fmt(max)} g` : `${fmt(min)} g`}</strong></div>
+          <div><span>Por kilo de peso</span><strong>${activo ? "1,4–2 g" : "0,83 g"}</strong></div>
+          <div><span>En cada comida (${comidas})</span><strong>unos ${fmt(porComida)} g</strong></div>
+        </div>
+        <p class="eq-sub">Cada una de estas cantidades aporta unos ${fmt(porComida)} g de proteína:</p>
+        <ul class="prot-list">${ejemplos}</ul>
+        <p class="tool-hint">Se pueden combinar: por ejemplo, la mitad de pollo y un yogur griego.</p>`;
+    }
+    form.addEventListener("input", calcular);
+    form.addEventListener("submit", (e) => { e.preventDefault(); calcular(); });
+    calcular();
+  });
+
+  // ---------- Crudo / cocido ----------
+  document.querySelectorAll('[data-tool="crudo"]').forEach((form) => {
+    const datos = JSON.parse(form.querySelector('[data-role="datos"]').textContent);
+    const sel = form.querySelector('[data-role="alimento"]');
+    sel.innerHTML = datos.map((a, i) => `<option value="${i}">${esc(a.n.replace(/ \(en crudo\)/i, ""))}</option>`).join("");
+    const out = form.querySelector('[data-role="resultado"]');
+    const q = new URLSearchParams(location.search);
+    if (q.get("alimento")) { const i = datos.findIndex((a) => norm(a.n).startsWith(norm(q.get("alimento")))); if (i >= 0) sel.value = i; }
+    function calcular() {
+      const f = new FormData(form);
+      const a = datos[+f.get("alimento")], g = +String(f.get("gramos")).replace(",", "."), estado = f.get("estado");
+      if (!(g > 0)) { out.innerHTML = `<p class="tool-hint">Escribe los gramos.</p>`; return; }
+      const crudo = estado === "crudo" ? g : g / a.f, cocido = estado === "crudo" ? g * a.f : g;
+      const nombre = esc(a.n.replace(/ \(en crudo\)/i, "").toLowerCase());
+      out.innerHTML = `
+        <p class="eq-main">${estado === "crudo"
+          ? `${fmt(g)} g de ${nombre} en crudo son unos <strong>${fmt(cocina(cocido))} g una vez cocinados</strong>`
+          : `${fmt(g)} g de ${nombre} ya cocinados salen de unos <strong>${fmt(cocina(crudo))} g en crudo</strong>`}</p>
+        <div class="kcal-cards">
+          <div><span>Calorías</span><strong>${fmt(crudo * a.k / 100)} kcal</strong></div>
+          <div><span>Proteína</span><strong>${fmt(crudo * a.p / 100, 1)} g</strong></div>
+          <div><span>Cocido multiplica su peso</span><strong>× ${String(a.f).replace(".", ",")}</strong></div>
+        </div>`;
     }
     form.addEventListener("input", calcular);
     form.addEventListener("submit", (e) => { e.preventDefault(); calcular(); });
