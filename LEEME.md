@@ -34,7 +34,6 @@ descripcion: Meta description (máx. 155 caracteres)
 entradilla: 2-3 frases que responden directamente a la búsqueda y anuncian lo práctico
 fecha: 2026-12-07
 actualizado: 2026-12-20        (opcional; si no, = fecha)
-revisado: 2026-12-21           (SOLO lo pone el dietista al revisar; nunca la tarea automática)
 categoria: …
 imagen: kado-cocinando         (kado-agua, -celebrando, -cocinando, -compra, -corazon, -idea, -pizarra, -saludando, -trofeo, -ups, -zapatillas)
 relacionadas: recetas/slug, guias/slug, herramientas/slug
