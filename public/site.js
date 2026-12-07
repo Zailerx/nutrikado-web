@@ -26,7 +26,10 @@ const NK_WEB = {
   // Solo en la portada (nutrikado.com/ana sirve la portada): en recetas, guías, etc. la dirección no es un creador.
   const isHome = document.body.hasAttribute("data-home");
   const pathMatch = isHome ? location.pathname.match(/^\/([A-Za-z0-9_-]{2,40})\/?$/) : null;
-  const campaign = cleanCampaign(params.get("c") || params.get("ref") || (pathMatch ? pathMatch[1] : ""));
+  // Nombres de secciones de la web: nunca son un creador.
+  const RESERVED = ["recetas", "guias", "herramientas", "sobre-nosotros", "assets"];
+  const fromPath = pathMatch && !RESERVED.includes(pathMatch[1].toLowerCase()) ? pathMatch[1] : "";
+  const campaign = cleanCampaign(params.get("c") || params.get("ref") || fromPath);
   const ua = navigator.userAgent || "";
   const isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   const isAndroid = /Android/i.test(ua);
