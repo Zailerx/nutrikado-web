@@ -12,13 +12,21 @@ jobs:
   indexnow:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
+    env:
+      HAY_CLAVE: ${{ secrets.FIREBASE_SERVICE_ACCOUNT != '' }}
     steps:
+      - name: Comprobar que se ha publicado
+        if: env.HAY_CLAVE != 'true'
+        run: echo "Sin el secreto de Firebase no se publica nada, así que no se avisa a IndexNow."
+
       - uses: actions/checkout@v4
+        if: env.HAY_CLAVE == 'true'
         with:
           ref: ${{ github.event.workflow_run.head_sha || github.sha }}
           fetch-depth: 2
 
       - name: Avisar a IndexNow
+        if: env.HAY_CLAVE == 'true'
         env:
           KEY: 6b38459e8d81b98e03a8adc0910982ad
           SITE: https://nutrikado.com
