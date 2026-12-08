@@ -84,6 +84,12 @@ app: POLLO AL CURRY CON ARROZ   (opcional: nombre de la receta de la app en la q
 
 Enlaces internos con ruta absoluta: `/recetas/slug/`, `/guias/slug/`, `/herramientas/slug/`.
 
+## Marca y datos estructurados
+
+- La portada lleva en `<head>` los datos de Google para la marca (`Organization`, `WebSite`, `MobileApplication`); salen de la macro `portada()` en `plantillas/_schema_comun.html`.
+- `perfiles` en `config.json`: las páginas oficiales de NutriKado (tiendas y, cuando las haya, redes sociales como Instagram o TikTok). Google las usa para saber que todo es la misma marca. Al abrir una red social nueva, añádela aquí.
+- El pie de todas las páginas enlaza a las dos tiendas.
+
 ## Enlaces de influencers
 
 `nutrikado.com/ana` sirve la portada y `site.js` abre la tienda con la campaña `ana`. Solo pasa en la portada (`<body data-home>`). Las secciones (`recetas`, `guias`, `herramientas`, `sobre-nosotros`) están reservadas: no uses esos nombres para un influencer.

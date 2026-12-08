@@ -1,4 +1,4 @@
-{%- macro org() -%}{"@type":"Organization","name":"NutriKado","url":"{{ site }}/","logo":"{{ site }}/assets/img/icon-512.png","email":"{{ c.contacto }}"}{%- endmacro -%}
+{%- macro org() -%}{"@type":"Organization","@id":"{{ site }}/#organizacion","name":"NutriKado","url":"{{ site }}/","logo":"{{ site }}/assets/img/icon-512.png","email":"{{ c.contacto }}","sameAs":{{ c.perfiles|tojson }}}{%- endmacro -%}
 {%- macro migas(seccion, g, canonical) -%}
 {"@type":"BreadcrumbList","itemListElement":[
   {"@type":"ListItem","position":1,"name":"Inicio","item":"{{ site }}/"},
@@ -7,4 +7,14 @@
 {%- endmacro -%}
 {%- macro webpage(g, canonical) -%}
 {"@type":"WebPage","@id":"{{ canonical }}","url":"{{ canonical }}","name":{{ g.seo_titulo|tojson }},"inLanguage":"es-ES"{% if g.revisado %},"lastReviewed":"{{ g.revisado }}","reviewedBy":{"@type":"Organization","name":"Equipo de nutrición de NutriKado","url":"{{ site }}/sobre-nosotros/"}{% endif %}}
+{%- endmacro -%}
+{%- macro portada() -%}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"{{ site }}/#organizacion","name":"NutriKado","url":"{{ site }}/","logo":{"@type":"ImageObject","url":"{{ site }}/assets/img/icon-512.png","width":512,"height":512},"email":"{{ c.contacto }}","sameAs":{{ c.perfiles|tojson }}},
+ {"@type":"WebSite","@id":"{{ site }}/#web","name":"NutriKado","alternateName":{{ c.nombre_tiendas|tojson }},"url":"{{ site }}/","inLanguage":"es-ES","publisher":{"@id":"{{ site }}/#organizacion"}},
+ {"@type":"MobileApplication","@id":"{{ site }}/#app","name":"NutriKado","alternateName":{{ c.nombre_tiendas|tojson }},"url":"{{ site }}/","description":"App de alimentación saludable: un menú para cada día con recetas fáciles y las cantidades ya calculadas, sin contar calorías.","operatingSystem":"iOS, Android","applicationCategory":"HealthApplication","inLanguage":"es","image":"{{ site }}/assets/img/icon-512.png","installUrl":{{ c.perfiles|tojson }},"sameAs":{{ c.perfiles|tojson }},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@id":"{{ site }}/#organizacion"}},
+ {"@type":"WebPage","@id":"{{ site }}/","url":"{{ site }}/","name":"NutriKado: tu menú saludable de cada día, sin contar calorías","inLanguage":"es-ES","isPartOf":{"@id":"{{ site }}/#web"},"about":{"@id":"{{ site }}/#app"},"primaryImageOfPage":"{{ site }}/assets/img/share.jpg"}
+]}
+</script>
 {%- endmacro -%}
