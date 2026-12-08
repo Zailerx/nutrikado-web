@@ -33,7 +33,7 @@ Si ya lo tienes cocido (sobras, un táper, comida de fuera), usa el conversor pa
 
 ## Trucos para no pesar todos los días
 
-1. **Pesa tu ración en crudo un par de veces** y fíjate en cuánto ocupa en un vaso o en una taza. Después ya no necesitarás la báscula.
+1. **Pesa tu ración en crudo un par de veces** y fíjate en cuánto ocupa en un vaso o en una taza. Después ya no necesitarás la báscula. Para el resto de cucharadas y vasos, mira la guía de [medidas caseras en gramos](/guias/medidas-caseras-en-gramos/).
 2. **Cuece para varios días:** pesa en crudo el total (por ejemplo, 320 g de arroz para cuatro raciones), cuécelo y reparte el cocido en cuatro tápers iguales.
 3. **Con legumbre de bote** no hace falta convertir: viene cocida. Si quieres cambiar legumbre seca por cocida, lo tienes calculado en el [buscador de equivalencias](/herramientas/equivalencias-alimentos/).
 

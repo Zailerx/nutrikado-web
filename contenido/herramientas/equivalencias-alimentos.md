@@ -55,7 +55,7 @@ De la base de alimentos de NutriKado, la misma que usa la app para calcular las 
 
 ### ¿Tengo que pesar todo?
 
-Al principio ayuda a coger el ojo: pesar unas cuantas veces el arroz o la pasta te enseña cómo es tu ración. Después puedes usar medidas caseras (un puño, un vaso, una cucharada). En la [app de NutriKado](/) las cantidades ya vienen calculadas en cada receta.
+Al principio ayuda a coger el ojo: pesar unas cuantas veces el arroz o la pasta te enseña cómo es tu ración. Después puedes usar medidas caseras: en [medidas caseras en gramos](/guias/medidas-caseras-en-gramos/) tienes cuánto pesa una cucharada, un vaso o una rebanada. En la [app de NutriKado](/) las cantidades ya vienen calculadas en cada receta.
 
 ### ¿Sirve para hacer una dieta?
 
