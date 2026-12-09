@@ -15,7 +15,7 @@ fuentes:
 
 No hace falta planificar las 28 comidas de la semana. Empieza por lo que más te cuesta:
 
-- **Si comes fuera entre semana,** planifica solo cenas y el fin de semana.
+- **Si comes fuera entre semana,** planifica solo cenas y el fin de semana. Tienes ideas en [cenas saludables fáciles y rápidas](/guias/cenas-saludables-faciles-y-rapidas/).
 - **Si llevas táper,** planifica comidas y cocina doble para que una parte sea la cena o el táper del día siguiente.
 - **Desayunos y snacks:** elige dos o tres opciones que te gusten y ve rotándolas. No necesitan más.
 
