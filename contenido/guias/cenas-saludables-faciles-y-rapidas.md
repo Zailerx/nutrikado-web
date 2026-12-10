@@ -37,7 +37,7 @@ Saltea ajo, calabacín y espárragos troceados con una cucharada de aceite (10 g
 
 ### 3. Ensalada de garbanzos y atún, sin cocinar (5 minutos · unas 370 kcal)
 
-Lava y escurre 200 g de garbanzos de bote (más o menos medio bote grande) y mézclalos con una lata pequeña de atún al natural (60 g escurrido), 40 g de maíz, tomate, pimiento y cebolla picados. Aliña con una cucharada de aceite (10 g) y vinagre. Aguanta bien en la nevera para el día siguiente.
+Lava y escurre 200 g de garbanzos de bote (más o menos medio bote grande) y mézclalos con una lata pequeña de atún al natural (60 g escurrido), 40 g de maíz, tomate, pimiento y cebolla picados. Aliña con una cucharada de aceite (10 g) y vinagre. Aguanta bien en la nevera para el día siguiente. Si la prefieres con pollo, tienes la receta de [ensalada de garbanzos con pollo](/recetas/ensalada-garbanzos-pollo/) con sus cantidades.
 
 ### 4. Lentejas salteadas con verduras y huevo (10 minutos · unas 410 kcal)
 
