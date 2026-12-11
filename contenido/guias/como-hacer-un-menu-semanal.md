@@ -86,6 +86,8 @@ Para que veas cómo queda, este sería un ejemplo de comidas con la plantilla de
 - **Domingo:** arroz con pollo y verduras · crema de calabaza con queso fresco.
 - **Desayunos para rotar:** [tostada de aguacate y huevo poché](/recetas/tostada-aguacate-huevo-poche/), yogur natural con fruta y avena, o tostada de pan integral con tomate y queso fresco.
 
+Si tu objetivo es perder peso y quieres el menú ya hecho, con los gramos de cada plato y la lista de la compra, tienes un [menú semanal para adelgazar](/guias/menu-semanal-para-adelgazar/) de lunes a domingo.
+
 ## Errores que hacen que el menú no dure
 
 - **Planificar recetas nuevas cada día.** Mejor dos recetas nuevas por semana y el resto, platos que ya dominas.
