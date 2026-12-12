@@ -23,7 +23,7 @@ Según las tablas de raciones de la Universidad Complutense de Madrid, para pasa
 | Pasta | 80 g | 160 g |
 | Lentejas, garbanzos o alubias | 60 g | 150 g |
 
-Las calorías no cambian al cocer: el alimento gana agua, no energía. Por eso 80 g de arroz en crudo y los 200 g que salen al cocerlo tienen las mismas calorías. Lo que cambia son las calorías **por cada 100 g**, que bajan en el cocido.
+Las calorías no cambian al cocer: el alimento gana agua, no energía. Por eso 80 g de arroz en crudo y los 200 g que salen al cocerlo tienen las mismas calorías. Lo que cambia son las calorías **por cada 100 g**, que bajan en el cocido. Si lo tuyo es la pasta, tienes las tablas detalladas y cuánta poner por persona en [pasta cruda y cocida](/guias/pasta-cruda-y-cocida/).
 
 ## ¿Peso en crudo o en cocido?
 

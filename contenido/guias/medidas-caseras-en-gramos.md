@@ -72,7 +72,7 @@ La miel pesa bastante más que el azúcar en la misma cuchara porque es más den
 | Sal | 1 cucharada de café rasa | 2 g |
 | Sal | 1 pellizco | 2 g |
 
-Un truco con el arroz: si tu ración es de 70-80 g en crudo, son unas dos cucharadas soperas colmadas y media. Para saber cuánto pesa después de cocido, usa el [conversor de crudo a cocido](/herramientas/crudo-a-cocido/).
+Un truco con el arroz: si tu ración es de 70-80 g en crudo, son unas dos cucharadas soperas colmadas y media. Para saber cuánto pesa después de cocido, usa el [conversor de crudo a cocido](/herramientas/crudo-a-cocido/). Con la pasta pasa algo parecido: lo tienes en la tabla de [pasta cruda y cocida](/guias/pasta-cruda-y-cocida/).
 
 {{cta equivalencias}}
 
