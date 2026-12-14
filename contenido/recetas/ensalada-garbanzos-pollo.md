@@ -53,4 +53,4 @@ Guárdala en la nevera, en un recipiente cerrado, como mucho dos horas después 
 
 Porque junta en un solo plato una legumbre y una proteína magra, y sale una comida completa que sacia. La AESAN recomienda tomar **al menos 4 raciones de legumbres a la semana** y que la carne no pase de 3 raciones, mejor de aves como el pollo. Esta ensalada cuenta como una ración de legumbre, y si cambias el pollo por atún o huevo duro (abajo tienes las cantidades equivalentes), te sirve también para los días de pescado o de huevo.
 
-Si estás montando tu menú de la semana, en [cómo hacer un menú semanal saludable](/guias/como-hacer-un-menu-semanal/) tienes una plantilla para repartir legumbres, pescado y carne, y en [10 cenas saludables fáciles y rápidas](/guias/cenas-saludables-faciles-y-rapidas/) más ideas sin complicarte.
+Si estás montando tu menú de la semana, en [cómo hacer un menú semanal saludable](/guias/como-hacer-un-menu-semanal/) tienes una plantilla para repartir legumbres, pescado y carne, y en [12 cenas saludables fáciles y rápidas](/guias/cenas-saludables-faciles-y-rapidas/) más ideas sin complicarte.

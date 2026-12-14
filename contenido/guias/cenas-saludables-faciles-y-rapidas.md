@@ -1,9 +1,10 @@
 ---
-titulo: 10 cenas saludables fáciles y rápidas (con cantidades)
-seo_titulo: 10 cenas saludables fáciles y rápidas, con cantidades
-descripcion: 10 cenas saludables fáciles y rápidas en 5-20 minutos: qué llevan, cantidades para una persona, calorías orientativas y la despensa para tenerlas.
-entradilla: Una cena saludable, fácil y rápida se arma con tres cosas: verdura, una proteína (huevo, pescado, legumbre o pollo) y un poco de pan, patata o cereal. Aquí tienes 10 ideas que se hacen en 5-20 minutos, con las cantidades para una persona, las calorías orientativas y la lista de lo que conviene tener en casa.
+titulo: 12 cenas saludables fáciles y rápidas (con cantidades)
+seo_titulo: 12 cenas saludables fáciles y rápidas, con cantidades
+descripcion: 12 cenas saludables fáciles y rápidas (5-20 min) con cantidades para una persona, calorías orientativas, ideas baratas y la despensa para tenerlas.
+entradilla: Para una cena saludable y fácil junta tres cosas en el plato: verdura, una proteína (huevo, pescado, legumbre o pollo) y un poco de pan, patata o cereal. Aquí tienes 12 ejemplos que se hacen en 5-20 minutos, con las cantidades para una persona, las calorías orientativas, cuáles salen más baratas y la lista de lo que conviene tener en casa.
 fecha: 2026-12-09
+actualizado: 2026-12-14
 categoria: Ideas
 imagen: kado-cocinando
 relacionadas: recetas/pollo-al-curry-con-arroz, guias/como-hacer-un-menu-semanal, herramientas/equivalencias-alimentos
@@ -14,7 +15,7 @@ fuentes:
 ---
 Las cantidades de cada idea son para **una ración de adulto** y las calorías están calculadas con la base de alimentos de NutriKado **sin contar la verdura**, que aporta muy poco. Son orientativas: si tienes más hambre o tu plan te pide más, sube el pan, la patata o el cereal; si te pide menos, bájalos un poco. Una cena no tiene por qué ser mínima para ser saludable.
 
-## La fórmula que hay detrás de todas
+## Qué cenar para que sea saludable: la fórmula
 
 El Plato para Comer Saludable de la Universidad de Harvard propone llenar **la mitad del plato con verduras** (y fruta), **un cuarto con proteína** y **un cuarto con cereales integrales**, cocinar con aceites vegetales como el de oliva y beber agua. Para la cena del día a día queda así:
 
@@ -23,9 +24,9 @@ El Plato para Comer Saludable de la Universidad de Harvard propone llenar **la m
 - **Un cuarto de hidrato:** pan integral, patata, arroz, quinoa, pasta o una tortilla de trigo.
 - **Un poco de aceite de oliva:** una cucharada sopera rasa son unos 10 g (lo tienes en [medidas caseras en gramos](/guias/medidas-caseras-en-gramos/)).
 
-Con eso puedes improvisar con lo que tengas en la nevera.
+Con eso puedes improvisar con lo que tengas en la nevera. No hay alimentos «prohibidos» por la noche: lo que cuenta es el conjunto del plato y del día.
 
-## 10 cenas saludables fáciles y rápidas
+## 12 cenas saludables fáciles y rápidas
 
 ### 1. Tortilla de espinacas y queso fresco con tostada (10 minutos · unas 370 kcal)
 
@@ -69,6 +70,14 @@ Cuece calabacín, puerro y 150 g de patata en agua o caldo unos 15 minutos, trit
 
 Hidrata o cuece 60 g de tallarines de arroz según el paquete. Saltea a fuego fuerte 130 g de pechuga de pollo en tiras con una cucharada de aceite, añade verduras para wok (frescas o congeladas) y un chorrito de salsa de soja, y mezcla con los tallarines. Para una versión vegetariana, cambia el pollo por tofu firme.
 
+### 11. Huevos al plato con tomate y pimiento (15 minutos · unas 350 kcal)
+
+En una sartén con una cucharada de aceite (10 g), pocha media cebolla y medio pimiento en tiras 5 minutos, añade unos 200 g de tomate triturado de bote, sal y comino o pimentón, y deja que espese 5 minutos más. Haz dos huecos, casca 2 huevos, tapa y cocina a fuego suave 4-5 minutos, hasta que la clara cuaje. Moja con 50 g de pan integral. Es vegetariana y sale con lo que suele haber en la despensa.
+
+### 12. Tostas de caballa con tomate, sin cocinar (5 minutos · unas 360 kcal)
+
+Tuesta 70 g de pan integral, úntalo con tomate rallado y pon encima una lata de caballa en aceite escurrida (unos 80 g). Acompaña con una ensalada de rúcula o lechuga aliñada con una cucharadita de aceite (5 g) y vinagre. La caballa y las sardinas en lata son pescado azul, baratas y no necesitan cocinarse; puedes alternarlas sin cambiar nada más.
+
 ## Dos recetas completas para cenar
 
 Si tienes un poco más de tiempo o quieres la receta paso a paso, estas dos funcionan muy bien como cena. El pollo al curry, además, se puede hacer doble para el táper del día siguiente.
@@ -77,9 +86,21 @@ Si tienes un poco más de tiempo o quieres la receta paso a paso, estas dos func
 
 {{receta tostada-aguacate-huevo-poche}}
 
+## Cenas saludables, fáciles y baratas
+
+Las ideas más económicas de la lista son las que se apoyan en **huevos, legumbres de bote, latas de pescado y congelados**: la ensalada de garbanzos y atún (3), las lentejas salteadas con huevo (4), los huevos al plato (11) y las tostas de caballa (12). Tres trucos para que la cena salga barata sin dejar de ser completa:
+
+- **Compra la verdura congelada o de temporada.** Espinacas, judías verdes o verduras para wok congeladas tienen poco desperdicio y se usan en minutos.
+- **Tira de legumbre y huevo** varias noches por semana: son las proteínas que menos encarecen la cesta y cubren buena parte de las raciones recomendadas.
+- **Aprovecha las sobras de la comida.** Medio táper de arroz, pollo o verdura se convierte en un salteado, un wrap o un revuelto en 10 minutos.
+
+## ¿Y si quiero cenas saludables para bajar de peso?
+
+No hace falta una cena especial ni saltársela. Lo que influye es lo que comes **en el conjunto del día y de la semana**, así que estas mismas ideas te sirven: mantén la verdura y la proteína y ajusta la cantidad de pan, patata o cereal a lo que necesites. Para tener una cifra de partida usa la [calculadora de calorías](/herramientas/calculadora-calorias/), y si quieres la semana entera planificada, tienes un [menú semanal para adelgazar](/guias/menu-semanal-para-adelgazar/) con comidas, cenas y lista de la compra. Si tienes alguna enfermedad o necesidades especiales, consulta antes con un profesional sanitario.
+
 ## Cómo repartirlas en la semana
 
-Las diez ideas cubren los grupos que la AESAN recomienda alternar a lo largo de la semana: **al menos 4 raciones de legumbres y 3 de pescado**, **hasta 4 huevos** y **como mucho 3 raciones de carne**, mejor de ave. Un ejemplo de cinco cenas entre semana:
+Las ideas cubren los grupos que la AESAN recomienda alternar a lo largo de la semana: **al menos 4 raciones de legumbres y 3 de pescado**, **hasta 4 huevos** y **como mucho 3 raciones de carne**, mejor de ave. Un ejemplo de cenas para toda la semana:
 
 | Día | Cena | Proteína |
 |---|---|---|
@@ -88,6 +109,8 @@ Las diez ideas cubren los grupos que la AESAN recomienda alternar a lo largo de 
 | Miércoles | Merluza en papillote con patata | Pescado |
 | Jueves | Lentejas salteadas con huevo | Legumbre + huevo |
 | Viernes | Pizza de tortilla con pollo | Carne de ave |
+| Sábado | Tostas de caballa con tomate | Pescado |
+| Domingo | Wok de pollo y verduras con tallarines | Carne de ave |
 
 Cuenta también lo que comes a mediodía: si ya has comido legumbres, por la noche puede tocar pescado o huevo. Si quieres organizar la semana entera, sigue los pasos de [cómo hacer un menú semanal](/guias/como-hacer-un-menu-semanal/).
 
@@ -95,7 +118,7 @@ Cuenta también lo que comes a mediodía: si ya has comido legumbres, por la noc
 
 Con esto en casa puedes hacer casi todas las ideas de arriba sin pasar por el súper a última hora:
 
-- **Despensa:** garbanzos y lentejas de bote, atún al natural, maíz, tomate frito, quinoa o arroz, tallarines de arroz, tortillas de trigo, aceite de oliva, especias (pimentón, comino, curry).
+- **Despensa:** garbanzos y lentejas de bote, atún al natural, caballa o sardinas en lata, tomate triturado, maíz, tomate frito, quinoa o arroz, tallarines de arroz, tortillas de trigo, aceite de oliva, especias (pimentón, comino, curry).
 - **Nevera:** huevos, queso fresco, queso de untar light, mozzarella, pechuga de pollo, limones, verduras que aguanten (calabacín, pimiento, zanahoria, cebolla) y bolsas de ensalada.
 - **Congelador:** gambas peladas, merluza o pescado blanco, salmón en porciones, verduras para wok, espinacas.
 - **Panadería:** pan integral (si lo congelas en rebanadas, sacas solo lo que vas a comer).
@@ -111,6 +134,7 @@ Con esto en casa puedes hacer casi todas las ideas de arriba sin pasar por el s�
 
 :::preguntas
 ¿Qué puedo cenar saludable y rápido si no tengo nada preparado? = Una tortilla de dos huevos con verdura y pan integral, una ensalada de legumbres de bote con atún o un wrap de atún y queso de untar. Las tres se hacen en 5-10 minutos con cosas de despensa.
+¿Qué alimentos son sanos para cenar? = Los mismos que a mediodía: verduras y hortalizas, huevos, pescado (también en lata), legumbres, pollo o tofu, pan integral, patata o cereales, y aceite de oliva para cocinar y aliñar. Combinados como en el plato de arriba, cualquier noche sirve.
 ¿Es malo cenar hidratos por la noche? = No. Lo que importa es lo que comes en el conjunto del día. Un poco de pan, patata o arroz en la cena es parte de un plato equilibrado.
-¿Cuántas calorías debería tener una cena? = Depende de lo que necesites al día y de cómo repartas tus comidas. Las ideas de esta página rondan las 370-480 kcal más la verdura; con la calculadora de calorías puedes ver tu cifra orientativa.
+¿Cuántas calorías debería tener una cena? = Depende de lo que necesites al día y de cómo repartas tus comidas. Las ideas de esta página rondan las 350-480 kcal más la verdura; con la calculadora de calorías puedes ver tu cifra orientativa.
 :::
