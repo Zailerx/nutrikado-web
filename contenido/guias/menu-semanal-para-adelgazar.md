@@ -73,7 +73,7 @@ Cada día lleva desayuno, comida con **fruta de postre**, merienda y cena con **
 
 ## Desayunos y meriendas para rotar
 
-Elige un desayuno y una merienda cada día. En el menú se han alternado en orden (1, 2, 3, 1…), pero puedes repetir el que más te guste: la diferencia de calorías entre ellos es pequeña.
+Elige un desayuno y una merienda cada día. En el menú se han alternado en orden (1, 2, 3, 1…), pero puedes repetir el que más te guste: la diferencia de calorías entre ellos es pequeña. Si sueles desayunar en la oficina, tienes más opciones en [desayunos para llevar al trabajo](/guias/desayunos-saludables-para-llevar-al-trabajo/).
 
 | Desayuno | Qué lleva | kcal aprox. |
 |---|---|---|

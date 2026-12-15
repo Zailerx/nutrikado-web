@@ -84,7 +84,7 @@ Para que veas cómo queda, este sería un ejemplo de comidas con la plantilla de
 - **Viernes:** alubias con verduras · revuelto de setas con pan integral.
 - **Sábado:** comida libre · sardinas o dorada al horno con ensalada.
 - **Domingo:** arroz con pollo y verduras · crema de calabaza con queso fresco.
-- **Desayunos para rotar:** [tostada de aguacate y huevo poché](/recetas/tostada-aguacate-huevo-poche/), yogur natural con fruta y avena, o tostada de pan integral con tomate y queso fresco.
+- **Desayunos para rotar:** [tostada de aguacate y huevo poché](/recetas/tostada-aguacate-huevo-poche/), yogur natural con fruta y avena, o tostada de pan integral con tomate y queso fresco. Si desayunas fuera de casa, aquí tienes 10 [desayunos saludables para llevar al trabajo](/guias/desayunos-saludables-para-llevar-al-trabajo/).
 
 Si tu objetivo es perder peso y quieres el menú ya hecho, con los gramos de cada plato y la lista de la compra, tienes un [menú semanal para adelgazar](/guias/menu-semanal-para-adelgazar/) de lunes a domingo.
 
