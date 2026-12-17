@@ -41,7 +41,7 @@ fuentes:
 
 - **Aliño aparte si es para el táper.** Lleva el aliño en un bote pequeño y échalo al comer: las verduras quedan más crujientes. Si lo mezclas antes, los garbanzos absorben parte del sabor, y eso también está bueno.
 - **Más verdura, sin miedo.** Pepino, zanahoria rallada, rúcula o pimiento asado de bote le van muy bien y apenas cambian las calorías. Es la forma más fácil de que la ensalada llene más.
-- **Versión caliente.** Si en invierno no te apetece fría, saltea el pimiento y la cebolleta 5 minutos en la sartén con el aceite, añade los garbanzos, el pollo y el pimentón y caliéntalo todo 2-3 minutos más. Mismos ingredientes, mismas cantidades.
+- **Versión caliente.** Si en invierno no te apetece fría, saltea el pimiento y la cebolleta 5 minutos en la sartén con el aceite, añade los garbanzos, el pollo y el pimentón y caliéntalo todo 2-3 minutos más. Mismos ingredientes, mismas cantidades. Y si buscas un plato de cuchara, prueba los [garbanzos con pollo y verduras](/recetas/garbanzos-con-pollo-y-verduras/).
 - **Si cueces los garbanzos en casa,** pesa 220 g ya cocidos. Para saber cuántos gramos en seco necesitas, usa el conversor [de crudo a cocido](/herramientas/crudo-a-cocido/).
 - **La cucharada de aceite, medida.** Echar el aceite «a chorro» puede duplicar las calorías del aliño sin que te des cuenta. Una cucharada sopera rasa son unos 10 g; tienes más medidas en [medidas caseras en gramos](/guias/medidas-caseras-en-gramos/).
 

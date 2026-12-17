@@ -125,7 +125,7 @@ Con esto en casa puedes hacer casi todas las ideas de arriba sin pasar por el s�
 
 ## Trucos para cenar bien sin cocinar cada noche
 
-1. **Cocina doble una vez.** Crema de verduras, legumbres o pollo a la plancha te sirven para dos o tres cenas. Guárdalos en la nevera en recipientes bajos en menos de dos horas después de cocinar y tómalos en los 3-4 días siguientes.
+1. **Cocina doble una vez.** Crema de verduras, legumbres o pollo a la plancha te sirven para dos o tres cenas. Los [garbanzos con pollo y verduras](/recetas/garbanzos-con-pollo-y-verduras/), por ejemplo, están en 25 minutos y tienen las cantidades para cuatro. Guárdalos en la nevera en recipientes bajos en menos de dos horas después de cocinar y tómalos en los 3-4 días siguientes.
 2. **Ten la verdura lista.** Congelada, de bote o ya lavada en bolsa te ahorra el paso más lento.
 3. **Si te falta un ingrediente, cámbialo por otro equivalente.** Por ejemplo, gambas por pollo o quinoa por arroz. Para que la cantidad cuadre, usa el [buscador de equivalencias de alimentos](/herramientas/equivalencias-alimentos/).
 4. **Ajusta la ración a ti.** Si no sabes cuánto necesitas comer al día, la [calculadora de calorías](/herramientas/calculadora-calorias/) te da una cifra orientativa para empezar.
