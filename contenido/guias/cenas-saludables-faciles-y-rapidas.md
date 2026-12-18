@@ -94,6 +94,8 @@ Las ideas más económicas de la lista son las que se apoyan en **huevos, legumb
 - **Tira de legumbre y huevo** varias noches por semana: son las proteínas que menos encarecen la cesta y cubren buena parte de las raciones recomendadas.
 - **Aprovecha las sobras de la comida.** Medio táper de arroz, pollo o verdura se convierte en un salteado, un wrap o un revuelto en 10 minutos.
 
+Si quieres organizar así toda la semana, tienes un [menú semanal saludable y económico](/guias/menu-semanal-saludable-economico/) con su lista de la compra.
+
 ## ¿Y si quiero cenas saludables para bajar de peso?
 
 No hace falta una cena especial ni saltársela. Lo que influye es lo que comes **en el conjunto del día y de la semana**, así que estas mismas ideas te sirven: mantén la verdura y la proteína y ajusta la cantidad de pan, patata o cereal a lo que necesites. Para tener una cifra de partida usa la [calculadora de calorías](/herramientas/calculadora-calorias/), y si quieres la semana entera planificada, tienes un [menú semanal para adelgazar](/guias/menu-semanal-para-adelgazar/) con comidas, cenas y lista de la compra. Si tienes alguna enfermedad o necesidades especiales, consulta antes con un profesional sanitario.
