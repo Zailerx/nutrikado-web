@@ -101,7 +101,7 @@ Son menos de diez minutos cada noche. El plan alterna lácteos, legumbre, huevo 
 - **Congelados:** 100 g de frutos rojos.
 - **Despensa y refrigerados:** 60 g de copos de avena, 15 g de nueces, 50 g de hummus, 1 lata pequeña de caballa, 1 bote pequeño de pimientos asados, aceite de oliva y canela.
 
-Si también quieres organizar comidas y cenas, sigue los pasos de [cómo hacer un menú semanal](/guias/como-hacer-un-menu-semanal/).
+Si también quieres organizar comidas y cenas, sigue los pasos de [cómo hacer un menú semanal](/guias/como-hacer-un-menu-semanal/). Y para la comida, aquí tienes [10 ideas de tupper saludable para el trabajo](/guias/tupper-saludable-para-el-trabajo/).
 
 ## Cómo montar tu propio desayuno para llevar
 
