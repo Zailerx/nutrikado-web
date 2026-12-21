@@ -44,7 +44,7 @@ Cuando pone «10 g de aceite» es una cucharada sopera rasa; 5 g, la mitad.
 
 ### Martes
 - **Comida, macarrones con atún:** 80 g de pasta (en crudo), unos 100 g de atún al natural escurrido (2 latas pequeñas), tomate triturado, cebolla y 15 g de aceite. *Cómo se hace:* sofríe la cebolla, añade el tomate y deja 10 minutos. Mezcla con la pasta cocida y el atún desmigado.
-- **Cena, tortilla de patata:** 2 huevos, 200 g de patata, cebolla, 10 g de aceite, ensalada y 50 g de pan. *Cómo se hace:* en lugar de freír, haz la patata en láminas en el microondas, tapada, 6-8 minutos; mézclala con los huevos batidos y cuaja la tortilla con el aceite por los dos lados.
+- **Cena, tortilla de patata:** 2 huevos, 200 g de patata, cebolla, 10 g de aceite, ensalada y 50 g de pan. *Cómo se hace:* en lugar de freír, haz la patata en láminas en el microondas, tapada, 6-8 minutos; mézclala con los huevos batidos y cuaja la tortilla con el aceite por los dos lados. Tienes el paso a paso en la receta de [tortilla de patatas ligera al microondas](/recetas/tortilla-de-patatas-ligera-al-microondas/).
 
 ### Miércoles
 - **Comida:** las lentejas del lunes, con 50 g de pan.

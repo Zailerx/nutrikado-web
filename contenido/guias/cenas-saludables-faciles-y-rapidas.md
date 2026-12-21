@@ -30,7 +30,7 @@ Con eso puedes improvisar con lo que tengas en la nevera. No hay alimentos «pro
 
 ### 1. Tortilla de espinacas y queso fresco con tostada (10 minutos · unas 370 kcal)
 
-Bate 2 huevos y cuaja la tortilla en una sartén con una cucharadita de aceite (5 g), con un puñado de espinacas o champiñones salteados y 50 g de queso fresco desmenuzado. Acompáñala con 60 g de pan integral tostado con tomate.
+Bate 2 huevos y cuaja la tortilla en una sartén con una cucharadita de aceite (5 g), con un puñado de espinacas o champiñones salteados y 50 g de queso fresco desmenuzado. Acompáñala con 60 g de pan integral tostado con tomate. Si te apetece la clásica de patata, puedes hacerla sin freír con esta [tortilla de patatas al microondas](/recetas/tortilla-de-patatas-ligera-al-microondas/), en 25 minutos.
 
 ### 2. Revuelto de gambas y verduras (15 minutos · unas 370 kcal)
 
