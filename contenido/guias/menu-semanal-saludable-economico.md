@@ -1,20 +1,22 @@
 ---
 titulo: Menú semanal saludable y económico: 7 días con lista de la compra
-seo_titulo: Menú semanal saludable y económico, con lista de la compra
-descripcion: Menú semanal saludable y barato para una persona: 7 días con legumbres, huevos, pollo y pescado en lata o congelado, cantidades y lista de la compra.
-entradilla: Un menú semanal saludable y económico se apoya en lo que menos cuesta y más alimenta: legumbres secas, huevos, pollo, pescado congelado o en lata, patata, arroz, pasta y fruta y verdura de temporada. Aquí tienes los 7 días con desayuno, comida, merienda y cena, las cantidades para una persona, cómo cocinar una vez para dos días y la lista de la compra por secciones del súper.
+seo_titulo: Menú semanal saludable y económico: 7 días con lista de la compra
+descripcion: Menú semanal saludable y equilibrado para gastar poco: 7 días con cantidades, lista de la compra para 1, 2 o 4 personas y el reparto que pide la AESAN.
+entradilla: Un menú semanal saludable reparte en 7 días al menos 4 platos de legumbres y 3 de pescado, hasta 4 huevos, como mucho 3 de carne y fruta y verdura a diario, como recomienda la AESAN. Este lo cumple y además es económico, porque se apoya en legumbres secas, huevos, pollo, pescado congelado o en lata y producto de temporada. Tienes los 7 días con desayuno, comida, merienda y cena, las cantidades para una persona, cómo cocinar una vez para dos días y la lista de la compra por secciones, también para 2 o 4 adultos.
 fecha: 2026-12-18
+actualizado: 2026-12-22
 categoria: Menús
 imagen: kado-compra
 relacionadas: guias/menu-semanal-para-adelgazar, guias/como-hacer-un-menu-semanal, herramientas/calculadora-calorias
 fuentes:
   - AESAN (vía La Moncloa). Recomendaciones dietéticas saludables y sostenibles para la población española | https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/consumo/Paginas/2022/90922-garzon-recomendaciones-aesan.aspx
+  - AESAN. Informe del Comité Científico sobre recomendaciones dietéticas sostenibles y de actividad física para la población española (2022) | https://riojasalud.es/files/content/ciudadanos/escuela-salud/cuida-tu-salud/alimentacion/profesionales/2022_AESAN_INFORME_recomend_dieteticas_sostenibles_AF.pdf
   - OCU. Comer sano no es caro | https://www.ocu.org/alimentacion/alimentos/informe/comer-sano-no-es-caro
   - Salut Pública de Catalunya (Generalitat). Comer sano con menos dinero: 10 consejos | https://salutpublica.gencat.cat/web/.content/minisite/aspcat/promocio_salut/alimentacio_saludable/comerSanoConMenosDinero_11_2014.pdf
 ---
 Las cantidades son para **una ración de adulto**. Las calorías están calculadas con la base de alimentos de NutriKado **sin contar la verdura**, que aporta muy poco, y son orientativas: cada persona necesita una cantidad distinta. [Más abajo](#ajustar) te contamos cómo adaptarlas.
 
-## El menú de 7 días, de lunes a domingo
+## Menú semanal saludable de 7 días, de lunes a domingo
 
 | Día | Desayuno | Comida | Merienda | Cena | kcal (aprox.) |
 |---|---|---|---|---|---|
@@ -28,9 +30,24 @@ Las cantidades son para **una ración de adulto**. Las calorías están calculad
 
 **Postres de cada día, ya incluidos en las calorías:** una pieza de fruta de temporada después de la comida y un yogur natural después de la cena.
 
+## Por qué es un menú saludable y equilibrado
+
+Esta tabla compara lo que lleva la semana con las recomendaciones de la Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) para adultos. Te sirve también para revisar cualquier menú que montes tú:
+
+| Grupo | Lo que recomienda la AESAN | En este menú |
+|---|---|---|
+| Legumbres | Al menos 4 raciones a la semana | 5 (lentejas, garbanzos y alubias) |
+| Pescado | Al menos 3 raciones a la semana, sobre todo azul | 4 (merluza, atún, sardinas y caballa; 3 de ellos, azules) |
+| Huevos | Hasta 4 a la semana | 4 (tortilla y revuelto) |
+| Carne | Como mucho 3 raciones a la semana, mejor de ave | 3, de pollo |
+| Fruta | 2-3 raciones al día | 3 piezas al día |
+| Hortalizas | Al menos 3 raciones al día | Verdura en comidas y cenas, y tomate en las tostadas: sé generoso con ella para llegar |
+| Frutos secos | 3 o más raciones a la semana, sin sal ni azúcar añadidos | 5 puñados pequeños de cacahuetes sin sal |
+| Aceite | De oliva, en las comidas principales | Aceite de oliva virgen extra en todos los platos |
+
 Por qué sale barato sin dejar de ser saludable:
 
-- **La proteína viene de lo más económico:** 5 platos de legumbre, 4 de pescado (3 de ellos azul, en lata), 4 huevos y 3 de pollo. Cumple lo que recomienda la Agencia Española de Seguridad Alimentaria y Nutrición (AESAN): al menos 4 raciones de legumbres y 3 de pescado a la semana, sobre todo azul, hasta 4 huevos y como mucho 3 de carne, mejor de ave. Salut Pública de Catalunya incluye legumbres, huevos, caballa, sardinas, pollo y verdura congelada entre los alimentos baratos y nutritivos.
+- **La proteína viene de lo más económico:** legumbres, huevos, pollo y pescado en lata o congelado. Salut Pública de Catalunya incluye legumbres, huevos, caballa, sardinas, pollo y verdura congelada entre los alimentos baratos y nutritivos.
 - **Se cocina una vez para dos días:** lentejas el lunes y el miércoles, garbanzos el viernes y el sábado, y el pollo del miércoles también va al arroz del jueves.
 - **Congelados y conservas sin complejos:** según la OCU, el pescado y la verdura congelados cuestan bastante menos que los frescos y no tienen grandes diferencias nutricionales.
 
@@ -114,6 +131,33 @@ Las cantidades son en crudo y por persona. Mira antes lo que tienes en casa y t�
 **Panadería**
 - Pan, mejor integral: unos 900 g en toda la semana. Congélalo en rebanadas y saca cada día lo que vayas a usar.
 
+### Si sois 2 o 4 adultos {#lista-2-4}
+
+Multiplica las cantidades de la lista. Estos son los productos principales ya calculados:
+
+| Producto | 1 persona | 2 personas | 4 personas |
+|---|---|---|---|
+| Fruta de temporada | 21 piezas | 42 piezas | 84 piezas |
+| Patatas | 1,6 kg | 3,2 kg | 6,4 kg |
+| Lentejas secas | 160 g | 320 g | 640 g |
+| Garbanzos secos | 160 g | 320 g | 640 g |
+| Alubias blancas cocidas | 1 bote | 2 botes | 4 botes |
+| Arroz / pasta | 80 g / 80 g | 160 g / 160 g | 320 g / 320 g |
+| Copos de avena | 140 g | 280 g | 560 g |
+| Contramuslos de pollo deshuesados | 360 g | 720 g | 1,44 kg |
+| Merluza congelada | 150 g | 300 g | 600 g |
+| Latas de atún al natural (pequeñas) | 2 | 4 | 8 |
+| Latas de sardinas / caballa | 1 / 1 | 2 / 2 | 4 / 4 |
+| Huevos | 4 | 8 | 16 |
+| Leche semidesnatada | 1,1 l | 2,2 l | 4,4 l |
+| Yogures naturales | 13 | 26 | 52 |
+| Queso fresco | 120 g | 240 g | 480 g |
+| Cacahuetes sin sal | 90 g | 180 g | 360 g |
+| Aceite de oliva virgen extra | 200 ml | 400 ml | 800 ml |
+| Pan | 900 g | 1,8 kg | 3,6 kg |
+
+Son raciones de adulto: si en casa hay niños, adolescentes o personas mayores, sus cantidades son distintas, y lo mejor es que las consultes con su pediatra o su médico. Comprar para varios suele salir más barato por persona, porque puedes elegir los formatos grandes: sacos de patatas, bandejas familiares de pollo (congela por raciones lo que no uses en dos días) y legumbre a granel.
+
 No ponemos un precio cerrado porque cambia mucho según el súper, la ciudad y la semana. Para comparar, fíjate en el **precio por kilo** de la etiqueta, no en el del paquete.
 
 ## Cómo ajustar las cantidades a ti {#ajustar}
@@ -122,7 +166,7 @@ Cada día suma entre 1.700 y 1.830 kcal aproximadas sin contar la verdura. Para 
 
 - **Si necesitas más:** añade pan, patata, arroz, aceite o un puñado de cacahuetes. Son también lo más barato del menú.
 - **Si quieres perder peso:** el [menú semanal para adelgazar](/guias/menu-semanal-para-adelgazar/) tiene las cantidades ajustadas a unas 1.500 kcal. No bajes de 1.200 kcal al día sin el control de un profesional.
-- **Si sois varios en casa:** multiplica la lista por el número de adultos. Niños, embarazadas y personas mayores tienen necesidades distintas: pregunta a su pediatra o médico.
+- **Si sois varios en casa:** tienes la lista para 2 y 4 adultos [más arriba](#lista-2-4). Niños, embarazadas y personas mayores tienen necesidades distintas: pregunta a su pediatra o médico.
 
 ### Cambios para gastar aún menos o usar lo que tengas
 
@@ -137,7 +181,8 @@ Para cualquier otro cambio tienes el [buscador de equivalencias de alimentos](/h
 1. **Ve al súper con la lista cerrada,** como aconsejan la OCU y Salut Pública de Catalunya: evitas los «extras» que no pensabas comprar.
 2. **Compra fruta y verdura de temporada,** que según la OCU tiene la mejor relación calidad-precio, y cambia las del menú por las más baratas de la semana.
 3. **Prueba la marca blanca.** La OCU destaca en sus estudios su buena relación calidad-precio.
-4. **Ten un plan B barato para los días sin ganas de cocinar:** huevos, una lata de pescado y legumbre de bote. Tienes más ideas en [cenas saludables fáciles y rápidas](/guias/cenas-saludables-faciles-y-rapidas/).
+4. **Cocina una vez y llévatelo en táper:** todas las comidas del menú aguantan bien para el trabajo. Tienes más ideas en [tupper saludable para el trabajo](/guias/tupper-saludable-para-el-trabajo/).
+5. **Ten un plan B barato para los días sin ganas de cocinar:** huevos, una lata de pescado y legumbre de bote. Tienes más ideas en [cenas saludables fáciles y rápidas](/guias/cenas-saludables-faciles-y-rapidas/).
 
 Si quieres montar tus propios menús con lo que haya en oferta, en [cómo hacer un menú semanal saludable](/guias/como-hacer-un-menu-semanal/) tienes una plantilla para rellenar.
 
@@ -146,5 +191,6 @@ Si quieres montar tus propios menús con lo que haya en oferta, en [cómo hacer 
 :::preguntas
 ¿Es saludable comer conservas y congelados? = Sí. Según la OCU, el pescado y la verdura congelados no tienen grandes diferencias nutricionales con los frescos y cuestan bastante menos. De las latas de pescado, elige al natural o en aceite de oliva y escúrrelas.
 ¿Legumbre seca o de bote? = Las dos valen. La seca sale más barata por ración y la de bote te ahorra tiempo. Lava la de bote con agua antes de usarla.
+¿Sirven estas comidas para llevar al trabajo? = Sí. Las lentejas, los macarrones con atún, el arroz con pollo, los garbanzos y el pollo guisado se calientan bien en el microondas, y la ensalada de garbanzos se come fría. Guarda en la nevera lo que cocines para otro día en cuanto se temple. Tienes más ideas en nuestra guía de tupper saludable para el trabajo.
 ¿Puedo repetir el menú varias semanas? = Sí. Cambia la fruta, la verdura y el pescado según la temporada y las ofertas, y mantén el reparto de legumbre, pescado, huevos y carne.
 :::
