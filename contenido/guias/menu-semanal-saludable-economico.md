@@ -166,7 +166,7 @@ Cada día suma entre 1.700 y 1.830 kcal aproximadas sin contar la verdura. Para 
 
 - **Si necesitas más:** añade pan, patata, arroz, aceite o un puñado de cacahuetes. Son también lo más barato del menú.
 - **Si quieres perder peso:** el [menú semanal para adelgazar](/guias/menu-semanal-para-adelgazar/) tiene las cantidades ajustadas a unas 1.500 kcal. No bajes de 1.200 kcal al día sin el control de un profesional.
-- **Si sois varios en casa:** tienes la lista para 2 y 4 adultos [más arriba](#lista-2-4). Niños, embarazadas y personas mayores tienen necesidades distintas: pregunta a su pediatra o médico.
+- **Si sois varios en casa:** tienes la lista para 2 y 4 adultos [más arriba](#lista-2-4). Niños, embarazadas y personas mayores tienen necesidades distintas: pregunta a su pediatra o médico. Si buscas platos que gusten a toda la familia, mira el [menú semanal saludable familiar](/guias/menu-semanal-saludable-familiar/).
 
 ### Cambios para gastar aún menos o usar lo que tengas
 
