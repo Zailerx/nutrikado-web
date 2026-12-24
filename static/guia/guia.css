@@ -3,6 +3,9 @@
 .guia .top .wrap{justify-content:space-between;height:64px}
 .guia .top .btn{margin-left:auto}
 .guia main{width:min(100%,540px);margin:0 auto;background:#fff}
+.pdf{display:flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:8px 16px;background:var(--pulp);color:var(--ink);font-weight:700;font-size:16px;line-height:1.25;text-decoration:none}
+.pdf svg{width:20px;height:20px;flex:none}
+.pdf strong{text-decoration:underline;text-underline-offset:3px;font-weight:800}
 .pag{overflow:hidden}
 .pag>div{width:100%!important;height:auto!important}
 .pag [style*="height: 960px"]{height:auto!important}
