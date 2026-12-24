@@ -94,6 +94,10 @@ Enlaces internos con ruta absoluta: `/recetas/slug/`, `/guias/slug/`, `/herramie
 
 `nutrikado.com/ana` sirve la portada y `site.js` abre la tienda con la campaña `ana`. Solo pasa en la portada (`<body data-home>`). Las secciones (`recetas`, `guias`, `herramientas`, `sobre-nosotros`) están reservadas: no uses esos nombres para un influencer.
 
+## Guías que se envían por mensaje (`static/guia/`)
+
+`/guia/` (perder peso), `/guia/hambre/` y `/guia/cenas/`: las que se mandan a quien comenta en Instagram o TikTok (Manychat). No salen en el menú, ni en el mapa del sitio, ni en Google (`noindex`). Los botones de descarga van a `/?c=guia`, `/?c=guia-hambre` y `/?c=guia-cenas` para saber qué guía trae cada descarga. En una página que no sea la portada no pongas `?c=`: en el móvil abre la tienda en vez de la página.
+
 ## Publicar
 
 Push a `main` → la Action «Publicar en Firebase» sube `public/` (necesita el secreto `FIREBASE_SERVICE_ACCOUNT`) → la Action «IndexNow» avisa a los buscadores. **No uses `publicar-web.bat` del repo de la app**: subiría la web antigua.

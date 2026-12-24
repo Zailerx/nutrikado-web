@@ -1,0 +1,23 @@
+/* Guías que se envían por mensaje: /guia/, /guia/hambre/ y /guia/cenas/.
+   Las páginas son las del PDF; aquí se dejan crecer en alto para que en el móvil se lean a tamaño normal. */
+.guia .top .wrap{justify-content:space-between;height:64px}
+.guia .top .btn{margin-left:auto}
+.guia main{width:min(100%,540px);margin:0 auto;background:#fff}
+.pag{overflow:hidden}
+.pag>div{width:100%!important;height:auto!important}
+.pag [style*="height: 960px"]{height:auto!important}
+.pag [style*="flex: 1 1 0"]{flex:none!important}
+.pag img{height:auto!important;max-height:min(330px,76vw);width:100%!important}
+.pag [style*="1fr 1fr"] img{height:100%!important;max-height:none}
+.pag img[style*="absolute"]{position:static!important;max-height:none}
+#p1 h1{font-size:min(84px,14.6vw)!important}
+.pag h2{font-size:min(54px,11.4vw)!important}
+.fin{padding:36px 24px 44px;text-align:center;background:var(--bg)}
+.fin p{margin-top:16px;color:var(--ink-2)}
+@media (max-width:460px){
+  .pag h1+p,.pag h2+p{font-size:20px!important}
+}
+/* escenas con mesa: la imagen por delante de la franja, y la franja más baja */
+.pag img[style*="left: 0; top: 0"]{position:relative!important;z-index:1}
+.pag [style*="height: 130px"]{height:60px!important}
+.pag [style*="overflow: hidden; margin-top: 10px"]{padding-bottom:8px}
