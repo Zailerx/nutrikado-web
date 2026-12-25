@@ -76,7 +76,7 @@ La receta es la misma; solo cambia el principio. Según las tablas de raciones d
 - **La cocción:** cuécelos en agua con media cebolla, una zanahoria y una hoja de laurel hasta que estén tiernos. El tiempo cambia mucho según la variedad y la olla (en la exprés, sigue el que indique su fabricante), así que pruébalos en lugar de fiarte solo del reloj.
 - **El guiso:** mientras se cuecen, haz los pasos 2, 3 y 4 de la receta. Después añade los garbanzos escurridos y, en lugar de agua, un cucharón o dos del caldo de cocerlos, y sigue con los pasos 5 y 6.
 
-Para otras cantidades, el conversor [de crudo a cocido](/herramientas/crudo-a-cocido/) te dice cuántos gramos en seco necesitas para el peso cocido que buscas.
+Para otras cantidades, el conversor [de crudo a cocido](/herramientas/crudo-a-cocido/) te dice cuántos gramos en seco necesitas para el peso cocido que buscas. Y si quieres saber cuánto equivale un bote en garbanzos secos, lo tienes en [legumbres crudas y cocidas](/guias/legumbres-crudas-y-cocidas/).
 
 ## ¿Se pueden guardar y congelar?
 
