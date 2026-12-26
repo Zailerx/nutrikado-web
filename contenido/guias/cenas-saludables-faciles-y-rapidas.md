@@ -68,7 +68,7 @@ Cuece calabacín, puerro y 150 g de patata en agua o caldo unos 15 minutos, trit
 
 ### 10. Wok de pollo y verduras con tallarines de arroz (15 minutos · unas 440 kcal)
 
-Hidrata o cuece 60 g de tallarines de arroz según el paquete. Saltea a fuego fuerte 130 g de pechuga de pollo en tiras con una cucharada de aceite, añade verduras para wok (frescas o congeladas) y un chorrito de salsa de soja, y mezcla con los tallarines. Para una versión vegetariana, cambia el pollo por tofu firme.
+Hidrata o cuece 60 g de tallarines de arroz según el paquete. Saltea a fuego fuerte 130 g de pechuga de pollo en tiras con una cucharada de aceite, añade verduras para wok (frescas o congeladas) y un chorrito de salsa de soja, y mezcla con los tallarines. Para una versión vegetariana, cambia el pollo por tofu firme. Si el pollo es lo que más tienes en casa, aquí tienes más [recetas con pollo saludables y fáciles](/guias/recetas-con-pollo-saludables/) con sus cantidades.
 
 ### 11. Huevos al plato con tomate y pimiento (15 minutos · unas 350 kcal)
 

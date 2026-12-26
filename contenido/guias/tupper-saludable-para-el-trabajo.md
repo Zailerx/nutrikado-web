@@ -55,7 +55,7 @@ Un plato de cuchara completo con una sola sartén: pollo en dados, garbanzos de 
 
 ### 3. Pollo al curry con arroz (25 minutos · unas 530 kcal)
 
-150 g de pollo, 70 g de arroz (en crudo) y una salsa de curry ligera con leche y un poco de nata. Si quieres saber cuánto arroz cocido te sale, mira la [equivalencia de arroz crudo y cocido](/guias/arroz-crudo-y-cocido/).
+150 g de pollo, 70 g de arroz (en crudo) y una salsa de curry ligera con leche y un poco de nata. Si quieres saber cuánto arroz cocido te sale, mira la [equivalencia de arroz crudo y cocido](/guias/arroz-crudo-y-cocido/). Para variar, tienes más [recetas con pollo saludables](/guias/recetas-con-pollo-saludables/) que aguantan bien en el táper.
 
 {{receta pollo-al-curry-con-arroz}}
 
