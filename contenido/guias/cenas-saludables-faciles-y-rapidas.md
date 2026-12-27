@@ -6,7 +6,7 @@ entradilla: Para una cena saludable y fácil junta tres cosas en el plato: verdu
 fecha: 2026-12-09
 actualizado: 2026-12-14
 categoria: Ideas
-imagen: kado-cocinando
+imagen: kado-cocina
 relacionadas: recetas/pollo-al-curry-con-arroz, guias/como-hacer-un-menu-semanal, herramientas/equivalencias-alimentos
 fuentes:
   - Harvard T.H. Chan School of Public Health. El Plato para Comer Saludable | https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/translations/spanish/

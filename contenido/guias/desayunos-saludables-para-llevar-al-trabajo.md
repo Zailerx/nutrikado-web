@@ -5,7 +5,7 @@ descripcion: Desayunos saludables para llevar al trabajo con cantidades y calor�
 entradilla: Un buen desayuno para llevar al trabajo junta pan integral o avena, una proteína (yogur, huevo, hummus, pescado en lata) y fruta, y cabe en un tarro o en un táper pequeño. Aquí tienes 10 ideas con las cantidades para una persona, 6 para dejar hechas la noche antes y 4 que no necesitan nevera, además de un plan de lunes a viernes con su lista de la compra.
 fecha: 2026-12-15
 categoria: Ideas
-imagen: kado-compra
+imagen: kado-desayuno
 relacionadas: guias/como-hacer-un-menu-semanal, recetas/tostada-aguacate-huevo-poche, guias/medidas-caseras-en-gramos
 fuentes:
   - AESAN. Informe sobre recomendaciones dietéticas sostenibles y de actividad física para la población española (2022) | https://riojasalud.es/files/content/ciudadanos/escuela-salud/cuida-tu-salud/alimentacion/profesionales/2022_AESAN_INFORME_recomend_dieteticas_sostenibles_AF.pdf

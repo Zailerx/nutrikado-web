@@ -11,7 +11,10 @@ Web estática: portada de la app, recetas, guías, herramientas y páginas legal
 - `datos/recetas-app.json`: las 109 recetas de la app (nombre, ingredientes y pasos) para usarlas de base. Sus nombres de ingrediente no siempre coinciden con los ID de `alimentos.json`: busca el ID equivalente.
 - `datos/semillas.txt`: búsquedas para el autocompletado del informe diario.
 - `plantillas/`: diseño (Jinja2). `home.html` es la portada de siempre, con una sección de recetas y herramientas.
-- `static/`: estilos, `site.js` (botones de tienda y enlaces de influencers), legales, fuentes e imágenes de Kado.
+- `static/`: estilos, `site.js` (botones de tienda y enlaces de influencers), `assets/portada.js` (menú de ejemplo de la portada), legales y fuentes.
+- `static/assets/kado/`: la mascota (aguacate con gafas, la misma de la app). Cada pose está en `.svg` (animada) y `.webp` (fija); `medidas.json` guarda sus tamaños. En las plantillas se pone con `{{ kado("saludo", animada=true) }}`; quien tenga activado «reducir movimiento» ve la fija.
+- `static/assets/platos/`: ilustraciones de platos de la app (`nombre-de-la-receta.webp`). Si el campo `app:` de una receta coincide con un archivo, la tarjeta y la receta lo usan solas; si no, sale la mascota de `imagen:`.
+- `static/assets/app/`: pantallas de la app que salen en la portada.
 - `.github/workflows/`: publicar en Firebase, informe de Search Console (cifrado en `datos/gsc-informe.enc`) e IndexNow.
 
 ## Generar la web
@@ -35,7 +38,7 @@ entradilla: 2-3 frases que responden directamente a la búsqueda y anuncian lo p
 fecha: 2026-12-07
 actualizado: 2026-12-20        (opcional; si no, = fecha)
 categoria: …
-imagen: kado-cocinando         (kado-agua, -celebrando, -cocinando, -compra, -corazon, -idea, -pizarra, -saludando, -trofeo, -ups, -zapatillas)
+imagen: kado-cocina            (poses en static/assets/kado/: actividad, agua, analisis, animo, aprender, apoyo, cocina, compra, desayuno, descanso, duda, explicar, fiesta, fuera, menu, meta, plan-listo, progreso, reflexion, saciedad, saludo, snack, tiempo, triste, trofeo; los nombres antiguos -cocinando, -idea, -pizarra… siguen valiendo)
 relacionadas: recetas/slug, guias/slug, herramientas/slug
 fuentes:
   - Texto de la fuente | https://url-comprobada

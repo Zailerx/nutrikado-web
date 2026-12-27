@@ -8,7 +8,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {{ s.webpage(g, canonical) }},
- {"@type":"Article","headline":{{ g.titulo|tojson }},"description":{{ g.descripcion|tojson }},"inLanguage":"es-ES","datePublished":"{{ g.fecha }}","dateModified":"{{ g.actualizado }}","author":{{ s.org() }},"publisher":{{ s.org() }},"mainEntityOfPage":"{{ canonical }}","image":"{{ site }}/assets/img/share.jpg"},
+ {"@type":"Article","headline":{{ g.titulo|tojson }},"description":{{ g.descripcion|tojson }},"inLanguage":"es-ES","datePublished":"{{ g.fecha }}","dateModified":"{{ g.actualizado }}","author":{{ s.org() }},"publisher":{{ s.org() }},"mainEntityOfPage":"{{ canonical }}","image":"{{ site }}/assets/img/share.jpg?v=2"},
  {% if g.seccion == "herramientas" %}{"@type":"WebApplication","name":{{ g.titulo|tojson }},"url":"{{ canonical }}","applicationCategory":"HealthApplication","operatingSystem":"Cualquiera (navegador)","inLanguage":"es-ES","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}},{% endif %}
  {{ s.migas(seccion, g, canonical) }}
 ]}
@@ -24,7 +24,7 @@
         <p class="lead">{{ g.entradilla }}</p>
         {{ b.byline(g, "Gratis y sin registro" if g.seccion == "herramientas" else g.lectura ~ " min de lectura") }}
       </div>
-      <img class="article-kado" src="/assets/img/{{ g.imagen }}.webp" alt="" width="200" height="280">
+      {{ kado(g.imagen, animada=true, clase="article-kado", carga="ya") }}
     </div>
   </header>
   <div class="wrap prose">

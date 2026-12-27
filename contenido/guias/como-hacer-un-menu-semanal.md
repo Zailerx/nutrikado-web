@@ -6,7 +6,7 @@ entradilla: Para hacer un menú semanal equilibrado, decide qué comidas vas a p
 fecha: 2026-12-07
 actualizado: 2026-12-27
 categoria: Menús
-imagen: kado-compra
+imagen: kado-plan-listo
 relacionadas: guias/menu-semanal-saludable-economico, herramientas/crudo-a-cocido, recetas/pollo-al-curry-con-arroz
 fuentes:
   - AESAN (vía La Moncloa). Recomendaciones dietéticas saludables y sostenibles para la población española (2022) | https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/consumo/Paginas/2022/90922-garzon-recomendaciones-aesan.aspx

@@ -5,7 +5,7 @@
 {% block title %}{{ g.seo_titulo }}{% endblock %}
 {% block description %}{{ g.descripcion }}{% endblock %}
 {% block ogtype %}article{% endblock %}
-{% block ogimage %}{% if g.foto %}{{ site }}/assets/fotos/{{ g.foto }}{% else %}{{ site }}/assets/img/share.jpg{% endif %}{% endblock %}
+{% block ogimage %}{% if g.foto %}{{ site }}/assets/fotos/{{ g.foto }}{% else %}{{ site }}/assets/img/share.jpg?v=2{% endif %}{% endblock %}
 {% block schema %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -33,7 +33,7 @@
         <p class="lead">{{ g.entradilla }}</p>
         {{ b.byline(g) }}
       </div>
-      {% if g.foto %}<img class="recipe-photo" src="/assets/fotos/{{ g.foto }}" alt="{{ g.titulo }}" width="480" height="360">{% else %}<img class="article-kado" src="/assets/img/{{ g.imagen }}.webp" alt="" width="200" height="280">{% endif %}
+      {% if g.foto %}<img class="recipe-photo" src="/assets/fotos/{{ g.foto }}" alt="{{ g.titulo }}" width="480" height="360">{% elif g.plato %}<img class="recipe-dish" src="/assets/platos/{{ g.plato }}" alt="Ilustración de {{ g.titulo|lower }}" width="520" height="396">{% else %}{{ kado(g.imagen, animada=true, clase="article-kado", carga="ya") }}{% endif %}
     </div>
     <ul class="recipe-facts" aria-label="Datos de la receta">
       <li><strong>{{ num(r.racion.kcal) }}</strong><span>kcal por ración</span></li>

@@ -5,7 +5,7 @@ descripcion: 70 g de arroz crudo son unos 175 g cocido. Tabla de arroz crudo a c
 entradilla: El arroz multiplica su peso por unos 2,5 al cocerse: 70 g de arroz crudo son unos 175 g de arroz cocido, y 80 g son unos 200 g. Para el cálculo inverso, multiplica el peso cocido por 0,4. Abajo tienes las tablas con sus calorías, cuánto arroz poner por persona y cómo medirlo y cambiarlo sin descuadrar tu plan.
 fecha: 2026-12-19
 categoria: Equivalencias
-imagen: kado-cocinando
+imagen: kado-tiempo
 relacionadas: herramientas/crudo-a-cocido, guias/pasta-cruda-y-cocida, recetas/pollo-al-curry-con-arroz
 fuentes:
   - Carbajal Azcona, Á. Pesos de medidas caseras y raciones habituales de consumo. Departamento de Nutrición, Universidad Complutense de Madrid | https://www.ucm.es/data/cont/docs/458-2015-10-22-pesos-medidas-caseras-raciones-2015.pdf

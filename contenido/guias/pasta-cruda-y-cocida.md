@@ -5,7 +5,7 @@ descripcion: 80 g de pasta cruda son unos 160 g cocida. Tabla de equivalencias d
 entradilla: La pasta duplica más o menos su peso al cocerse: 80 g de pasta cruda son unos 160 g de pasta cocida. Para el cálculo inverso, divide el peso cocido entre dos. Abajo tienes las tablas de equivalencias con sus calorías, cuánta pasta poner por persona y cómo cambiarla por otro hidrato sin descuadrar tu plan.
 fecha: 2026-12-12
 categoria: Equivalencias
-imagen: kado-cocinando
+imagen: kado-duda
 relacionadas: herramientas/crudo-a-cocido, herramientas/equivalencias-alimentos, guias/medidas-caseras-en-gramos
 fuentes:
   - Carbajal Azcona, Á. Pesos de medidas caseras y raciones habituales de consumo. Departamento de Nutrición, Universidad Complutense de Madrid | https://www.ucm.es/data/cont/docs/458-2015-10-22-pesos-medidas-caseras-raciones-2015.pdf

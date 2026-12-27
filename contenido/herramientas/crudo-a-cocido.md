@@ -5,7 +5,7 @@ descripcion: Convierte gramos de arroz, pasta y legumbres de crudo a cocido y al
 entradilla: El arroz y las legumbres multiplican su peso por unos 2,5 al cocerse, y la pasta por unos 2. Elige el alimento, escribe los gramos y verás cuánto pesa en crudo o cocido y sus calorías.
 fecha: 2026-12-07
 categoria: Equivalencias
-imagen: kado-cocinando
+imagen: kado-tiempo
 orden: 4
 relacionadas: equivalencias-alimentos, calculadora-calorias
 fuentes:

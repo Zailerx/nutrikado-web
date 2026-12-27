@@ -14,7 +14,7 @@
       <h1>Recetas saludables y fáciles</h1>
       <p class="lead">Con ingredientes de siempre, las calorías y macros de cada ración y qué cambiar si te falta algo.</p>
     </div>
-    <img src="/assets/img/kado-cocinando.webp" alt="" width="200" height="280">
+    {{ kado('cocina', animada=true, carga='ya') }}
   </div>
   {% for cat in categorias %}
     {% set lista = items|selectattr('categoria', 'equalto', cat)|list %}

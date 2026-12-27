@@ -1,12 +1,17 @@
 /* NutriKado web — páginas de contenido (recetas, guías, herramientas). Usa las variables de /styles.css */
-.contenido .top nav a[aria-current="page"]{color:var(--skin)}
+.top nav a[aria-current="page"]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.menu nav a[aria-current="page"]{text-decoration:none}
 .section-sm{padding:clamp(32px,5vw,56px) 0}
 .crumbs{display:flex;flex-wrap:wrap;gap:8px;font-size:.92rem;font-weight:700;color:var(--ink-2);margin-bottom:18px}
 .crumbs a{text-decoration:none;color:var(--skin-2)}
 .crumbs a:hover{text-decoration:underline}
 
 /* Cabecera de artículo */
-.article-head{padding-top:clamp(20px,4vw,40px)}
+/* La cabecera de cada página lleva la pulpa de fondo, hasta los bordes */
+.article-head,.section-sm>.crumbs,.page-head{position:relative}
+.article-head{padding:clamp(18px,3vw,30px) 0 clamp(24px,4vw,40px)}
+.article-head::before{content:"";position:absolute;z-index:-1;inset:-73px calc(50% - 50vw) 0;background:#E1F2A6}
+.article-head{isolation:isolate}
 .article-top{display:grid;grid-template-columns:1fr auto;gap:clamp(16px,4vw,48px);align-items:center}
 .article h1,.page-head h1{font:700 clamp(2.1rem,5vw,3.4rem)/1.04 var(--display);letter-spacing:-.02em;color:var(--skin);max-width:22ch}
 .lead{margin-top:16px;font-size:clamp(1.08rem,1.6vw,1.22rem);color:var(--ink-2);max-width:60ch}
@@ -14,7 +19,8 @@
 .byline a{color:var(--skin-2);font-weight:700;text-decoration:none}
 .byline a:hover{text-decoration:underline}
 .revisado{display:inline-block;margin-top:4px;font-weight:700;color:var(--leaf-lip)}
-.article-kado{width:clamp(110px,16vw,190px);height:auto;filter:drop-shadow(0 10px 10px rgba(22,48,33,.15))}
+.article-kado{width:auto;height:clamp(150px,22vw,270px);max-width:none}
+.recipe-dish{width:clamp(200px,32vw,400px);height:auto;filter:drop-shadow(0 16px 12px rgba(22,48,33,.18))}
 .recipe-photo{width:clamp(220px,34vw,440px);height:auto;border-radius:28px;object-fit:cover;aspect-ratio:4/3}
 
 /* Texto */
@@ -77,8 +83,8 @@
 .swaps ul{list-style:none;padding:0;display:grid;gap:10px}
 
 /* Llamada a la app dentro del texto */
-.cta-inline{display:grid;grid-template-columns:84px 1fr;gap:18px;align-items:center;background:var(--pulp);border-radius:26px;padding:20px 22px;margin:2em 0}
-.cta-inline img{width:84px;height:auto}
+.cta-inline{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;background:var(--pulp);border-radius:26px;padding:20px 22px;margin:2em 0}
+.cta-inline img{width:120px;height:auto;border-radius:0}
 .cta-inline .cta-title{font:700 1.25rem/1.2 var(--display);color:var(--skin)}
 .cta-inline p{color:var(--skin-2);font-weight:600}
 .cta-inline p + p{margin-top:6px}
@@ -86,21 +92,24 @@
 
 /* Tarjetas */
 .page-head{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;margin-bottom:clamp(24px,4vw,40px)}
-.page-head img{width:clamp(100px,14vw,170px);height:auto}
+.page-head img{width:auto;height:clamp(140px,20vw,240px);max-width:none}
 .cat-title{margin:clamp(28px,4vw,44px) 0 16px;font:700 1.7rem/1.1 var(--display);color:var(--skin)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
 .card{display:grid;grid-template-rows:auto 1fr;background:var(--surface);border-radius:26px;text-decoration:none;overflow:hidden;border:2px solid transparent;transition:border-color .15s,transform .15s}
 .card:hover{border-color:var(--pulp);transform:translateY(-2px)}
-.card-art{display:grid;place-items:center;height:150px;background:var(--pulp-soft)}
-.card-art img{height:128px;width:auto;object-fit:contain}
-.card-art img[src*="/fotos/"]{height:150px;width:100%;object-fit:cover}
+.card-art{display:grid;place-items:center;height:190px;background:#C6EC8C}
+.card-art--guias{background:#FFDF85}
+.card-art--herramientas{background:#A9E2F5}
+.card-art img{height:160px;width:auto;object-fit:contain}
+.card-art img[src*="/platos/"]{filter:drop-shadow(0 10px 7px rgba(22,48,33,.16))}
+.card-art img[src*="/fotos/"]{height:190px;width:100%;object-fit:cover}
 .card-body{display:grid;gap:6px;align-content:start;padding:16px 18px 20px}
-.card-cat{font-size:.82rem;font-weight:800;color:var(--leaf-lip);text-transform:uppercase;letter-spacing:.04em}
+.card-cat{font-size:.9rem;font-weight:800;color:var(--leaf-ink)}
 .card-title{font:700 1.2rem/1.2 var(--display);color:var(--ink)}
 .card-desc{font-size:.95rem;color:var(--ink-2);line-height:1.45}
 .related h2{font:700 clamp(1.6rem,3vw,2.2rem)/1.1 var(--display);color:var(--skin);margin-bottom:18px}
 .recursos .cards{margin-top:36px}
-.recursos-links{margin-top:22px;font-weight:700}
+.recursos-links{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:26px;font-weight:700}
 .recursos-links a{color:var(--skin)}
 
 /* Herramientas */
@@ -144,19 +153,44 @@
   .article-top,.page-head{grid-template-columns:1fr auto}
 }
 @media (max-width:560px){
-  .article-kado,.page-head img{width:84px}
+  .article-kado,.page-head img{height:124px}
+  .recipe-dish{width:min(74vw,300px);margin-inline:auto}
+  .article-top:has(.recipe-dish){grid-template-columns:1fr}
   .recipe-photo{width:100%}
   .article-top:has(.recipe-photo){grid-template-columns:1fr}
   .kcal-cards{grid-template-columns:1fr}
-  .cta-inline{grid-template-columns:56px 1fr;padding:16px}
-  .cta-inline img{width:56px}
+  .cta-inline{grid-template-columns:78px 1fr;gap:12px;padding:16px}
+  .cta-inline img{width:78px}
   .recipe-facts li{min-width:calc(50% - 5px)}
 }
 .prose .btn,.cta-inline .btn{color:#fff}
 .prose .btn--light{color:var(--skin)}
-.top .wrap > .btn{margin-left:auto}
+@media (max-width:900px){.top .wrap > .btn{margin-left:auto}}
 @media (max-width:900px){.recipe .prose{padding-top:8px}}
 .prot-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
 .prot-list li{background:var(--bg);border-radius:12px;padding:8px 12px}
 .prot-list small{color:var(--ink-2)}
 .tool .kcal-cards a,.tool p a{color:var(--skin);font-weight:700}
+.recursos .cards{grid-template-columns:repeat(3,1fr)}
+@media (max-width:900px){.recursos .cards{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){
+  /* En el móvil, tarjetas compactas: dibujo a la izquierda */
+  .recursos .cards,.related .cards{grid-template-columns:1fr;gap:12px}
+  .recursos .card,.related .card{grid-template:auto/122px 1fr;border-radius:22px}
+  .recursos .card-art,.related .card-art{height:auto;min-height:118px;padding:10px}
+  .recursos .card-art img,.related .card-art img{height:auto;max-height:104px;max-width:100%}
+  .recursos .card-body,.related .card-body{align-content:center;padding:14px 16px}
+  .recursos .card-title,.related .card-title{font-size:1.1rem}
+  .recursos .card-desc,.related .card-desc{display:none}
+}
+/* Índices: la mascota de pie sobre el borde de la franja */
+.section-sm:has(.page-head){isolation:isolate}
+.page-head{padding-bottom:0}
+.page-head>div{padding-bottom:clamp(20px,3vw,36px)}
+.page-head img{align-self:end}
+.page-head::before{content:"";position:absolute;z-index:-1;inset:-190px calc(50% - 50vw) 0;background:#E1F2A6}
+@media (max-width:560px){
+  .article-top:not(:has(.recipe-photo,.recipe-dish)){display:block;position:relative}
+  .article-top:not(:has(.recipe-photo,.recipe-dish)) .byline{min-height:112px;padding-right:112px;display:flow-root}
+  .article-top .article-kado{position:absolute;right:0;bottom:-18px}
+}

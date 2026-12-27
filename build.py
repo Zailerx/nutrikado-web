@@ -23,6 +23,7 @@ from pathlib import Path
 
 import markdown
 from jinja2 import Environment, FileSystemLoader, select_autoescape
+from markupsafe import Markup, escape
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "public"
@@ -355,6 +356,7 @@ def load_section(env, folder):
             "categoria": meta.get("categoria", SECCIONES.get(folder, {}).get("nombre", "")),
             "imagen": meta.get("imagen", "kado-idea"),
             "foto": meta.get("foto") or None,
+            "plato": plato_de(meta.get("app")),
             "relacionadas": [s.strip() for s in (meta.get("relacionadas") or "").split(",") if s.strip()],
             "fuentes": fuentes,
             "orden": meta.get("orden", "9"),
@@ -381,13 +383,44 @@ def load_section(env, folder):
     return items
 
 
+# Mascota: cada pose existe en static/assets/kado/ como .svg (animada) y .webp (fija).
+MEDIDAS_KADO = json.loads((ROOT / "static/assets/kado/medidas.json").read_text(encoding="utf-8"))
+# Nombres antiguos (kado-…) que siguen usándose en la cabecera «imagen» de los .md
+POSES = {"celebrando": "fiesta", "cocinando": "cocina", "corazon": "apoyo", "idea": "reflexion",
+         "pizarra": "explicar", "saludando": "saludo", "ups": "triste", "zapatillas": "actividad"}
+
+
+def kado(nombre, animada=False, alt="", clase="", carga="lazy"):
+    """<img> (o <picture> si es animada) de la mascota. Con «reducir movimiento» se ve la versión fija."""
+    pose = nombre.removeprefix("kado-")
+    pose = POSES.get(pose, pose)
+    if pose not in MEDIDAS_KADO:
+        raise ValueError(f"imagen «{nombre}» no existe. Poses: {', '.join(sorted(MEDIDAS_KADO))}")
+    w, h, fw, fh = MEDIDAS_KADO[pose]
+    base = f"/assets/kado/{pose}"
+    extra = (f' class="{clase}"' if clase else "") + (' loading="lazy"' if carga == "lazy" else ' fetchpriority="high"')
+    if not animada:
+        return Markup(f'<img src="{base}.webp" width="{fw}" height="{fh}" alt="{escape(alt)}"{extra}>')
+    return Markup(f'<picture><source media="(prefers-reduced-motion: reduce)" srcset="{base}.webp">'
+                  f'<img src="{base}.svg" width="{w}" height="{h}" alt="{escape(alt)}"{extra}></picture>')
+
+
+def plato_de(nombre_app):
+    """Ilustración del plato en static/assets/platos/ a partir del nombre de la receta en la app."""
+    if not nombre_app:
+        return None
+    plano = unicodedata.normalize("NFKD", nombre_app).encode("ascii", "ignore").decode().lower()
+    slug = re.sub(r"[^a-z0-9]+", "-", plano).strip("-")
+    return f"{slug}.webp" if (ROOT / "static/assets/platos" / f"{slug}.webp").exists() else None
+
+
 def main():
     env = Environment(loader=FileSystemLoader(ROOT / "plantillas"), autoescape=select_autoescape(["html"]))
 
     def short_hash(rel):
         return hashlib.md5((ROOT / "static" / rel).read_bytes()).hexdigest()[:10]
     env.globals.update(v_css=short_hash("styles.css"), v_ccss=short_hash("assets/contenido.css"),
-                       v_js=short_hash("site.js"), v_hjs=short_hash("assets/herramientas.js"))
+                       v_js=short_hash("site.js"), v_pjs=short_hash("assets/portada.js"), kado=kado, v_hjs=short_hash("assets/herramientas.js"))
     env.globals.update(c=CONFIG, ctas=CTAS, site=SITE, fecha_larga=fecha_larga, num=num, tipos=TIPOS,
                        secciones=SECCIONES, hoy=date.today().isoformat())
 

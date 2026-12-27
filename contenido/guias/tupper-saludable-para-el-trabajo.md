@@ -5,7 +5,7 @@ descripcion: 10 ideas de tupper saludable para el trabajo con cantidades y calor
 entradilla: Un tupper saludable para el trabajo lleva más o menos la mitad de verdura, un cuarto de proteína (legumbre, pescado, huevo o pollo) y un cuarto de arroz, pasta, patata o pan, con aceite de oliva. Aquí tienes 10 ideas con las cantidades para una persona, 6 para calentar en el microondas y 4 que se comen frías, además de un plan de lunes a viernes cocinando solo dos tardes y su lista de la compra.
 fecha: 2026-12-20
 categoria: Ideas
-imagen: kado-cocinando
+imagen: kado-menu
 relacionadas: recetas/garbanzos-con-pollo-y-verduras, guias/desayunos-saludables-para-llevar-al-trabajo, herramientas/equivalencias-alimentos
 fuentes:
   - Harvard T.H. Chan School of Public Health. El Plato para Comer Saludable (español de España) | https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/translations/spanish_spain

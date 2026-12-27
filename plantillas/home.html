@@ -1,3 +1,11 @@
+{% macro plato(archivo, clase="") %}<img{% if clase %} class="{{ clase }}"{% endif %} src="/assets/platos/{{ archivo }}.webp" alt="" width="520" height="396"{% if not clase %} loading="lazy"{% endif %}>{% endmacro -%}
+{% set portada = true -%}
+{% set menu = [
+  {"clave": "desayuno", "nombre": "Desayuno", "platos": [["Tostada de aguacate y huevo poché", "tostada-de-aguacate-y-huevo-poche"], ["Tortitas con masa de plátano", "tortitas-con-masa-de-platano"], ["Bol de frutos rojos con kéfir", "bol-de-frutos-rojos-con-kefir"], ["Gachas de avena", "gachas-de-avena"]]},
+  {"clave": "comida", "nombre": "Comida", "platos": [["Pasta con carne picada", "pasta-con-carne-picada"], ["Lentejas con jamón y espinacas", "lentejas-con-jamon-y-espinacas"], ["Pollo al curry con arroz", "pollo-al-curry-con-arroz"], ["Ensalada de pollo y quinoa", "ensalada-de-pollo-y-quinoa"]]},
+  {"clave": "cena", "nombre": "Cena", "platos": [["Tacos de pollo con guacamole", "tacos-de-pollo-con-guacamole"], ["Tortilla de patatas baja en grasas", "tortilla-de-patatas-baja-en-grasas"], ["Wok de gambas y vegetales", "wok-de-gambas-y-vegetales"], ["Arroz con salmón", "arroz-con-salmon"]]},
+  {"clave": "snack", "nombre": "Snack", "platos": [["Yogur griego ligero con fruta", "yogur-griego-ligero-con-fruta"], ["Hummus con palitos vegetales", "hummus-con-palitos-vegetales"], ["Pan con guacamole", "pan-con-aguacate-guacamole"], ["Fruta y frutos secos", "fruta-frutos-secos-o-chocolate"]]},
+] -%}
 <!doctype html>
 <html lang="es">
 <head>
@@ -8,15 +16,15 @@
   <meta name="theme-color" content="#1E5631">
   <link rel="canonical" href="{{ site }}/">
   <meta name="apple-itunes-app" content="app-id={{ c.app_store_id }}">
-  <link rel="icon" href="/assets/img/icon-32.png" sizes="32x32">
-  <link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+  <link rel="icon" href="/assets/img/icon-32.png?v=2" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/img/icon-180.png?v=2">
   <meta property="og:site_name" content="NutriKado">
   <meta property="og:locale" content="es_ES">
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{ site }}/">
   <meta property="og:title" content="NutriKado: tu menú saludable de cada día">
   <meta property="og:description" content="Recetas fáciles con las cantidades ya calculadas para ti. Sin contar calorías.">
-  <meta property="og:image" content="{{ site }}/assets/img/share.jpg">
+  <meta property="og:image" content="{{ site }}/assets/img/share.jpg?v=2">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/fredoka-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css?v={{ v_css }}">
@@ -26,64 +34,67 @@
 <body data-home>
   <a class="skip" href="#contenido">Saltar al contenido</a>
 
-  <header class="top">
-    <div class="wrap">
-      <a class="brand" href="/" aria-label="NutriKado, inicio">
-        <img src="/assets/img/icon-180.png" alt="" width="40" height="40">
-        NutriKado
-      </a>
-      <nav aria-label="Secciones">
-        <a href="#como-funciona">Cómo funciona</a>
-        <a href="/recetas/">Recetas</a>
-        <a href="/herramientas/">Herramientas</a>
-        <a href="/guias/">Guías</a>
-      </nav>
-      <a class="btn btn--sm" data-store="auto" href="#descargar">Descargar</a>
-    </div>
-  </header>
+  {% include "_cabecera.html" %}
 
   <main id="contenido">
     <section class="hero" aria-labelledby="titulo">
       <div class="wrap">
-        <div>
+        <div class="hero__txt">
           <h1 id="titulo">Come mejor sin contar calorías</h1>
           <p class="lede">NutriKado te da un menú para cada día con recetas fáciles y las cantidades ya calculadas para ti. Tú solo cocinas y disfrutas.</p>
-          <div class="stores" id="descargar">
-            <a class="btn" data-store="ios" href="{{ c.app_store_url }}">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-              <span><small>Descargar en</small>App Store</span>
-            </a>
-            <a class="btn btn--leaf" data-store="android" href="{{ c.google_play_url }}">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-              <span><small>Descargar en</small>Google Play</span>
-            </a>
-          </div>
-          <ul class="facts">
-            <li>Plan personalizado</li>
-            <li>Recetas con cantidades claras</li>
-            <li>iPhone y Android</li>
-          </ul>
+          {% with id_tiendas="descargar" %}{% include "_tiendas.html" %}{% endwith %}
         </div>
-
-        <div class="avocado" aria-hidden="true">
-          <img class="avocado__kado" src="/assets/img/kado-saludando.webp" alt="" width="760" height="760" fetchpriority="high">
+        <div class="hero__kado" aria-hidden="true">
+          {{ plato("tostada-de-aguacate-y-huevo-poche", "dish dish--1") }}
+          {{ plato("ensalada-de-pollo-y-quinoa", "dish dish--2") }}
+          {{ plato("tacos-de-pollo-con-guacamole", "dish dish--3") }}
+          {{ plato("bol-de-frutos-rojos-con-kefir", "dish dish--4") }}
+          {{ kado("saludo", animada=true, clase="hero__mascota", carga="ya") }}
         </div>
       </div>
     </section>
 
-    <section class="section" id="como-funciona" aria-labelledby="como-titulo">
+    <section class="section" id="tu-menu" aria-labelledby="menu-titulo">
+      <div class="wrap">
+        <h2 id="menu-titulo">Tu menú de hoy, listo. Y si algo no te apetece, lo cambias</h2>
+        <p class="intro">Cada día tienes desayuno, comida, cena y snacks con las cantidades exactas de tu plan. Pruébalo: son platos de la app.</p>
+        <div class="meals">
+          {% for m in menu %}
+          <article class="meal meal--{{ m.clave }}" data-platos='{{ m.platos|tojson }}'>
+            {{ plato(m.platos[0][1]) }}
+            <h3>{{ m.nombre }}</h3>
+            <p aria-live="polite">{{ m.platos[0][0] }}</p>
+            <button type="button" hidden aria-label="Cambiar {{ m.nombre|lower }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9a8 8 0 0 1 14-3l2 2M20 3v5h-5M20 15a8 8 0 0 1-14 3l-2-2M4 21v-5h5"/></svg>Cambiar</button>
+          </article>
+          {% endfor %}
+        </div>
+        <div class="menu-mas">
+          {{ kado("menu", animada=true) }}
+          <ul>
+            <li><strong>Busca alimentos equivalentes.</strong> Cambia un ingrediente que no te gusta o no tienes en casa y sigue con tu plan.</li>
+            <li><strong>Productos del supermercado de siempre.</strong> Nada raro ni difícil de encontrar.</li>
+            <li><strong>Apunta también lo que comes fuera del plan.</strong> Y mira el menú de los próximos días.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section como" id="como-funciona" aria-labelledby="como-titulo">
       <div class="wrap">
         <h2 id="como-titulo">Empiezas en un par de minutos</h2>
         <ol class="steps">
           <li>
+            {{ kado("analisis") }}
             <h3>Cuéntanos sobre ti</h3>
             <p>Respondes unas preguntas sobre tu objetivo, tu día a día y lo que no puedes comer.</p>
           </li>
           <li>
+            {{ kado("plan-listo") }}
             <h3>Recibe tu plan</h3>
             <p>La app calcula lo que necesitas y prepara tu menú con desayuno, comida, cena y snacks.</p>
           </li>
           <li>
+            {{ kado("trofeo") }}
             <h3>Síguelo cada día</h3>
             <p>Marca lo que comes, anota tu peso y mira cómo avanzas semana a semana.</p>
           </li>
@@ -91,68 +102,39 @@
       </div>
     </section>
 
-    <section class="section features" id="que-incluye" aria-labelledby="incluye-titulo">
+    <section class="section dentro" id="que-incluye" aria-labelledby="incluye-titulo">
       <div class="wrap">
-        <h2 id="incluye-titulo">Lo que vas a encontrar dentro</h2>
+        <h2 id="incluye-titulo">Así es por dentro</h2>
         <p class="intro">Pensada para que comer sano sea sencillo de verdad, y no otra dieta que dejas a las dos semanas.</p>
-
-        <article class="feature">
-          <div class="feature__art"><img src="/assets/img/kado-cocinando.webp" alt="La mascota de NutriKado cocinando" width="306" height="520" loading="lazy"></div>
-          <div>
-            <h3>Tu menú de hoy, listo</h3>
-            <p>Cada día tienes recetas sencillas para cada comida, con las cantidades exactas de tu plan. Sin calcular nada y sin pesar todo a ojo.</p>
-            <ul>
-              <li>Desayuno, comida, cena y snacks</li>
-              <li>Recetas fáciles con ingredientes de siempre</li>
-              <li>Puedes ver el menú de los próximos días</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="feature">
-          <div class="feature__art"><img src="/assets/img/kado-idea.webp" alt="La mascota de NutriKado con una idea" width="358" height="520" loading="lazy"></div>
-          <div>
-            <h3>¿No te apetece? Cámbialo</h3>
-            <p>Si un ingrediente no te gusta o no lo tienes en casa, buscas otro equivalente y sigues con tu plan.</p>
-            <ul>
-              <li>Buscador de alimentos equivalentes</li>
-              <li>Productos del supermercado de siempre</li>
-              <li>Apunta también lo que comes fuera del plan</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="feature">
-          <div class="feature__art"><img src="/assets/img/kado-trofeo.webp" alt="La mascota de NutriKado con un trofeo" width="465" height="520" loading="lazy"></div>
-          <div>
-            <h3>Mira cómo avanzas</h3>
-            <p>Anota tu peso y tus medidas y verás tu evolución en una gráfica. Además, vas desbloqueando logros por ser constante.</p>
-            <ul>
-              <li>Gráfica de peso y medidas</li>
-              <li>Logros por mantener el hábito</li>
-              <li>Tu historial, día a día</li>
-            </ul>
-          </div>
-        </article>
-
-        <div class="extras">
-          <div class="extra">
-            <img src="/assets/img/kado-compra.webp" alt="" width="505" height="520" loading="lazy">
-            <div><h3>Lista de la compra</h3><p>Con lo que necesitas para tu menú.</p></div>
-          </div>
-          <div class="extra">
-            <img src="/assets/img/kado-pizarra.webp" alt="" width="426" height="520" loading="lazy">
-            <div><h3>Lecciones cortas</h3><p>Aprende nutrición en unos minutos, con preguntas para repasar.</p></div>
-          </div>
-          <div class="extra">
-            <img src="/assets/img/kado-corazon.webp" alt="" width="334" height="520" loading="lazy">
-            <div><h3>Comunidad privada</h3><p>Comparte avances y dudas con gente que está en lo mismo.</p></div>
-          </div>
-          <div class="extra">
-            <img src="/assets/img/kado-agua.webp" alt="" width="312" height="520" loading="lazy">
-            <div><h3>Agua y pasos</h3><p>Apunta tus vasos y tus pasos sin complicarte.</p></div>
-          </div>
+        <div class="phones" tabindex="0" role="group" aria-label="Pantallas de la app">
+          <figure>
+            <img src="/assets/app/hoy.webp" alt="Pantalla Hoy de NutriKado, con las tareas del día y el menú" width="600" height="1298" loading="lazy">
+            <figcaption><h3>Todo tu día en una pantalla</h3><p>Tus comidas, el agua, los pasos y la lección, para ir marcándolos.</p></figcaption>
+          </figure>
+          <figure>
+            <img src="/assets/app/aprender.webp" alt="Pantalla Aprender de NutriKado, con el camino de lecciones" width="600" height="1298" loading="lazy">
+            <figcaption><h3>Aprende poco a poco</h3><p>Lecciones de nutrición de unos minutos, con preguntas para repasar.</p></figcaption>
+          </figure>
+          <figure>
+            <img src="/assets/app/progreso.webp" alt="Pantalla Progreso de NutriKado, con la gráfica de peso" width="600" height="1298" loading="lazy">
+            <figcaption><h3>Mira cómo avanzas</h3><p>Gráfica de peso y medidas, tu historial y logros por mantener el hábito.</p></figcaption>
+          </figure>
         </div>
+        <p class="nota-ejemplo">Pantallas con datos de ejemplo.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="extras-titulo">
+      <div class="wrap extras">
+        <div class="extras__comunidad">
+          <img src="/assets/kado/comunidad.webp" alt="NutriKado con sus amigos la cebolla y el tomate" width="1000" height="975" loading="lazy">
+          <div><h2 id="extras-titulo">No lo haces a solas</h2><p>En la comunidad privada compartes avances y dudas con gente que está en lo mismo.</p></div>
+        </div>
+        <ul class="extras__lista">
+          <li>{{ kado("compra") }}<div><h3>Lista de la compra</h3><p>Con lo que necesitas para tu menú.</p></div></li>
+          <li>{{ kado("agua") }}<div><h3>Agua</h3><p>Apunta tus vasos con un toque.</p></div></li>
+          <li>{{ kado("actividad") }}<div><h3>Pasos</h3><p>Súmalos sin complicarte.</p></div></li>
+        </ul>
       </div>
     </section>
 
@@ -161,9 +143,9 @@
         <h2 id="recursos-titulo">Recetas y herramientas gratis</h2>
         <p class="intro">Para ir abriendo boca: recetas con sus calorías, una calculadora y un buscador para cambiar un alimento por otro equivalente.</p>
         <div class="cards">
-          {% for item in (tools[:2] + recetas[:2] + guias[:2])[:6] %}{% include "_tarjeta.html" %}{% endfor %}
+          {% for item in (recetas[:3] + tools[:2] + guias[:1])[:6] %}{% include "_tarjeta.html" %}{% endfor %}
         </div>
-        <p class="recursos-links"><a href="/recetas/">Todas las recetas</a> · <a href="/herramientas/">Herramientas</a> · <a href="/guias/">Guías</a></p>
+        <p class="recursos-links"><a href="/recetas/">Todas las recetas</a><a href="/herramientas/">Herramientas</a><a href="/guias/">Guías</a></p>
       </div>
     </section>
 
@@ -173,7 +155,7 @@
           <blockquote>Comer saludable no es comer perfecto.</blockquote>
           <p>Por eso NutriKado no te prohíbe nada. Te ayuda a que la mayoría de tus comidas sean buenas, a disfrutar del resto sin culpa y a crear un hábito que puedas mantener.</p>
         </div>
-        <img src="/assets/img/kado-celebrando.webp" alt="" width="437" height="520" loading="lazy">
+        {{ kado("fuera", animada=true) }}
       </div>
     </section>
 
@@ -182,6 +164,7 @@
         <div>
           <h2 id="preguntas-titulo">Preguntas frecuentes</h2>
           <p class="intro">¿Te queda alguna duda? Escríbenos a <a href="mailto:zailerx@gmail.com">zailerx@gmail.com</a>.</p>
+          {{ kado("duda", animada=true) }}
         </div>
         <div class="faq__list">
           <details>
@@ -214,49 +197,20 @@
 
     <section class="final" aria-labelledby="final-titulo">
       <div class="wrap">
-        <div class="final__box">
-          <div>
-            <h2 id="final-titulo">Empieza hoy tu plan</h2>
-            <p>Descárgala, responde unas preguntas y en un par de minutos tendrás tu menú listo.</p>
-            <div class="stores">
-              <a class="btn" data-store="ios" href="{{ c.app_store_url }}">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-                <span><small>Descargar en</small>App Store</span>
-              </a>
-              <a class="btn btn--light" data-store="android" href="{{ c.google_play_url }}">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
-                <span><small>Descargar en</small>Google Play</span>
-              </a>
-            </div>
-          </div>
-          <img src="/assets/img/kado-zapatillas.webp" alt="" width="434" height="520" loading="lazy">
+        <div class="final__txt">
+          <h2 id="final-titulo">Empieza hoy tu plan</h2>
+          <p>Descárgala, responde unas preguntas y en un par de minutos tendrás tu menú listo.</p>
+          {% include "_tiendas.html" %}
         </div>
+        <div class="final__kado">{{ kado("fiesta", animada=true) }}</div>
       </div>
     </section>
   </main>
 
-  <footer class="foot">
-    <div class="wrap">
-      <a class="brand" href="/"><img src="/assets/img/icon-180.png" alt="" width="40" height="40">NutriKado</a>
-      <nav aria-label="Secciones y legal">
-        <a href="/recetas/">Recetas</a>
-        <a href="/herramientas/">Herramientas</a>
-        <a href="/guias/">Guías</a>
-        <a href="/sobre-nosotros/">Quién está detrás</a>
-        <a href="/privacy.html">Privacidad</a>
-        <a href="/terms.html">Términos</a>
-        <a href="/health-disclaimer.html">Aviso de salud</a>
-        <a href="/delete-account.html">Borrar cuenta</a>
-        <a href="mailto:zailerx@gmail.com">Contacto</a>
-        <a data-store="ios" data-cta="pie" href="{{ c.app_store_url }}">NutriKado en App Store</a>
-        <a data-store="android" data-cta="pie" href="{{ c.google_play_url }}">NutriKado en Google Play</a>
-      </nav>
-      <p class="disclaimer">NutriKado ofrece orientación general sobre alimentación y hábitos saludables. No sustituye el consejo de un médico ni de un dietista-nutricionista. © <span data-year>2026</span> NutriKado.</p>
-    </div>
-  </footer>
+  {% include "_pie.html" %}
 
   <div class="redirect" data-redirect hidden role="status">
-    <img src="/assets/img/kado-zapatillas.webp" alt="">
+    {{ kado("actividad") }}
     <p>Abriendo la tienda…</p>
     <a class="btn btn--light btn--sm" data-store="auto" href="#descargar">Abrir</a>
   </div>
@@ -264,7 +218,7 @@
   <div class="inapp" data-inapp hidden role="dialog" aria-modal="true" aria-labelledby="inapp-title">
     <svg class="inapp__arrow" viewBox="0 0 80 110" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 104C18 60 34 34 64 14"/><path d="M40 10l26 2-4 26"/></svg>
     <div class="inapp__card">
-      <img src="/assets/img/kado-idea.webp" alt="" width="358" height="520">
+      {{ kado("reflexion") }}
       <h2 id="inapp-title">Para conseguir la app de NutriKado:</h2>
       <ol class="inapp__steps">
         <li><span>Pulsa <strong>•••</strong> arriba a la derecha</span></li>
@@ -274,5 +228,7 @@
   </div>
 
   <script src="/site.js?v={{ v_js }}"></script>
+  <script src="/assets/portada.js?v={{ v_pjs }}" defer></script>
 </body>
 </html>
+

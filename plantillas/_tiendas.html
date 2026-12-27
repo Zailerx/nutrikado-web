@@ -1,0 +1,10 @@
+<div class="stores"{% if id_tiendas %} id="{{ id_tiendas }}"{% endif %}>
+  <a class="btn" data-store="ios"{% if lugar %} data-cta="{{ lugar }}"{% endif %} href="{{ c.app_store_url }}">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+    <span><small>Descargar en</small>App Store</span>
+  </a>
+  <a class="btn btn--light" data-store="android"{% if lugar %} data-cta="{{ lugar }}"{% endif %} href="{{ c.google_play_url }}">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+    <span><small>Descargar en</small>Google Play</span>
+  </a>
+</div>

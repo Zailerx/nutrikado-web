@@ -6,7 +6,7 @@ entradilla: Este menú semanal para adelgazar es una dieta de 7 días completa, 
 fecha: 2026-12-11
 actualizado: 2026-12-16
 categoria: Menús
-imagen: kado-pizarra
+imagen: kado-meta
 relacionadas: guias/como-hacer-un-menu-semanal, herramientas/calculadora-calorias, guias/cenas-saludables-faciles-y-rapidas
 fuentes:
   - AESAN (vía La Moncloa). Recomendaciones dietéticas saludables y sostenibles para la población española | https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/consumo/Paginas/2022/90922-garzon-recomendaciones-aesan.aspx

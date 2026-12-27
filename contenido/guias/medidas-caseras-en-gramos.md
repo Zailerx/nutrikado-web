@@ -6,7 +6,7 @@ entradilla: Las medidas caseras (cucharada, vaso, puñado, rebanada) equivalen a
 fecha: 2026-12-08
 actualizado: 2026-12-13
 categoria: Equivalencias
-imagen: kado-cocinando
+imagen: kado-explicar
 relacionadas: herramientas/crudo-a-cocido, herramientas/equivalencias-alimentos, guias/como-hacer-un-menu-semanal
 fuentes:
   - Carbajal Azcona, Á. Pesos de medidas caseras y raciones habituales de consumo. Departamento de Nutrición, Universidad Complutense de Madrid | https://www.ucm.es/data/cont/docs/458-2015-10-22-pesos-medidas-caseras-raciones-2015.pdf

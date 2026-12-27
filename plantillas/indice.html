@@ -19,7 +19,7 @@
       <p class="lead">Calcula lo que necesitas y cambia un alimento por otro sin salirte de tu plan. Funcionan aquí mismo, sin registrarte.</p>
       {% endif %}
     </div>
-    <img src="/assets/img/{{ 'kado-pizarra' if seccion.path == 'guias/' else 'kado-idea' }}.webp" alt="" width="200" height="280">
+    {{ kado('aprender' if seccion.path == 'guias/' else 'reflexion', animada=true, carga='ya') }}
   </div>
   {% if items %}<div class="cards">{% for item in items %}{% include "_tarjeta.html" %}{% endfor %}</div>{% else %}<p>Muy pronto.</p>{% endif %}
 </section>

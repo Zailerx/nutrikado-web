@@ -1,5 +1,5 @@
 <a class="card" href="/{{ item.path }}">
-  <span class="card-art"><img src="{% if item.foto %}/assets/fotos/{{ item.foto }}{% else %}/assets/img/{{ item.imagen }}.webp{% endif %}" alt="" loading="lazy"></span>
+  <span class="card-art card-art--{{ item.seccion }}">{% if item.foto %}<img src="/assets/fotos/{{ item.foto }}" alt="" loading="lazy">{% elif item.plato %}<img src="/assets/platos/{{ item.plato }}" alt="" width="520" height="396" loading="lazy">{% else %}{{ kado(item.imagen) }}{% endif %}</span>
   <span class="card-body">
     <span class="card-cat">{{ item.categoria }}{% if item.receta %} · {{ num(item.receta.racion.kcal) }} kcal{% if item.tiempo %} · {{ item.tiempo }} min{% endif %}{% endif %}</span>
     <span class="card-title">{{ item.titulo }}</span>

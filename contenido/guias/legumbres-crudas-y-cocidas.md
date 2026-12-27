@@ -5,7 +5,7 @@ descripcion: 60 g de garbanzos o lentejas en crudo son unos 150 g cocidos. Tabla
 entradilla: Las legumbres multiplican su peso por unos 2,5 al cocerse: 60 g de garbanzos, lentejas o alubias en crudo son unos 150 g cocidos, y 80 g son unos 200 g. Para el cálculo inverso, multiplica el peso cocido por 0,4. Abajo tienes las tablas con las calorías de cada legumbre, cuánta poner por persona, qué hacer con las de bote y cómo cambiar una por otra.
 fecha: 2026-12-25
 categoria: Equivalencias
-imagen: kado-cocinando
+imagen: kado-saciedad
 relacionadas: herramientas/crudo-a-cocido, recetas/garbanzos-con-pollo-y-verduras, guias/arroz-crudo-y-cocido
 fuentes:
   - Carbajal Azcona, Á. Pesos de medidas caseras y raciones habituales de consumo. Departamento de Nutrición, Universidad Complutense de Madrid | https://www.ucm.es/data/cont/docs/458-2015-10-22-pesos-medidas-caseras-raciones-2015.pdf
