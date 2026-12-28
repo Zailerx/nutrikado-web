@@ -45,7 +45,7 @@ El menú sigue tres reglas sencillas:
 Cuando pone «10 g de aceite» es una cucharada sopera rasa; 5 g, la mitad.
 
 ### Lunes
-- **Comida, lentejas estofadas:** 70 g de lentejas (en crudo), zanahoria, pimiento y cebolla, 100 g de patata, 10 g de aceite de oliva y 40 g de pan integral. *Cómo se hace:* sofríe la verdura picada con el aceite, añade las lentejas, la patata en trozos, laurel y pimentón, cubre de agua y cuece a fuego suave unos 35-40 minutos, hasta que estén tiernas.
+- **Comida, lentejas estofadas:** 70 g de lentejas (en crudo), zanahoria, pimiento y cebolla, 100 g de patata, 10 g de aceite de oliva y 40 g de pan integral. *Cómo se hace:* sofríe la verdura picada con el aceite, añade las lentejas, la patata en trozos, laurel y pimentón, cubre de agua y cuece a fuego suave unos 35-40 minutos, hasta que estén tiernas. Tienes el paso a paso en la receta de [lentejas con verduras y espinacas](/recetas/lentejas-con-verduras/).
 - **Cena, merluza al horno:** 180 g de merluza, 200 g de patata, 10 g de aceite y ensalada verde. *Cómo se hace:* hornea la patata en rodajas finas con cebolla y la mitad del aceite 25 minutos a 200 °C. Pon encima la merluza con ajo picado y el resto del aceite y deja 10-12 minutos más.
 
 ### Martes

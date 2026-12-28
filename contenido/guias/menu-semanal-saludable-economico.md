@@ -56,7 +56,7 @@ Por qué sale barato sin dejar de ser saludable:
 Cuando pone «10 g de aceite» es una cucharada sopera rasa; 5 g, la mitad.
 
 ### Lunes
-- **Comida, lentejas estofadas:** 80 g de lentejas (en crudo), 100 g de patata, zanahoria, pimiento y cebolla, 15 g de aceite y 50 g de pan. *Cómo se hace:* cocina el doble y guarda la mitad para el miércoles. Sofríe la verdura picada, añade las lentejas, la patata, laurel y pimentón, cubre de agua y cuece a fuego suave 35-40 minutos.
+- **Comida, lentejas estofadas:** 80 g de lentejas (en crudo), 100 g de patata, zanahoria, pimiento y cebolla, 15 g de aceite y 50 g de pan. *Cómo se hace:* cocina el doble y guarda la mitad para el miércoles. Sofríe la verdura picada, añade las lentejas, la patata, laurel y pimentón, cubre de agua y cuece a fuego suave 35-40 minutos (paso a paso en la receta de [lentejas con verduras](/recetas/lentejas-con-verduras/)).
 - **Cena, merluza al horno:** 150 g de merluza congelada, 250 g de patata, cebolla, 10 g de aceite y 40 g de pan. *Cómo se hace:* hornea la patata en rodajas finas con la cebolla y la mitad del aceite 25 minutos a 200 °C. Añade la merluza descongelada en la nevera con ajo y el resto del aceite, y deja 10-12 minutos más.
 
 ### Martes
