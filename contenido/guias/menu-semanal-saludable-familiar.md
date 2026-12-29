@@ -1,9 +1,10 @@
 ---
 titulo: Menú semanal saludable familiar: 7 días con lista de la compra para 4
-seo_titulo: Menú semanal saludable familiar: 7 días y lista de la compra
-descripcion: Menú semanal saludable para toda la familia: comidas y cenas de 7 días que gustan a todos, con cantidades, qué adelantar y lista de la compra para 4.
-entradilla: Un menú semanal saludable familiar funciona cuando todos comen los mismos platos y solo cambia la cantidad del plato. Este tiene 7 comidas y 7 cenas que suelen gustar en casa (espaguetis con atún, fajitas, lasaña de lentejas, albóndigas, pizza casera…), cumple el reparto semanal de la AESAN y viene con las cantidades para un adulto, qué preparar con antelación, cómo cuadrarlo con el comedor escolar y la lista de la compra para 4 personas.
+seo_titulo: Menú semanal saludable para toda la familia y lista de la compra
+descripcion: Menú semanal saludable para toda la familia: 7 comidas y cenas que gustan a todos, cantidades, cómo adaptarlo a los niños y lista de la compra para 4.
+entradilla: Un menú semanal saludable para toda la familia es un único menú para todos en el que solo cambia la cantidad del plato. Aquí tienes 7 comidas y 7 cenas que suelen gustar en casa (espaguetis con atún, fajitas, lasaña de lentejas, albóndigas, pizza casera…), con el reparto semanal de la AESAN, las cantidades para un adulto, cómo adaptarlo a los niños o a quien no come carne o lactosa, y la lista de la compra para 4.
 fecha: 2026-12-23
+actualizado: 2026-12-29
 categoria: Menús
 imagen: kado-corazon
 relacionadas: guias/menu-semanal-saludable-economico, guias/como-hacer-un-menu-semanal, recetas/tortilla-de-patatas-ligera-al-microondas
@@ -12,6 +13,8 @@ fuentes:
   - OCU. Vuelta al cole… y a los menús escolares | https://www.ocu.org/alimentacion/alimentos-infantiles/consejos/consejos-menus-escolares
   - Academia Americana de Pediatría (HealthyChildren.org). 5 grandes beneficios de las comidas compartidas en familia | https://www.healthychildren.org/spanish/family-life/family-dynamics/paginas/family-meals-eat-together-thrive-together.aspx
   - Asociación Española de Pediatría (En Familia). 5 verdades y 5 mitos sobre los atragantamientos | https://enfamilia.aeped.es/printpdf/noticias/5-verdades-5-mitos-sobre-atragantamientos
+  - Ministerio de Consumo (texto de la AESAN). Recomendaciones de consumo por la presencia de nitratos en hortalizas | https://www.dsca.gob.es/es/consumo/informacion-persona-consumidora/recomendaciones-alimentarias/recomendaciones-consumo-presencia-nitratos-hortalizas
+  - Comunidad de Madrid. Mercurio en el pescado: recomendaciones de consumo | https://www.comunidad.madrid/salud/mercurio-pescado
 ---
 Las cantidades son para **una ración de adulto**. Los niños comen lo mismo, en la cantidad que corresponda a su edad y su apetito (si tienes dudas, pregunta a su pediatra). La lista de la compra es para 4 raciones de adulto: con niños pequeños te sobrará algo para un táper.
 
@@ -27,7 +30,7 @@ Las cantidades son para **una ración de adulto**. Los niños comen lo mismo, en
 | Sábado | Lasaña de lentejas | Pizza casera de tortilla de trigo con verduras |
 | Domingo | Albóndigas de pollo y pavo en salsa de tomate con arroz | Crema de calabaza y tostas de caballa con tomate |
 
-**Postre de cada comida y cena:** una pieza de fruta de temporada (o un yogur natural de vez en cuando). Desayunos y meriendas para ir rotando, [más abajo](#desayunos).
+**Postre de cada comida y cena:** una pieza de fruta de temporada (o un yogur natural de vez en cuando). Desayunos y meriendas para ir rotando, [más abajo](#desayunos). Para tenerlo en la nevera, haz una captura de esta tabla o imprime la página.
 
 ## Por qué es un menú equilibrado
 
@@ -97,6 +100,30 @@ La OCU recomienda que **la cena complemente lo que se ha comido en el comedor**.
 | Carne | Pescado o huevo |
 | Poca verdura | Una crema, un salteado o una ensalada como primer plato |
 
+## Cómo adaptar el menú a los niños
+
+Los platos son los mismos para todos; lo que cambia es la cantidad y, en los más pequeños, la textura (los frutos secos, por ejemplo, mejor triturados: lo verás en los [desayunos](#desayunos)). Sírveles poco y deja que repitan si tienen hambre. Además, ten en cuenta estas recomendaciones de la AESAN:
+
+- **Pescado:** en menores de 10 años, evita el pez espada (emperador), el tiburón, el atún rojo y el lucio; entre 10 y 14 años, como mucho 120 g al mes de estas especies. Este menú usa salmón, merluza, caballa y atún claro en lata: si cambias algún pescado, elige otro distinto de esos cuatro.
+- **Espinacas y acelgas:** a los niños de 1 a 3 años, no más de una ración al día (el miércoles, que no repitan en la cena), y a ningún niño si tiene una infección intestinal bacteriana. Antes del año, mejor no ponerlas en sus purés.
+
+Para las cantidades de cada edad, o si tu hijo tiene alergias u otra enfermedad, lo mejor es preguntar a su pediatra.
+
+## Si alguien en casa no come carne, pescado, lactosa o gluten
+
+No hace falta cocinar dos menús: cambia solo el ingrediente en su plato.
+
+| Si en casa hay alguien… | Cambia | Por |
+|---|---|---|
+| Vegetariano | El pollo de las fajitas, el pollo al horno y las albóndigas | Tofu firme o tempeh |
+| Vegetariano | El pescado | Huevo o una ración más de legumbre en la semana |
+| Sin lactosa | La leche del puré y de la bechamel, la mozzarella y los yogures | Las mismas versiones sin lactosa, en la misma cantidad |
+| Celíaco | Pasta, pan, tortillas de trigo, placas de lasaña, harina y miga de pan | Productos etiquetados «sin gluten», cocinando su ración aparte para que no se mezcle |
+
+Para el tofu, cuenta que {{equiv 120 | PECHUGA DE POLLO | TOFU}}.
+
+Si eres tú quien sigue el plan, en el cuestionario de NutriKado marcas si eres vegetariano, celíaco, sin lactosa o tienes alguna alergia, y tu menú ya sale adaptado.
+
 ## Desayunos y meriendas para rotar {#desayunos}
 
 Cantidades para un adulto:
@@ -156,11 +183,13 @@ Son consejos de la Academia Americana de Pediatría para las comidas en familia:
 - **Repite lo que gusta a todos** y pon al menos una fruta o verdura en cada comida.
 - **Sin pantallas en la mesa.**
 
-Para montar tus propios menús tienes una plantilla en [cómo hacer un menú semanal saludable](/guias/como-hacer-un-menu-semanal/), y para saber cuánto necesitas tú, la [calculadora de calorías](/herramientas/calculadora-calorias/).
+Para montar tus propios menús tienes una plantilla en [cómo hacer un menú semanal saludable](/guias/como-hacer-un-menu-semanal/), y para saber cuánto necesitas tú, la [calculadora de calorías](/herramientas/calculadora-calorias/). Si además quieres perder peso, sigue el [menú semanal para adelgazar](/guias/menu-semanal-para-adelgazar/).
 
 ## Preguntas frecuentes
 
 :::preguntas
 ¿Pueden comer los niños el mismo menú que los adultos? = En general, los platos de un menú variado sirven para toda la familia, cambiando la cantidad: deja que se sirvan poco y repitan si tienen hambre. Si tu hijo tiene alergias, alguna enfermedad o dudas sobre cuánto debe comer, consúltalo con su pediatra.
 ¿Puedo cambiar los días de sitio? = Sí. Mueve los platos como os venga mejor y mantén el total de la semana: al menos 4 de legumbre y 3 de pescado, hasta 4 huevos y como mucho 3 de carne.
+¿Qué platos se pueden congelar? = Las lentejas, la lasaña, las albóndigas en su salsa y la crema de calabaza aguantan bien en raciones. Enfríalas rápido, congélalas en recipientes cerrados y descongélalas en la nevera.
+¿Sirve este menú para adelgazar? = Es un menú equilibrado para toda la familia, no una dieta. Si quieres perder peso, en esta web tienes también un menú semanal para adelgazar, con las cantidades pensadas para eso.
 :::
