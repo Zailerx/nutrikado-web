@@ -182,7 +182,7 @@ Para cualquier otro cambio tienes el [buscador de equivalencias de alimentos](/h
 2. **Compra fruta y verdura de temporada,** que según la OCU tiene la mejor relación calidad-precio, y cambia las del menú por las más baratas de la semana.
 3. **Prueba la marca blanca.** La OCU destaca en sus estudios su buena relación calidad-precio.
 4. **Cocina una vez y llévatelo en táper:** todas las comidas del menú aguantan bien para el trabajo. Tienes más ideas en [tupper saludable para el trabajo](/guias/tupper-saludable-para-el-trabajo/).
-5. **Ten un plan B barato para los días sin ganas de cocinar:** huevos, una lata de pescado y legumbre de bote. Tienes más ideas en [cenas saludables fáciles y rápidas](/guias/cenas-saludables-faciles-y-rapidas/).
+5. **Ten un plan B barato para los días sin ganas de cocinar:** huevos, una lata de pescado y legumbre de bote. Tienes más ideas en [cenas saludables fáciles y rápidas](/guias/cenas-saludables-faciles-y-rapidas/). Y si buscas una semana entera con platos de menos de 25 minutos, mira el [menú semanal saludable y fácil](/guias/menu-semanal-saludable-facil/).
 
 Si quieres montar tus propios menús con lo que haya en oferta, en [cómo hacer un menú semanal saludable](/guias/como-hacer-un-menu-semanal/) tienes una plantilla para rellenar.
 

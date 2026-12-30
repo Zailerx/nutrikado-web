@@ -138,7 +138,7 @@ Para que veas cómo queda, este sería un ejemplo de comidas con la plantilla de
 
 Con este reparto salen 4 platos de legumbre, 4 de pescado o marisco, 2 de huevo y 2 o 3 de carne de ave, dentro de lo que recomienda la AESAN.
 
-Si tu objetivo es perder peso y quieres el menú ya hecho, con los gramos de cada plato y la lista de la compra, tienes un [menú semanal para adelgazar](/guias/menu-semanal-para-adelgazar/) de lunes a domingo. Si lo que buscas es gastar poco, mira este [menú semanal saludable y económico](/guias/menu-semanal-saludable-economico/) con legumbres, huevos y pescado en lata. Y si cocinas para toda la casa, tienes un [menú semanal saludable familiar](/guias/menu-semanal-saludable-familiar/) con platos que gustan a pequeños y mayores y la lista de la compra para 4.
+Si tu objetivo es perder peso y quieres el menú ya hecho, con los gramos de cada plato y la lista de la compra, tienes un [menú semanal para adelgazar](/guias/menu-semanal-para-adelgazar/) de lunes a domingo. Si lo que buscas es gastar poco, mira este [menú semanal saludable y económico](/guias/menu-semanal-saludable-economico/) con legumbres, huevos y pescado en lata. Y si cocinas para toda la casa, tienes un [menú semanal saludable familiar](/guias/menu-semanal-saludable-familiar/) con platos que gustan a pequeños y mayores y la lista de la compra para 4. Y si tienes poco tiempo, el [menú semanal saludable y fácil](/guias/menu-semanal-saludable-facil/) tiene platos de 10 a 25 minutos.
 
 ## Errores que hacen que el menú no dure
 
