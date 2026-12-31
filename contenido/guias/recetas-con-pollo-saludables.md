@@ -133,7 +133,7 @@ Para cualquier otro cambio, usa el [buscador de equivalencias de alimentos](/her
 ## Preguntas frecuentes
 
 :::preguntas
-¿Cuántos gramos de pollo se ponen por persona? = En estas recetas, entre 120 y 150 g de pechuga o muslo en crudo para una comida o cena de adulto. Ya cocinado pesa algo menos, porque pierde agua.
+¿Cuántos gramos de pollo se ponen por persona? = En estas recetas, entre 120 y 150 g de pechuga o muslo en crudo para una comida o cena de adulto. Ya cocinado pesa algo menos, porque pierde agua: tienes la equivalencia exacta en [pollo crudo y cocinado](/guias/pollo-crudo-y-cocinado/).
 ¿Cuál es la forma más saludable de cocinar el pollo? = Al horno, a la plancha, salteado, en guiso o al vapor, con poco aceite de oliva. El rebozado y la fritura no están prohibidos, pero suman bastante más grasa y calorías.
 ¿Se puede recalentar el pollo? = Sí, si lo guardaste en la nevera poco después de cocinarlo. Caliéntalo bien hasta que humee por todas partes; un chorrito de agua o salsa evita que se seque.
 :::

@@ -29,7 +29,7 @@ Las calorías no cambian al cocer: el alimento gana agua, no energía. Por eso 8
 
 **Mejor en crudo.** El peso cocido depende de cuánto tiempo lo cueces, del agua que absorbe y de lo que escurres, así que cambia de una vez a otra. El peso en crudo es siempre el mismo y es el que usan casi todas las tablas, recetas y planes, también los de NutriKado.
 
-Si ya lo tienes cocido (sobras, un táper, comida de fuera), usa el conversor para saber de cuánto crudo sale.
+Si ya lo tienes cocido (sobras, un táper, comida de fuera), usa el conversor para saber de cuánto crudo sale. La carne y el pescado funcionan al revés, porque pierden agua en lugar de ganarla: lo tienes en [pollo crudo y cocinado](/guias/pollo-crudo-y-cocinado/).
 
 ## Trucos para no pesar todos los días
 
