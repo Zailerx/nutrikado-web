@@ -134,7 +134,7 @@ Para que veas cómo queda, este sería un ejemplo de comidas con la plantilla de
 - **Viernes:** alubias con verduras · revuelto de setas con pan integral.
 - **Sábado:** comida libre · sardinas o dorada al horno con ensalada.
 - **Domingo:** arroz con pollo y verduras · crema de calabaza con queso fresco.
-- **Desayunos para rotar:** [tostada de aguacate y huevo poché](/recetas/tostada-aguacate-huevo-poche/), yogur natural con fruta y avena, o tostada de pan integral con tomate y queso fresco. Si eliges la tostada con huevo, cuéntalo dentro de los huevos de la semana. Si desayunas fuera de casa, aquí tienes 10 [desayunos saludables para llevar al trabajo](/guias/desayunos-saludables-para-llevar-al-trabajo/).
+- **Desayunos para rotar:** [tostada de aguacate y huevo poché](/recetas/tostada-aguacate-huevo-poche/), yogur natural con fruta y avena, o tostada de pan integral con tomate y queso fresco. Si eliges la tostada con huevo, cuéntalo dentro de los huevos de la semana. Si desayunas fuera de casa, aquí tienes 10 [desayunos saludables para llevar al trabajo](/guias/desayunos-saludables-para-llevar-al-trabajo/). Y si desayunas en casa con prisa, estos [desayunos saludables y rápidos](/guias/desayunos-saludables-rapidos/) se hacen en menos de 10 minutos.
 
 Con este reparto salen 4 platos de legumbre, 4 de pescado o marisco, 2 de huevo y 2 o 3 de carne de ave, dentro de lo que recomienda la AESAN.
 

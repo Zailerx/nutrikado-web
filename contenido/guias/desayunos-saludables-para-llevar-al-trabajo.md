@@ -124,7 +124,7 @@ El embutido, aunque sea de pavo, mejor de vez en cuando: la AESAN aconseja reduc
 2. **No prepares de más.** Según la guía «De tu cocina a la oficina», la comida hecha no debería pasar de 3 días en la nevera: con dos o tres tarros a la vez es suficiente.
 3. **Ten un plan B en el cajón.** Avena, frutos secos naturales, una lata de caballa y un brik pequeño de leche te salvan el día que sales de casa con prisa.
 
-Y para las mañanas en las que desayunas en casa, esta receta se hace en 10 minutos:
+Y para las mañanas en las que desayunas en casa tienes [10 desayunos saludables y rápidos](/guias/desayunos-saludables-rapidos/) que se hacen en 10 minutos o menos, como esta receta:
 
 {{receta tostada-aguacate-huevo-poche}}
 
