@@ -73,7 +73,7 @@ Unta 60 g de pan integral con 40 g de hummus y pon encima un huevo cocido en rod
 
 ### 6. Porridge de avena al microondas con plátano (5 minutos · unas 390 kcal)
 
-Mezcla en un bol grande 40 g de copos de avena y 200 ml de leche semidesnatada (un vaso). Calienta 2 minutos a potencia media, remueve y dale 30-60 segundos más hasta que espese; usa un bol amplio para que no se salga. Termina con 80 g de plátano en rodajas, canela y 10 g de nueces. Si un día no tienes avena, {{equiv 40 | COPOS DE AVENA | PAN INTEGRAL}}, en tostada con plátano.
+Mezcla en un bol grande 40 g de copos de avena y 200 ml de leche semidesnatada (un vaso). Calienta 2 minutos a potencia media, remueve y dale 30-60 segundos más hasta que espese; usa un bol amplio para que no se salga. Termina con 80 g de plátano en rodajas, canela y 10 g de nueces. Si un día no tienes avena, {{equiv 40 | COPOS DE AVENA | PAN INTEGRAL}}, en tostada con plátano. Si quieres que llene más, prueba las [gachas de avena proteicas con cacao](/recetas/gachas-de-avena-proteicas/), que llevan claras de huevo.
 
 ### 7. Queso fresco batido con fresas, avena y almendras (2 minutos · unas 310 kcal)
 
